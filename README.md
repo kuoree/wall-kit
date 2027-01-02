@@ -4,6 +4,10 @@
 
 Wallkit은 사진, 글자, 스티커를 자유롭게 배치해 휴대폰·태블릿·노트북 배경화면을 만드는 웹 편집기입니다. 앱 설치나 회원가입 없이 브라우저에서 바로 시작할 수 있어요.
 
+**한국어와 English를 지원해요.** 처음 열 때 언어를 고르고, 나중에 오른쪽 위 설정(톱니바퀴)에서 바꿀 수 있습니다.
+
+*Wallkit is a free wallpaper editor that runs in your browser, in English or Korean. Pick your language on your first visit, or change it later in Settings (the gear icon).*
+
 ## 두 가지 사용 방법
 
 1. **[웹에서 바로 시작하기](https://kuoree.github.io/wall-kit/)** — 휴대폰이나 컴퓨터에서 링크를 열고 배경화면을 만들어 보세요.

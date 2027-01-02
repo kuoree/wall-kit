@@ -97,8 +97,12 @@ dialog{width:min(470px,95vw);max-height:96dvh;padding:20px}#categories{margin-bo
 #panel .finish127{display:flex;min-height:44px;margin:10px 0 4px}
 #panel #brushColor{display:block}
 }
+#lang13{width:min(380px,92vw);padding:22px}#lang13 .viewHead{align-items:flex-start}#lang13 h2{margin:0;font-size:19px;line-height:1.45}#lang13 small{display:block;margin-top:10px;line-height:1.6}#lang13 h3{margin:20px 0 10px}#lang13 [hidden]{display:none}
+.langs13{display:grid;grid-template-columns:1fr 1fr;gap:9px}#lang13.first13 .langs13{margin-top:20px}.langs13 button{padding:15px 8px;font-size:15px;background:#333239;border:1px solid transparent}.langs13 button:hover{background:#413d4a}.langs13 [aria-pressed=true]{background:#504164;color:#efdeff;border-color:#bf9aff}
+.tools10 button{flex:none}.tools10 select{min-width:0;flex:1}
+@media(max-width:850px){:lang(en) nav button{width:auto;flex:1 1 auto;padding-left:2px;padding-right:2px;font-size:10px}}
 </style>
-<header><div class="row"><b class="row"><svg viewBox="0 0 32 32" fill="#bc9aff"><rect x="3" y="4" width="18" height="25" rx="5" transform="rotate(-14 12 16)"/><rect x="10" y="3" width="18" height="25" rx="5" stroke="#202024" stroke-width="2" transform="rotate(12 19 15)"/><path fill="#282034" d="M20 8Q20 15 26 16Q19 16 18 23Q18 16 12 15Q19 15 20 8"/></svg><span>Wallkit</span></b><i></i><button id="undo" title="실행 취소"></button><button id="redo" title="다시 실행"></button></div><button id="device"><span id="name"></span><small id="dims"></small></button><div class="right11"><button id="open11" title="작업 보관함" aria-label="작업 보관함"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 6Q2 4 4 4H10L13 7H20Q22 7 22 9V18Q22 20 20 20H4Q2 20 2 18Z"/></svg><span>작업 보관함</span></button><button class="primary" id="save"><span>다운로드</span></button></div></header>
+<header><div class="row"><b class="row"><svg viewBox="0 0 32 32" fill="#bc9aff"><rect x="3" y="4" width="18" height="25" rx="5" transform="rotate(-14 12 16)"/><rect x="10" y="3" width="18" height="25" rx="5" stroke="#202024" stroke-width="2" transform="rotate(12 19 15)"/><path fill="#282034" d="M20 8Q20 15 26 16Q19 16 18 23Q18 16 12 15Q19 15 20 8"/></svg><span>Wallkit</span></b><i></i><button id="undo" title="실행 취소"></button><button id="redo" title="다시 실행"></button></div><button id="device"><span id="name"></span><small id="dims"></small></button><div class="right11"><button id="open11" title="작업 보관함" aria-label="작업 보관함"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 6Q2 4 4 4H10L13 7H20Q22 7 22 9V18Q22 20 20 20H4Q2 20 2 18Z"/></svg><span>작업 보관함</span></button><button id="open13" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M10.3 3h3.4l.5 2.6 1.9 1.1 2.5-.9 1.7 3-2 1.7v2.9l2 1.7-1.7 3-2.5-.9-1.9 1.1-.5 2.7h-3.4l-.5-2.7-1.9-1.1-2.5.9-1.7-3 2-1.7v-2.9l-2-1.7 1.7-3 2.5.9 1.9-1.1z"/></svg></button><button class="primary" id="save"><span>다운로드</span></button></div></header>
 <main><nav></nav><aside class="closed"><button id="mobileClose" type="button" aria-label="편집 메뉴 닫기" title="닫기"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button><div id="panel"></div></aside><section><div id="stage"><canvas></canvas><svg id="guide9" class="layer9" aria-hidden="true"></svg></div><button id="reset" title="흰 배경으로 새로 시작"><span class="hide">새로 만들기</span></button><div id="actions"></div><div id="bin" hidden>여기에 놓아 삭제</div><div id="angle" hidden></div><footer><button id="draft" aria-live="polite">불러오는 중</button><button id="previewToggle" title="잠금화면과 홈 화면 미리보기" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12Q12 -4 22 12Q12 28 2 12Z"/><circle cx="12" cy="12" r="3.5"/></svg><span id="viewLabel">미리보기</span></button><button id="endView" hidden title="미리보기 끄기" aria-label="미리보기 끄기">×</button></footer><div id="toast"></div></section></main>
 <dialog><button style="float:right" onclick="this.parentNode.close()">✕</button><h2>배경화면 크기</h2><div class="tabs" id="categories"></div><input type="search" id="search" placeholder="아이폰 18, 갤럭시 S26, 1080×2316"><div class="row filters"><select id="brand" aria-label="제조사"></select><small id="count"></small></div><div id="models"></div><h3>직접 입력 · px</h3><div class="row"><input id="dw" type="number" aria-label="너비">×<input id="dh" type="number" aria-label="높이"><button id="swap">⇄</button><button class="primary" id="apply">적용</button></div></dialog>
 <dialog id="cut12" aria-labelledby="title12">
@@ -144,9 +148,605 @@ dialog{width:min(470px,95vw);max-height:96dvh;padding:20px}#categories{margin-bo
   <div class="row"><button class="box" id="shuffle10" hidden>다시 뽑기</button><button class="primary" id="apply10">이 배경 적용</button></div>
  </div>
 </dialog>
+<dialog id="lang13" aria-labelledby="title13">
+<div class="viewHead"><h2 id="title13">설정</h2><div id="welcome13" hidden><h2>언어 선택<br>Choose your language</h2><small>나중에 설정에서 바꿀 수 있어요.<br>You can change this later in Settings.</small></div><button id="exit13" aria-label="닫기">✕</button></div>
+<h3 id="label13">언어</h3>
+<div class="langs13"><button data-lang="ko" lang="ko">한국어</button><button data-lang="en" lang="en">English</button></div>
+</dialog>
 <input type="file" accept="image/*" hidden multiple id="file">
 <script>
 const $=s=>document.querySelector(s), el=id=>$('#'+id), C=$('canvas'),ctx=C.getContext('2d'),P=el('panel'),D=$('dialog'),A=el('actions'),side=$('aside'), mobile=()=>matchMedia('(max-width:850px)').matches
+// Korean is the source text and doubles as the internal key; EN holds what English users see.
+const EN={
+ '실행 취소':'Undo',
+ '다시 실행':'Redo',
+ '작업 보관함':'My designs',
+ '다운로드':'Download',
+ '편집 메뉴 닫기':'Close edit menu',
+ '닫기':'Close',
+ '흰 배경으로 새로 시작':'Start over with a white background',
+ '새로 만들기':'New',
+ '여기에 놓아 삭제':'Drop here to delete',
+ '불러오는 중':'Loading',
+ '잠금화면과 홈 화면 미리보기':'Preview lock and home screens',
+ '미리보기':'Preview',
+ '미리보기 끄기':'Turn off preview',
+ '배경화면 크기':'Wallpaper size',
+ '아이폰 18, 갤럭시 S26, 1080×2316':'iPhone 18, Galaxy S26, 1080×2316',
+ '제조사':'Brand',
+ '직접 입력 · px':'Custom size · px',
+ '너비':'Width',
+ '높이':'Height',
+ '적용':'Apply',
+ '취소':'Cancel',
+ '배경 지우기':'Remove background',
+ '원본 복구':'Restore all',
+ '축소':'Zoom out',
+ '확대':'Zoom in',
+ '화면에 맞추기':'Fit to screen',
+ '지우개':'Eraser',
+ '복원':'Restore',
+ '마법봉':'Magic wand',
+ '이동':'Move',
+ '크기':'Size',
+ '부드러움':'Softness',
+ '색상 허용치':'Tolerance',
+ '미리보기 닫기':'Close preview',
+ '배경화면 미리보기':'Wallpaper preview',
+ '화면 종류':'Screen type',
+ '기기 자동':'Auto',
+ '아이폰':'iPhone',
+ '갤럭시':'Galaxy',
+ '태블릿':'Tablet',
+ '노트북':'Laptop',
+ '시계와 글자 색상':'Clock and text color',
+ '글자 자동':'Auto text',
+ '흰색 글자':'White text',
+ '검은 글자':'Black text',
+ '알림 표시':'Notifications',
+ '예시 화면입니다. PNG에는 배경화면만 저장됩니다.':'This is just a sample screen. Only the wallpaper is saved to your PNG.',
+ '편집하며 보기':'Keep on while editing',
+ '현재 작업 복제':'Duplicate current design',
+ '빈 화면으로 시작':'Start blank',
+ '이 탭에서만 보관됩니다. 새로고침하거나 닫으면 자동 저장된 마지막 작업 한 개만 복구할 수 있어요.':'Designs are kept in this tab only. After a refresh or close, only the last auto-saved design can be recovered.',
+ '삭제':'Delete',
+ '템플릿':'Templates',
+ '적용 전 미리보기':'Preview before applying',
+ '적용하면 현재 배경과 요소가 교체됩니다. 실행 취소로 되돌릴 수 있어요.':'Applying replaces your current background and items. You can undo this.',
+ '다시 뽑기':'Shuffle again',
+ '이 배경 적용':'Use this wallpaper',
+ 'PNG 다운로드':'Download PNG',
+ '화면 맞춤':'Fit to screen',
+ '배경':'Background',
+ '사진':'Photo',
+ '텍스트':'Text',
+ '스티커':'Stickers',
+ '그리기':'Draw',
+ '레이어':'Layers',
+ '설정':'Settings',
+ '언어':'Language',
+ '이 브라우저에 현재 작업 저장 · ':'Saves your current design in this browser · ',
+ '저장 중':'Saving',
+ '저장 실패':'Not saved',
+ '자동 저장 실패 · 저장 공간을 확인하세요':'Auto-save failed · Check your storage space',
+ '저장됨':'Saved',
+ '저장 충돌':'Conflict',
+ '다른 탭에서 저장됨 · 현재 작업은 PNG로 내려받으세요':'Saved in another tab · Download this design as a PNG to keep it',
+ '저장 꺼짐':'Save off',
+ '자동 저장':'Auto-save',
+ '이전에 저장한 작업을 불러왔어요':'Your last saved design is back',
+ '이 브라우저에서는 작업을 복구하거나 저장할 수 없어요':'This browser can\'t save or restore designs',
+ '자동 저장 불가 · 완성한 이미지는 다운로드해 주세요':'Auto-save isn\'t available · Download your finished image',
+ '전체':'All',
+ '폰':'Phone',
+ '제조사 전체':'All brands',
+ '{n}개 기종':'Results: {n}',
+ '일치하는 기종이 없어요. 전체 탭에서 검색하거나 아래에 해상도를 직접 입력하세요.':'No matching devices. Search in the All tab or enter a resolution below.',
+ '더 보기':'Show more',
+ '더 보기 (':'Show more (',
+ '더 보기 · ':'Show more · ',
+ '한 변은 64~8192px, 전체는 16,777,216픽셀 이하로 입력해 주세요.':'Each side must be 64–8192 px, with no more than 16,777,216 pixels in total.',
+ '배경 지우기 · 복원':'Remove background · Restore',
+ '모양 자르기':'Crop to shape',
+ '사진 확대':'Photo zoom',
+ '좌우 위치':'Horizontal position',
+ '상하 위치':'Vertical position',
+ '모양 안에서 사진을 더 움직이려면 확대해 보세요. 원본을 누르면 자르기가 해제됩니다.':'Zoom in to move the photo more within the shape. Tap Original to remove the crop.',
+ '원본':'Original',
+ '원형':'Circle',
+ '둥근 모서리':'Rounded',
+ '하트':'Heart',
+ '별':'Star',
+ '정사각형':'Square',
+ '마름모':'Diamond',
+ '꽃':'Flower',
+ '가로 4:3':'Wide 4:3',
+ '세로 3:4':'Tall 3:4',
+ '주아 · 웹':'Jua · Web',
+ '도현 · 웹':'Do Hyeon · Web',
+ '검은고딕 · 웹':'Black Han Sans · Web',
+ '감자꽃 · 웹':'Gamja Flower · Web',
+ '개구쟁이 · 웹':'Gaegu · Web',
+ '나눔손글씨 펜 · 웹':'Nanum Pen Script · Web',
+ '나눔손글씨 붓 · 웹':'Nanum Brush Script · Web',
+ '고운돋움 · 웹':'Gowun Dodum · Web',
+ '고운바탕 · 웹':'Gowun Batang · Web',
+ '베이글 팻 원 · 웹':'Bagel Fat One · Web',
+ '디필레아 · 웹':'Diphylleia · Web',
+ '하이멜로디 · 웹':'Hi Melody · Web',
+ '웹폰트 연결 실패 · 기본 글꼴로 표시 중':'Couldn\'t load the web font · Showing a default font',
+ '왼쪽':'Left',
+ '가운데':'Center',
+ '오른쪽':'Right',
+ '테두리':'Outline',
+ '그림자':'Shadow',
+ ' 색상':' color',
+ '두께':'Thickness',
+ '흐림':'Blur',
+ '배경 불투명도':'Background opacity',
+ '자간':'Letter spacing',
+ '줄 간격':'Line spacing',
+ '효과 초기화':'Reset effects',
+ '그림 색상':'Artwork colors',
+ '원래 색상으로':'Back to original colors',
+ '초기화':'Reset',
+ '색상 ':'Color ',
+ '펜':'Pen',
+ '형광펜':'Highlighter',
+ '지우려는 선을 문지르세요. 한 획씩 지워집니다.':'Rub over a line to erase it, one stroke at a time.',
+ '펜 색상':'Pen color',
+ '굵기 ':'Thickness ',
+ '펜 굵기':'Pen thickness',
+ '캔버스에 그린 후 그리기 종료를 누르면 선을 옮길 수 있어요.':'Draw on the canvas, then tap Finish drawing to move your lines.',
+ '그리기 종료':'Finish drawing',
+ ' · 그리기 종료':' · Finish drawing',
+ '잠긴 레이어나 목록 끝에 도달했어요':'Can\'t move past a locked layer or the end of the list',
+ '왼쪽 손잡이를 위아래로 끌어 순서를 바꾸세요. 위에 있는 레이어가 앞에 보입니다.':'Drag the handle on the left to reorder. Layers higher in the list appear in front.',
+ '여러 개 선택':'Select multiple',
+ '선택 완료 · ':'Done · ',
+ '다중 선택 해제':'Clear selection',
+ '선택한 행의 손잡이나 ↑↓로 순서를 바꾸세요. 캔버스에서 선택한 요소를 끌면 함께 움직입니다.':'Reorder with a selected row\'s handle or ↑↓. Drag selected items on the canvas to move them together.',
+ '잠긴 레이어를 넘으려면 자물쇠를 눌러 잠금을 풀어 주세요.':'To move past a locked layer, tap its lock to unlock it.',
+ '아직 추가한 요소가 없어요.':'Nothing added yet.',
+ '{n} 순서 이동':'Reorder {n}',
+ '잠금 해제':'Unlock',
+ '잠금':'Lock',
+ '배경만':'Wallpaper only',
+ '잠금화면':'Lock screen',
+ '홈 화면':'Home screen',
+ '바탕화면':'Desktop',
+ '메일':'Mail',
+ '일정':'Calendar',
+ '카메라':'Camera',
+ '지도':'Maps',
+ '음악':'Music',
+ '날씨':'Weather',
+ '메모':'Notes',
+ '시계':'Clock',
+ '파일':'Files',
+ '동영상':'Videos',
+ '건강':'Health',
+ '독서':'Books',
+ '꾸미기':'Style',
+ '쇼핑':'Shop',
+ '전화':'Phone',
+ '인터넷':'Browser',
+ '메시지':'Messages',
+ '오디오':'Audio',
+ '지금':'now',
+ '오늘도 좋은 하루 보내세요!':'Have a wonderful day!',
+ '파일     편집     보기     이동':'File     Edit     View     Go',
+ '자동 · ':'Auto · ',
+ '아이콘 많이':'More icons',
+ '배경만 편집하기':'Edit wallpaper only',
+ '사진을 열 수 없습니다':'Couldn\'t open the photo',
+ '웹폰트를 불러오지 못했습니다. 기본 글꼴로 저장할까요?':'The web font couldn\'t be loaded. Save with a default font instead?',
+ '저장 실패 · 사진이나 해상도를 확인하세요':'Couldn\'t save · Check your photos or resolution',
+ '새 배경을 만들었어요 · 실행 취소 가능':'Started a new wallpaper · You can undo this',
+ '{n}개 선택':'{n} selected',
+ '사진 편집 · 배경 지우기':'Edit photo · Remove background',
+ '글자 효과':'Text effects',
+ '앞으로':'Bring forward',
+ '뒤로':'Send backward',
+ '15° 회전':'Rotate 15°',
+ '좌우 반전':'Flip horizontally',
+ '상하 반전':'Flip vertically',
+ '복제':'Duplicate',
+ '삭제했어요 · 실행 취소 가능':'Deleted · You can undo this',
+ '단색':'Solid',
+ '그라데이션':'Gradient',
+ '끝 색상':'End color',
+ '시작 색상':'Start color',
+ '스포이드':'Eyedropper',
+ '색상 팔레트':'Color palette',
+ '배경화면에서 색을 선택하세요':'Pick a color from your wallpaper',
+ '표정':'Faces',
+ '하트 · 감정':'Hearts · Feelings',
+ '손 · 신체':'Hands · Body',
+ '사람 · 직업':'People · Jobs',
+ '동물':'Animals',
+ '꽃 · 식물':'Flowers · Plants',
+ '음식 · 음료':'Food · Drinks',
+ '여행 · 교통':'Travel · Transport',
+ '하늘 · 날씨':'Sky · Weather',
+ '축하 · 놀이':'Celebration · Play',
+ '패션 · 물건':'Fashion · Objects',
+ '기호':'Symbols',
+ '깃발 · 국기':'Flags',
+ '추천':'Featured',
+ '기본 · 인기':'Popular',
+ '행복 · 웃음':'Happy · Smiles',
+ '사랑 · 하트':'Love · Hearts',
+ '고양이':'Cats',
+ '토끼 · 곰 · 강아지':'Bunnies · Bears · Dogs',
+ '슬픔 · 눈물':'Sad · Tears',
+ '응원 · 파이팅':'Cheering',
+ '화남 · 시무룩':'Angry · Grumpy',
+ '놀람 · 당황':'Surprised',
+ '졸림 · 휴식':'Sleepy · Rest',
+ '인사 · 포옹':'Hello · Hugs',
+ '별 · 리본 · 장식':'Stars · Ribbons · Decor',
+ '달콤한 하루':'Sweet days',
+ '밤하늘':'Night sky',
+ '정원':'Garden',
+ '여행':'Travel',
+ '친구들':'Friends',
+ '딸기 우유':'Strawberry milk',
+ '달빛 우편함':'Moonlit mailbox',
+ '작은 행운':'Little luck',
+ '체리 소다':'Cherry soda',
+ '파도 타기':'Riding waves',
+ '우리 사이':'You and me',
+ '라벤더 편지':'Lavender letter',
+ '고요한 궤도':'Quiet orbit',
+ '빵 굽는 아침':'Baking morning',
+ '복숭아 정원':'Peach garden',
+ '오리의 휴가':'Duck on vacation',
+ '포근한 낮잠':'Cozy nap',
+ '소풍 가는 날':'Picnic day',
+ '바다 한 조각':'A slice of sea',
+ '오늘도 맑음':'Sunny again',
+ '별을 모으는 밤':'Collecting stars',
+ '마음 배달':'Heart delivery',
+ '작은 모험':'Little adventure',
+ '보랏빛 튤립':'Purple tulips',
+ '간식 시간':'Snack time',
+ '은하수 산책':'Milky Way walk',
+ '숲속 친구':'Forest friends',
+ '꿀잠 예약':'Sweet dreams',
+ '오늘의 기분':'Today\'s mood',
+ '브라우저 저장 불가 · 이 탭에서만 유지됩니다':'Browser storage is unavailable · Kept in this tab only',
+ '현재 색상 즐겨찾기':'Save this color',
+ '★ 저장됨':'★ Saved',
+ '☆ 색상 저장':'☆ Save color',
+ '랜덤 배경 만들기':'Make a random wallpaper',
+ '랜덤 배경':'Surprise me',
+ '템플릿 분류':'Template category',
+ '랜덤 · ':'Random · ',
+ '적용했어요 · 실행 취소로 복원 가능':'Applied · Undo to go back',
+ '즐겨찾기':'Favorites',
+ '최근 사용':'Recent',
+ '즐겨찾기 편집':'Edit favorites',
+ '완료':'Done',
+ '☆ 편집':'☆ Edit',
+ '스티커를 추가하면 최근 36개가 여기에 표시됩니다.':'The last 36 stickers you add will show up here.',
+ '전체에서 ☆ 편집을 누르고 원하는 스티커를 선택하세요.':'In All, tap ☆ Edit and pick the stickers you like.',
+ '최근 기록 지우기':'Clear recent',
+ '스티커 통합 검색':'Search all stickers',
+ '고양이, 하트, 웃음 검색':'Try cat, heart, smile',
+ '검색 지우기':'Clear search',
+ '눌러서 별을 추가하거나 해제한 뒤 완료를 누르세요.':'Tap stickers to star or unstar them, then tap Done.',
+ '기본 이모지':'Emoji',
+ '텍스트 이모티콘':'Text faces',
+ '그림':'Artwork',
+ '검색 결과가 없어요. 다른 단어나 이모지를 입력해 보세요.':'No results. Try another word or emoji.',
+ '접기':'Collapse',
+ '전체 분류':'All categories',
+ '접기 ⌃':'Collapse ⌃',
+ '전체 분류 ⌄':'All categories ⌄',
+ '손과 사람 색상 ':'Skin tone ',
+ '기본 색상':'Default color',
+ '사진 불러오기':'Add a photo',
+ '사진은 이 기기에서만 처리됩니다.':'Photos are processed only on this device.',
+ '화면 채우기':'Fill screen',
+ '문구 입력':'Enter text',
+ '입력하면 화면에 바로 나타나요':'Type and it appears right away',
+ '글꼴':'Font',
+ '웹 표시 글꼴은 선택 시 Google Fonts에서 불러옵니다.':'Fonts marked Web load from Google Fonts when selected.',
+ '글자 색':'Text color',
+ '기본 고딕':'Sans',
+ '명조':'Serif',
+ '클래식':'Classic',
+ '둥근 글씨':'Rounded',
+ '손글씨':'Handwriting',
+ '고정폭':'Monospace',
+ '두꺼운 고딕':'Heavy',
+ '내 폰트 불러오기':'Add my own font',
+ '＋ 내 폰트 불러오기':'＋ Add my own font',
+ '글꼴 파일을 확인해 주세요':'Please check the font file',
+ '오늘도 좋은 하루':'Have a lovely day',
+ '새 문구 입력':'Add new text',
+ '＋ 새 문구 입력':'＋ Add new text',
+ '불투명도':'Opacity',
+ '모서리를 끌거나 두 손가락으로 크기와 각도를 조절하세요.':'Drag a corner or use two fingers to resize and rotate.',
+ '시안 {n}':'Design {n}',
+ '{n} 편집 중':'Now editing {n}',
+ '{n} 삭제할까요?':'Delete {n}?',
+ '삭제한 시안은 복구할 수 없어요.':'Deleted designs can\'t be recovered.',
+ '{n} 편집으로 전환됩니다.':'You\'ll switch to {n}.',
+ '마지막 시안을 삭제하면 같은 크기의 빈 화면으로 시작합니다.':'Deleting your last design starts a blank one at the same size.',
+ '{n} 삭제 완료 · 현재 편집 중인 작업은 {m}입니다.':'{n} deleted · Now editing {m}.',
+ '{n} 삭제':'Delete {n}',
+ '사진을 불러온 뒤 열어 주세요':'Please wait for your photos to finish loading',
+ '시안 비교':'Compare designs',
+ '보관함에서 가져오기':'Pick from My designs',
+ '비교 ':'Compare ',
+ '시안을 2개 이상 선택하면 나란히 볼 수 있어요.':'Pick two or more designs to see them side by side.',
+ '비교에서 빼도 보관함에는 그대로 남아요.':'Designs removed from the comparison stay in My designs.',
+ '3개를 선택했어요. 다른 시안을 넣으려면 하나를 해제하세요.':'You\'ve picked 3. Deselect one to add another.',
+ '비교할 시안을 최대 3개까지 선택하세요.':'Pick up to 3 designs to compare.',
+ '보관함':'My designs',
+ '시안 추가':'Add design',
+ '＋ 시안 추가':'＋ Add design',
+ '선택 초기화':'Clear selection',
+ '선택 해제':'Clear selection',
+ '비교하기':'Compare',
+ '비교 화면으로':'Go to comparison',
+ '보관함에서 시안을 가져오거나 새 시안을 추가하세요.':'Pick one from My designs or add a new design.',
+ ' · 편집 중':' · Editing',
+ '편집':'Edit',
+ '비교에서 빼기':'Remove from comparison',
+ '빼기':'Remove',
+ '비교 선택':'Select to compare',
+ '✓ 선택됨':'✓ Selected',
+ '선택':'Select',
+ '드래그해서 지우세요. 두 손가락으로 확대하거나 이동할 수 있어요.':'Drag to erase. Use two fingers to zoom or move.',
+ '지운 부분을 문지르면 원래 사진이 돌아옵니다.':'Rub over erased areas to bring the photo back.',
+ '비슷한 색으로 이어진 영역을 누르세요. 허용치가 높을수록 더 많이 지워져요.':'Tap a connected area of similar color. Higher tolerance erases more.',
+ '사진을 끌어 이동하세요. 배율을 누르면 처음 크기로 돌아갑니다.':'Drag to move the photo. Tap the zoom level to reset its size.',
+ '사진을 모두 불러온 뒤 다시 눌러 주세요':'Please try again once all photos have loaded',
+ '잠금을 풀고 편집하세요':'Unlock this item to edit it',
+ '사진을 준비하고 있어요…':'Getting your photo ready…',
+ '사진을 열 수 없어요. 작은 사진으로 다시 시도해 주세요.':'Couldn\'t open the photo. Try a smaller one.',
+ '적용 중…':'Applying…',
+ '적용할 수 없어요. 여유 메모리를 확인하세요.':'Couldn\'t apply. Your device may be low on memory.',
+ '사진에 적용했어요 · 실행 취소 가능':'Applied to your photo · You can undo this',
+ '현재 화면 (추정)':'This screen (estimated)',
+ '사용자 지정':'Custom',
+ '꽃과 식물':'Flowers & plants',
+ '하트와 편지':'Hearts & letters',
+ '리본과 장식':'Ribbons & decor',
+ '동물 친구들':'Animal friends',
+ '과일과 채소':'Fruit & veggies',
+ '디저트':'Desserts',
+ '하늘과 우주':'Sky & space',
+ '바다 여행':'Ocean trip',
+ '나의 소품':'My things',
+ '계절과 축하':'Seasons & celebrations',
+ '작은 취미':'Little hobbies',
+ '간식과 요리':'Snacks & meals',
+ '소중한 소품':'Treasured things',
+ '여행과 풍경':'Travel & scenery',
+ // artwork names
+ '웃는 보라꽃 미소 flower':'Smiling purple flower',
+ '핑크 하트 사랑 heart':'Pink heart',
+ '노랑 반짝 별 star':'Yellow sparkle star',
+ '데이지 꽃':'Daisy flower',
+ '분홍 벚꽃':'Pink cherry blossom',
+ '해바라기 꽃':'Sunflower',
+ '튤립 꽃':'Tulip flower',
+ '행운 네잎클로버':'Lucky four-leaf clover',
+ '작은 새싹':'Little sprout',
+ '선인장 화분':'Potted cactus',
+ '물방울 버섯':'Polka-dot mushroom',
+ '꽃다발 리본':'Bouquet with ribbon',
+ '토끼 bunny':'Bunny',
+ '치즈 고양이 cat':'Ginger cat',
+ '강아지 dog':'Puppy dog',
+ '꼬마 곰돌이 bear':'Little bear',
+ '판다':'Panda',
+ '아기 돼지':'Baby pig',
+ '개구리':'Frog',
+ '병아리':'Chick',
+ '코알라':'Koala',
+ '호랑이':'Tiger',
+ '햄스터':'Hamster',
+ '펭귄':'Penguin',
+ '빨간 사과 apple':'Red apple',
+ '딸기 strawberry':'Strawberry',
+ '복숭아 peach':'Peach',
+ '노란 배':'Yellow pear',
+ '레몬':'Lemon',
+ '체리 앵두':'Cherries',
+ '수박':'Watermelon',
+ '포도':'Grapes',
+ '오렌지 귤':'Orange',
+ '아보카도':'Avocado',
+ '당근':'Carrot',
+ '바나나':'Banana',
+ '딸기 케이크':'Strawberry cake',
+ '도넛':'Donut',
+ '초코칩 쿠키':'Chocolate chip cookie',
+ '아이스크림 콘':'Ice cream cone',
+ '막대 아이스크림':'Ice cream bar',
+ '카라멜 푸딩':'Caramel pudding',
+ '버블티':'Bubble tea',
+ '딸기 우유':'Strawberry milk',
+ '따뜻한 커피':'Hot coffee',
+ '막대사탕':'Lollipop',
+ '크루아상 빵':'Croissant',
+ '토스트 식빵':'Toast',
+ '햇살 해':'Sunshine',
+ '보름달 달':'Full moon',
+ '초승달 별':'Crescent moon and star',
+ '뭉게구름':'Fluffy cloud',
+ '비구름':'Rain cloud',
+ '무지개':'Rainbow',
+ '토성 행성':'Planet Saturn',
+ '별똥별 유성':'Shooting star',
+ '구름 뒤 햇님':'Sun behind a cloud',
+ '눈송이 겨울':'Winter snowflake',
+ '우주 로켓':'Space rocket',
+ '우주선 UFO':'UFO spaceship',
+ '분홍 문어':'Pink octopus',
+ '아기 고래':'Baby whale',
+ '해파리':'Jellyfish',
+ '꽃게':'Crab',
+ '열대어 물고기':'Tropical fish',
+ '불가사리':'Starfish',
+ '진주 조개':'Pearl shell',
+ '바다 거북이':'Sea turtle',
+ '오리 튜브':'Duck float',
+ '돛단배':'Sailboat',
+ '구명 튜브':'Life ring',
+ '파도 물방울':'Wave and droplets',
+ '천사 날개 하트':'Angel wing heart',
+ '큐피드 화살 하트':'Cupid\'s arrow heart',
+ '겹하트 사랑':'Double love hearts',
+ '반짝이는 하트':'Sparkling heart',
+ '무지개 하트':'Rainbow heart',
+ '행복한 하트':'Happy heart',
+ '하트 풍선':'Heart balloon',
+ '러브레터 편지':'Love letter',
+ '하트 자물쇠':'Heart lock',
+ '사랑의 열쇠':'Key to love',
+ '하트 말풍선':'Heart speech bubble',
+ '아픈 하트 밴드':'Bandaged heart',
+ '분홍 리본 bow':'Pink ribbon bow',
+ '발레 리본':'Ballet ribbon',
+ '체크 리본':'Checkered ribbon',
+ '사탕 캔디':'Wrapped candy',
+ '세 개의 반짝이 별':'Three sparkling stars',
+ '다이아 보석':'Diamond gem',
+ '작은 왕관':'Little crown',
+ '다섯 별':'Five-pointed star',
+ '펑 터진 별':'Star burst',
+ '나비 butterfly':'Butterfly',
+ '음표 음악':'Music note',
+ '체인 고리':'Chain links',
+ '필름 카메라':'Film camera',
+ '폴라로이드 사진':'Polaroid photo',
+ '헤드폰 음악':'Headphones music',
+ '카세트 테이프':'Cassette tape',
+ '스마트폰 휴대폰':'Smartphone',
+ '게임기':'Game console',
+ '노트북 컴퓨터':'Laptop computer',
+ '편지 일기장 책':'Diary book',
+ '연필':'Pencil',
+ '가방 배낭':'Backpack bag',
+ '탁상 알람시계':'Alarm clock',
+ '선글라스':'Sunglasses',
+ '방긋 미소':'Gentle smile',
+ '신난 웃음':'Excited laugh',
+ '찡긋 윙크':'Playful wink',
+ '고양이 입':'Cat mouth',
+ '시무룩 슬픔':'Gloomy sad face',
+ '사랑 하트눈':'Heart eyes love',
+ '졸려 잠':'Sleepy face',
+ '눈물 울음':'Crying tears',
+ '화남 분노':'Angry face',
+ '별눈 감동':'Starry eyes',
+ '깜짝 놀람':'Surprised face',
+ '메롱 장난':'Silly tongue out',
+ '크리스마스 트리':'Christmas tree',
+ '산타 모자':'Santa hat',
+ '눈사람 겨울':'Winter snowman',
+ '크리스마스 양말':'Christmas stocking',
+ '생일 선물':'Birthday gift',
+ '파티 모자':'Party hat',
+ '생일 촛불':'Birthday candle',
+ '할로윈 유령':'Halloween ghost',
+ '호박 할로윈':'Halloween pumpkin',
+ '여름 수박바':'Summer watermelon ice pop',
+ '단풍잎 가을':'Autumn maple leaf',
+ '봄 우산':'Spring umbrella',
+ '축구공':'Soccer ball',
+ '농구공':'Basketball',
+ '테니스 공':'Tennis ball',
+ '그림 팔레트':'Paint palette',
+ '음악 기타':'Music guitar',
+ '여행 캐리어':'Travel suitcase',
+ '캠핑 텐트':'Camping tent',
+ '열기구':'Hot air balloon',
+ '종이 비행기':'Paper airplane',
+ '케이크 포크':'Cake fork',
+ '독서 펼친 책':'Open book reading',
+ '여행 지도':'Travel map',
+ '딸기 모자 토끼 bunny':'Strawberry hat bunny',
+ '졸린 턱시도 고양이 cat':'Sleepy tuxedo cat',
+ '꿀벌 벌꿀 bee':'Honey bee',
+ '윙크 팬케이크 핫케이크':'Winking pancakes',
+ '잠자는 별 구름 밤':'Sleeping star on a cloud',
+ '하트 체리 리본 방울':'Heart cherry ribbon',
+ '숲속 여우 fox':'Forest fox',
+ '아기 사슴 밤비':'Baby deer',
+ '하얀 북극 물개 바다':'White seal',
+ '아기 젖소 우유':'Baby cow',
+ '양털 구름 양':'Fluffy sheep',
+ '도토리 다람쥐':'Acorn squirrel',
+ '정원 달팽이':'Garden snail',
+ '행운 무당벌레':'Lucky ladybug',
+ '밤 부엉이':'Night owl',
+ '분홍 홍학 플라밍고':'Pink flamingo',
+ '삼각 김밥 주먹밥':'Triangle rice ball',
+ '웃는 계란 프라이':'Smiling fried egg',
+ '붕어빵 겨울':'Fish-shaped bun',
+ '막대 당고 떡':'Dango skewer',
+ '버터 소금빵 프레첼':'Salted butter pretzel',
+ '감자튀김':'French fries',
+ '치즈 햄버거':'Cheeseburger',
+ '페퍼로니 피자':'Pepperoni pizza',
+ '초콜릿 바':'Chocolate bar',
+ '따끈한 라면':'Hot ramen noodles',
+ '빨간 장미 꽃':'Red rose flower',
+ '은방울꽃':'Lily of the valley',
+ '라벤더 허브':'Lavender herb',
+ '붉은 체리 열매 가지':'Red berry branch',
+ '도토리':'Acorn',
+ '대나무 숲':'Bamboo forest',
+ '행복 화분 식물':'Happy potted plant',
+ '네잎 꽃 화관':'Flower wreath',
+ '단풍나무':'Maple tree',
+ '수련 연꽃':'Water lily lotus',
+ '향수병':'Perfume bottle',
+ '거울 손거울':'Hand mirror',
+ '진주 목걸이':'Pearl necklace',
+ '보석 반지':'Gem ring',
+ '운동화 신발':'Sneakers shoes',
+ '야구 모자':'Baseball cap',
+ '작은 지갑':'Little wallet',
+ '아날로그 손목시계':'Wristwatch',
+ '꽃무늬 머그잔':'Floral mug',
+ '편지 우체통':'Mailbox',
+ '바닷가 등대':'Seaside lighthouse',
+ '유럽 작은 집':'Little European house',
+ '여행 여권':'Travel passport',
+ '캠핑 모닥불':'Campfire',
+ '설산 산맥':'Snowy mountains',
+ '바닷가 파라솔':'Beach parasol',
+ '관람차 놀이공원':'Ferris wheel',
+ '노란 택시 자동차':'Yellow taxi car',
+ '미니 기차 기관차':'Mini train',
+ '보물 지도 나침반':'Treasure compass'
+}
+const langKey='Wallkit:lang'
+let langSaved=null
+try{langSaved=localStorage.getItem(langKey)}catch{}
+if(langSaved!=='ko'&&langSaved!=='en')langSaved=null
+let lang=langSaved||(/^ko\b/i.test(navigator.language||'')?'ko':'en')
+function t(s,values,to=lang){
+ let out=to==='en'&&Object.hasOwn(EN,s)?EN[s]:s
+ return values?out.replace(/\{(\w)\}/g,(_,k)=>values[k]):out
+}
+// Same as t(), for the text and attributes inside a piece of HTML.
+const th=html=>lang==='ko'?html:html.replace(/[^<>"]*[가-힣][^<>"]*/g,s=>t(s))
+// Device names
+function dn(n){
+ if(lang==='ko')return n
+ if(Object.hasOwn(EN,n))return EN[n]
+ return n.replace('내부','(inner)').replace('외부','(cover)').replace('퀀텀','Quantum').replace('노트북','Laptop').replace('공통','Generic').replace('기타','Other')
+  .replace(/(\d+)세대/,(_,d)=>'('+d+(d%10===1&&d!=='11'?'st':d%10===2&&d!=='12'?'nd':d%10===3&&d!=='13'?'rd':'th')+' gen)')
+}
 const paths={
 템플릿:'M3 3H11V12H3ZM15 3H21V8H15ZM3 16H11V21H3ZM15 12H21V21H15Z',
 shuffle10:'M3 6H6C11 6 13 18 18 18H21M17 14L21 18L17 22M3 18H6Q8 18 10 15M14 9Q16 6 18 6H21M17 2L21 6L17 10',
@@ -194,7 +794,8 @@ let state={device:screen112()||presets.find(d=>d[0]==='iPhone 17'),bg:'#FFFFFF',
 let sel=null,tab='배경',mode=0,z=1,historyList=[],pos=-1,images=[],hue=266,sat=0,val=1,eyedrop=false,scheduled=false,toastTimer,panX=0,panY=0
 function toast(t){el('toast').textContent=t;clearTimeout(toastTimer);toastTimer=setTimeout(()=>el('toast').textContent='',2300)}
 let draftToken=null,storeDB=null,dirty=false,saveTimer,revision=0,lastSaved='',fontAssets={},typing=null,typedAt=0
-function statusText(s){let b=el('draft');b.textContent=s;b.title='이 브라우저에 현재 작업 저장 · '+s}
+let statusKey='불러오는 중'
+function statusText(s){let b=el('draft');statusKey=s;b.textContent=t(s);b.title=t('이 브라우저에 현재 작업 저장 · ')+t(s)}
 function openStorage(){return new Promise((resolve,reject)=>{
  let open=indexedDB.open('wallkit.local.v6:'+location.pathname.replace(/index[.]html$/,''),1)
  open.onupgradeneeded=()=>{open.result.createObjectStore('draft');open.result.createObjectStore('assets')}
@@ -219,7 +820,7 @@ function flushDraft(){
  clearTimeout(saveTimer)
  if(!dirty)return
  let version=++revision
- function fail(){if(version===revision){dirty=true;statusText('저장 실패');toast('자동 저장 실패 · 저장 공간을 확인하세요')}}
+ function fail(){if(version===revision){dirty=true;statusText('저장 실패');toast(t('자동 저장 실패 · 저장 공간을 확인하세요'))}}
  try{
   let refs=assetMap(state),json=JSON.stringify(state),tx=storeDB.transaction(['draft','assets'],'readwrite'),assets=tx.objectStore('assets')
   tx.onabort=fail
@@ -231,7 +832,7 @@ function flushDraft(){
   tx.oncomplete=()=>{complete();success()}
   keys.onsuccess=()=>{try{
    if((prior.result??null)!==draftToken){
-    tx.onabort=()=>{storeDB=null;statusText('저장 충돌');toast('다른 탭에서 저장됨 · 현재 작업은 PNG로 내려받으세요')};tx.abort();return
+    tx.onabort=()=>{storeDB=null;statusText('저장 충돌');toast(t('다른 탭에서 저장됨 · 현재 작업은 PNG로 내려받으세요'))};tx.abort();return
    }
    drafts.put(next,'version')
    let old=new Set(keys.result)
@@ -260,11 +861,11 @@ async function boot(){
  try{storeDB=await openStorage();let loaded=await loadDraft()
  storeDB.onversionchange=()=>{storeDB.close();storeDB=null;statusText('저장 꺼짐')}
  statusText(loaded?'저장됨':'자동 저장')
- if(loaded)toast('이전에 저장한 작업을 불러왔어요')
- }catch{storeDB=null;statusText('저장 꺼짐');toast('이 브라우저에서는 작업을 복구하거나 저장할 수 없어요')}
+ if(loaded)toast(t('이전에 저장한 작업을 불러왔어요'))
+ }catch{storeDB=null;statusText('저장 꺼짐');toast(t('이 브라우저에서는 작업을 복구하거나 저장할 수 없어요'))}
  finally{document.body.inert=false;lastSaved=JSON.stringify(state);refresh();commit()}
 }
-el('draft').onclick=()=>{if(!storeDB)return toast('자동 저장 불가 · 완성한 이미지는 다운로드해 주세요');dirty=true;statusText('저장 중');flushDraft()}
+el('draft').onclick=()=>{if(!storeDB)return toast(t('자동 저장 불가 · 완성한 이미지는 다운로드해 주세요'));dirty=true;statusText('저장 중');flushDraft()}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)flushDraft()})
 window.addEventListener('pagehide',flushDraft)
 function commit(group=null){
@@ -285,31 +886,31 @@ function fitCover(a,w,h){let im=images[a.value];Object.assign(a,{crop:'none',cro
 function choose(device){state.device=device;for(let a of state.items)if(a.type==='photo'&&a.cover)fitCover(a,device[1],device[2]);z=1;D.close();refresh();commit()}
 const categories=['전체','폰','태블릿','노트북']
 let category=0,brand='전체'
-const normalizeName=s=>s.toLowerCase().normalize('NFKC').replace(/스마트폰|휴대폰/g,'폰').replace(/아이폰/g,'iphone').replace(/갤럭시/g,'galaxy').replace(/애플/g,'apple').replace(/삼성/g,'samsung').replace(/구글/g,'google').replace(/엘지/g,'lg').replace(/샤오미/g,'xiaomi').replace(/레노버/g,'lenovo').replace(/서피스/g,'surface').replace(/마이크로소프트/g,'microsoft').replace(/그램/g,'gram').replace(/맥북/g,'macbook').replace(/아이패드/g,'ipad').replace(/픽셀/g,'pixel').replace(/플러스|plus/g,'+').replace(/프로/g,'pro').replace(/맥스/g,'max').replace(/노트(?!북)/g,'note').replace(/울트라/g,'ultra').replace(/미니/g,'mini').replace(/에어/g,'air').replace(/마이크로소프트/g,'microsoft').replace(/에이수스/g,'asus').replace(/아수스/g,'asus').replace(/델/g,'dell').replace(/소니/g,'sony').replace(/레드미/g,'redmi').replace(/포코/g,'poco').replace(/듀오/g,'duo').replace(/폴드/g,'fold').replace(/플립/g,'flip').replace(/갤탭|탭/g,'tab').replace(/z(fold|flip)/g,'$1').replace(/galaxy북/g,'galaxybook').replace(/커버/g,'외부').replace(/메인/g,'내부').replace(/인치|세대|[\s·()_-]/g,'').replace(/(galaxy)z(fold|flip)/g,'$1$2').replace(/(\d)[×*x](?=\d{3})/g,'$1')
+const normalizeName=s=>s.toLowerCase().normalize('NFKC').replace(/\b(?:cover|outer)\b/g,'외부').replace(/\b(?:main|inner)\b/g,'내부').replace(/\btablets?\b/g,'태블릿').replace(/\b(?:laptops?|notebooks?)\b/g,'노트북').replace(/\b(?:smart)?phones?\b/g,'폰').replace(/\bquantum/g,'퀀텀').replace(/\bgeneric\b/g,'공통').replace(/(\d)(?:st|nd|rd|th)\b/g,'$1').replace(/\bgen(?:eration)?(?=\s|$)/g,'').replace(/스마트폰|휴대폰/g,'폰').replace(/아이폰/g,'iphone').replace(/갤럭시/g,'galaxy').replace(/애플/g,'apple').replace(/삼성/g,'samsung').replace(/구글/g,'google').replace(/엘지/g,'lg').replace(/샤오미/g,'xiaomi').replace(/레노버/g,'lenovo').replace(/서피스/g,'surface').replace(/마이크로소프트/g,'microsoft').replace(/그램/g,'gram').replace(/맥북/g,'macbook').replace(/아이패드/g,'ipad').replace(/픽셀/g,'pixel').replace(/플러스|plus/g,'+').replace(/프로/g,'pro').replace(/맥스/g,'max').replace(/노트(?!북)/g,'note').replace(/울트라/g,'ultra').replace(/미니/g,'mini').replace(/에어/g,'air').replace(/마이크로소프트/g,'microsoft').replace(/에이수스/g,'asus').replace(/아수스/g,'asus').replace(/델/g,'dell').replace(/소니/g,'sony').replace(/레드미/g,'redmi').replace(/포코/g,'poco').replace(/듀오/g,'duo').replace(/폴드/g,'fold').replace(/플립/g,'flip').replace(/갤탭|탭/g,'tab').replace(/z(fold|flip)/g,'$1').replace(/galaxy북/g,'galaxybook').replace(/커버/g,'외부').replace(/메인/g,'내부').replace(/인치|세대|[\s·()_-]/g,'').replace(/(galaxy)z(fold|flip)/g,'$1$2').replace(/(\d)[×*x](?=\d{3})/g,'$1')
 const catalog=presets.map(([n,w,h],i)=>{let [c,b]=meta[i];return {n,w,h,c,b,key:normalizeName(n+' '+b+' '+categories[c]+' '+w+' '+h+' '+w)}})
 function deviceTabs(){
  let bar=el('categories');bar.replaceChildren()
- categories.forEach((v,i)=>btn(bar,v,()=>{category=i;brand='전체';el('search').value='';deviceTabs();models()},v,i===category?'on':''))
- let f=el('brand');f.replaceChildren();f.add(new Option('제조사 전체','전체'))
- for(let name of new Set(catalog.filter(d=>!category||d.c===category).map(d=>d.b)))f.add(new Option(name,name))
+ categories.forEach((v,i)=>btn(bar,t(v),()=>{category=i;brand='전체';el('search').value='';deviceTabs();models()},t(v),i===category?'on':''))
+ let f=el('brand');f.replaceChildren();f.add(new Option(t('제조사 전체'),'전체'))
+ for(let name of new Set(catalog.filter(d=>!category||d.c===category).map(d=>d.b)))f.add(new Option(dn(name),name))
  f.value=brand;f.onchange=()=>{brand=f.value;models()}
 }
 function results(q){let terms=q.trim().split(/\s+/).map(normalizeName);let exact=normalizeName(q);let hits=catalog.filter(d=>(!category||d.c===category)&&(brand==='전체'||brand===d.b)&&terms.every(t=>d.key.includes(t)));if(exact){let i=hits.findIndex(d=>normalizeName(d.n)===exact);if(i>0)hits.unshift(...hits.splice(i,1))}return hits}
 function models(){let m=el('models');m.replaceChildren();m.scrollTop=0
- let matches=results(el('search').value);el('count').textContent=matches.length+'개'
- function row(n,w,h,c){let b=btn(m,n,()=>{el('dw').value=w;el('dh').value=h;apply(n)},'<span>'+n+'</span><small>'+w+' × '+h+'</small>',state.device[0]===n?'activeDevice':'');b.title=categories[c]+' · '+n}
+ let matches=results(el('search').value);el('count').textContent=t('{n}개 기종',{n:matches.length})
+ function row(n,w,h,c){let b=btn(m,dn(n),()=>{el('dw').value=w;el('dh').value=h;apply(n)},'<span>'+dn(n)+'</span><small>'+w+' × '+h+'</small>',state.device[0]===n?'activeDevice':'');b.title=t(categories[c])+' · '+dn(n)}
  if(!el('search').value&&!category&&brand==='전체'){let current=screen112();if(current)row(...current,0)}
- if(!matches.length)m.innerHTML='<p class="muted">일치하는 기종이 없어요. 전체 탭에서 검색하거나 아래에 해상도를 직접 입력하세요.</p>'
+ if(!matches.length)m.innerHTML=th('<p class="muted">일치하는 기종이 없어요. 전체 탭에서 검색하거나 아래에 해상도를 직접 입력하세요.</p>')
  let i=0,prev=''
  function next(){let end=Math.min(i+45,matches.length)
  for(;i<end;i++){let {n,w,h,c,b}=matches[i],label=categories[c]+' · '+b
- if(prev!==label){m.insertAdjacentHTML('beforeend','<h4>'+label+'</h4>');prev=label}row(n,w,h,c)}
- if(i<matches.length){let more=btn(m,'더 보기',()=>{more.remove();next()},'더 보기 ('+(matches.length-i)+')','box wide')}}
+ if(prev!==label){m.insertAdjacentHTML('beforeend','<h4>'+t(categories[c])+' · '+dn(b)+'</h4>');prev=label}row(n,w,h,c)}
+ if(i<matches.length){let more=btn(m,t('더 보기'),()=>{more.remove();next()},t('더 보기 (')+(matches.length-i)+')','box wide')}}
  next()}
 el('device').onclick=()=>{category=0;brand='전체';deviceTabs();el('search').value='';el('dw').value=state.device[1];el('dh').value=state.device[2];models();D.showModal()}
 
 el('search').oninput=models;el('swap').onclick=()=>{let a=el('dw'),b=el('dh');[a.value,b.value]=[b.value,a.value]}
-function apply(n){let w=+el('dw').value,h=+el('dh').value;if(![w,h].every(x=>Number.isInteger(x)&&x>=64&&x<=8192)||w*h>16777216)return alert('한 변은 64~8192px, 전체는 16,777,216픽셀 이하로 입력해 주세요.');choose([n,w,h])}
+function apply(n){let w=+el('dw').value,h=+el('dh').value;if(![w,h].every(x=>Number.isInteger(x)&&x>=64&&x<=8192)||w*h>16777216)return alert(t('한 변은 64~8192px, 전체는 16,777,216픽셀 이하로 입력해 주세요.'));choose([n,w,h])}
 el('apply').onclick=()=>apply('사용자 지정')
 const drawings={}
 function createArt(){
@@ -655,16 +1256,16 @@ function color8(parent,label,init,change){
  b.oninput=()=>change(b.value,b);b.onchange=()=>{typing=null};parent.append(b);return b
 }
 function photoControls(a){
- btn(P,'배경 지우기',()=>begin12(a),a.mask12==null?'배경 지우기':'배경 지우기 · 복원','box wide').id='cutStart'
- P.insertAdjacentHTML('beforeend','<h3>모양 자르기</h3><div class="masks8" id="cropModes"></div>')
+ btn(P,t('배경 지우기'),()=>begin12(a),a.mask12==null?t('배경 지우기'):t('배경 지우기 · 복원'),'box wide').id='cutStart'
+ P.insertAdjacentHTML('beforeend',th('<h3>모양 자르기</h3><div class="masks8" id="cropModes"></div>'))
  for(let [k,label] of Object.entries(cropModes)){
   let path=photoPaths[k]||({wide:'M0 12H100V88H0Z',tall:'M12 0H88V100H12Z',none:'M0 14H100V86H0Z M8 22V78H92V22Z'})[k]||'M0 0H100V100H0Z'
-  btn(el('cropModes'),label,()=>{setCrop(a,k);commit();panel()},'<svg viewBox="0 0 100 100" fill="currentColor" fill-rule="evenodd"><path d="'+path+'"/></svg>'+label,(a.crop||'none')===k?'active8':'')
+  btn(el('cropModes'),t(label),()=>{setCrop(a,k);commit();panel()},'<svg viewBox="0 0 100 100" fill="currentColor" fill-rule="evenodd"><path d="'+path+'"/></svg>'+t(label),(a.crop||'none')===k?'active8':'')
  }
  if(a.crop&&a.crop!=='none'){
-  slider8(P,'사진 확대',a,'cropZoom',1,5,.01,1,v=>v.toFixed(2)+'×',commit)
-  for(let key of ['cropX','cropY'])slider8(P,key==='cropX'?'좌우 위치':'상하 위치',a,key,-1,1,.01,0,v=>Math.round(v*100)+'%',commit)
-  P.insertAdjacentHTML('beforeend','<p class="muted">모양 안에서 사진을 더 움직이려면 확대해 보세요. 원본을 누르면 자르기가 해제됩니다.</p>')
+  slider8(P,t('사진 확대'),a,'cropZoom',1,5,.01,1,v=>v.toFixed(2)+'×',commit)
+  for(let key of ['cropX','cropY'])slider8(P,key==='cropX'?t('좌우 위치'):t('상하 위치'),a,key,-1,1,.01,0,v=>Math.round(v*100)+'%',commit)
+  P.insertAdjacentHTML('beforeend',th('<p class="muted">모양 안에서 사진을 더 움직이려면 확대해 보세요. 원본을 누르면 자르기가 해제됩니다.</p>'))
  }
 }
 const designFonts={'주아':'Jua','도현':'Do Hyeon','검은고딕':'Black Han Sans','감자꽃':'Gamja Flower','개구쟁이':'Gaegu','나눔손글씨 펜':'Nanum Pen Script','나눔손글씨 붓':'Nanum Brush Script','고운돋움':'Gowun Dodum','고운바탕':'Gowun Batang','베이글 팻 원':'Bagel Fat One','디필레아':'Diphylleia','하이멜로디':'Hi Melody'}
@@ -687,7 +1288,7 @@ function requestFont(a,exporting=false){
  let ready=webSheets.get(name).then(()=>timeout8(document.fonts.load('32px "'+name+'"',text))).then(list=>{
   if(!list.length)throw Error('font missing')
   paint();return true
- }).catch(()=>{if(!exporting)toast('웹폰트 연결 실패 · 기본 글꼴로 표시 중');return false}).finally(()=>fontWait.delete(id))
+ }).catch(()=>{if(!exporting)toast(t('웹폰트 연결 실패 · 기본 글꼴로 표시 중'));return false}).finally(()=>fontWait.delete(id))
  fontWait.set(id,ready);return ready
 }
 function warmFonts(){for(let a of state.items)if(a.type==='text'&&webNames.has(a.font))requestFont(a)}
@@ -726,16 +1327,16 @@ function textFX(props,onChange){
  function controls(){
   box.replaceChildren()
   let row=document.createElement('div');row.className='choices8';box.append(row)
-  for(let [k,title] of [['left','왼쪽'],['center','가운데'],['right','오른쪽']])btn(row,title,()=>{props.align=k;controls();onChange()},title,(props.align||'center')===k?'active8':'')
+  for(let [k,title] of [['left','왼쪽'],['center','가운데'],['right','오른쪽']])btn(row,t(title),()=>{props.align=k;controls();onChange()},t(title),(props.align||'center')===k?'active8':'')
   for(let [key,label,def,color] of [['edge','테두리',8,'#ffffff'],['shade','그림자',15,'#322546'],['plate','배경',true,'#ffffff']]){
    let line=document.createElement('div');line.className='row';box.append(line)
-   btn(line,label,()=>{props[key]=props[key]?0:def;controls();onChange()},(props[key]?'✓ ':'＋ ')+label,'wide '+(props[key]?'active8':'box'))
-   color8(line,label+' 색상',props[key+'Color']||color,(v,input)=>{props[key+'Color']=v;if(!props[key]){props[key]=def;input.onchange=()=>{typing=null;controls()}}onChange(input)})
-   if(props[key])slider8(box,key==='edge'?'두께':key==='shade'?'흐림':'배경 불투명도',props,key==='plate'?'plateAlpha':key,key==='plate'?0:1,key==='plate'?1:key==='edge'?24:50,key==='plate'?.01:1,key==='plate'?.85:def,v=>Math.round(v*(key==='plate'?100:1))+'%',onChange)
+   btn(line,t(label),()=>{props[key]=props[key]?0:def;controls();onChange()},(props[key]?'✓ ':'＋ ')+t(label),'wide '+(props[key]?'active8':'box'))
+   color8(line,t(label)+t(' 색상'),props[key+'Color']||color,(v,input)=>{props[key+'Color']=v;if(!props[key]){props[key]=def;input.onchange=()=>{typing=null;controls()}}onChange(input)})
+   if(props[key])slider8(box,key==='edge'?t('두께'):key==='shade'?t('흐림'):t('배경 불투명도'),props,key==='plate'?'plateAlpha':key,key==='plate'?0:1,key==='plate'?1:key==='edge'?24:50,key==='plate'?.01:1,key==='plate'?.85:def,v=>Math.round(v*(key==='plate'?100:1))+'%',onChange)
   }
-  slider8(box,'자간',props,'spacing',-10,50,1,0,v=>v+'%',onChange)
-  slider8(box,'줄 간격',props,'leading',.8,2.4,.05,1.2,v=>v.toFixed(2),onChange)
-  btn(box,'효과 초기화',()=>{for(let k of ['align','edge','shade','plate','plateAlpha','edgeColor','shadeColor','plateColor','spacing','leading'])delete props[k];controls();onChange()},'효과 초기화','wide muted')
+  slider8(box,t('자간'),props,'spacing',-10,50,1,0,v=>v+'%',onChange)
+  slider8(box,t('줄 간격'),props,'leading',.8,2.4,.05,1.2,v=>v.toFixed(2),onChange)
+  btn(box,t('효과 초기화'),()=>{for(let k of ['align','edge','shade','plate','plateAlpha','edgeColor','shadeColor','plateColor','spacing','leading'])delete props[k];controls();onChange()},t('효과 초기화'),'wide muted')
  }
  controls()
 }
@@ -748,12 +1349,12 @@ function artColors(a){
 }
 function artEditor(a,parent){
  let wrap=document.createElement('div');wrap.className='artEditor8'
- let head=document.createElement('div');head.className='row';head.textContent='그림 색상';wrap.append(head)
- btn(head,'원래 색상으로',()=>{delete a.palette;commit();panel()},'초기화','muted')
+ let head=document.createElement('div');head.className='row';head.textContent=t('그림 색상');wrap.append(head)
+ btn(head,t('원래 색상으로'),()=>{delete a.palette;commit();panel()},t('초기화'),'muted')
  let colors=document.createElement('div');colors.className='chips8';wrap.append(colors)
  for(let [i,source] of artColors(a).entries()){
   let initial=a.palette?.[source]||source
-  color8(colors,'색상 '+(i+1)+' · '+source,initial,(value,input)=>{a.palette={...a.palette,[source]:value};commit(input)})
+  color8(colors,t('색상 ')+(i+1)+' · '+source,initial,(value,input)=>{a.palette={...a.palette,[source]:value};commit(input)})
  }
  parent.append(wrap)
 }
@@ -833,15 +1434,15 @@ const penMedia127=matchMedia('(max-width:850px)')
 penMedia127.addEventListener?.('change',()=>{if(tab==='그리기')panel()})
 function pens(){
  P.insertAdjacentHTML('beforeend','<div class="tabs" id="pens"></div>')
- for(let n of ['펜','형광펜','지우개'])btn(el('pens'),n,()=>{pen=n;panel();actions()},n,n===pen?'on':'')
- if(pen==='지우개')P.insertAdjacentHTML('beforeend','<p>지우려는 선을 문지르세요. 한 획씩 지워집니다.</p>')
+ for(let n of ['펜','형광펜','지우개'])btn(el('pens'),t(n),()=>{pen=n;panel();actions()},t(n),n===pen?'on':'')
+ if(pen==='지우개')P.insertAdjacentHTML('beforeend',th('<p>지우려는 선을 문지르세요. 한 획씩 지워집니다.</p>'))
  else{
- P.insertAdjacentHTML('beforeend','<input id="brushColor" aria-label="펜 색상" type="color"><h3>굵기 <span id="widthLabel"></span></h3><input id="brushSize" type="range" min="2" max="60" aria-label="펜 굵기">')
+ P.insertAdjacentHTML('beforeend',th('<input id="brushColor" aria-label="펜 색상" type="color"><h3>굵기 <span id="widthLabel"></span></h3><input id="brushSize" type="range" min="2" max="60" aria-label="펜 굵기">'))
  let col=el('brushColor'),size=el('brushSize');col.value=penColor;col.oninput=()=>penColor=col.value
  size.value=penWidth;size.oninput=()=>{penWidth=+size.value;el('widthLabel').textContent=penWidth};size.oninput()
  }
- P.insertAdjacentHTML('beforeend','<p class="muted">캔버스에 그린 후 그리기 종료를 누르면 선을 옮길 수 있어요.</p>')
- const finish=btn(P,'그리기 종료',endPen,'그리기 종료','primary wide finish127')
+ P.insertAdjacentHTML('beforeend',th('<p class="muted">캔버스에 그린 후 그리기 종료를 누르면 선을 옮길 수 있어요.</p>'))
+ const finish=btn(P,t('그리기 종료'),endPen,t('그리기 종료'),'primary wide finish127')
  const anchor=el(pen==='지우개'?'pens':'brushColor')
  function positionFinish(){
   if(mobile())anchor.after(finish)
@@ -898,7 +1499,7 @@ function move125(a,from,to){
  let members=movers128(a)
  if(!members.length)return
  const next=order128(members,to-from)
- if(!differs128(next)){toast('잠긴 레이어나 목록 끝에 도달했어요');return}
+ if(!differs128(next)){toast(t('잠긴 레이어나 목록 끝에 도달했어요'));return}
  if(members.length===1)sel=a
  applyOrder128(next)
 }
@@ -984,21 +1585,21 @@ function bind125(handle,label,row,a,from){
 }
 window.addEventListener('blur',()=>finish125(false))
 function layerPanel(){
- if(!multi&&!extra.size&&state.items.length>1)P.insertAdjacentHTML('beforeend','<p class="muted">왼쪽 손잡이를 위아래로 끌어 순서를 바꾸세요. 위에 있는 레이어가 앞에 보입니다.</p>')
- btn(P,'여러 개 선택',()=>{if(!multi&&extra.size){extra.clear();actions();panel();paint();return}multi=!multi;if(multi)extra.clear();else if(mobile())side.classList.add('closed');panel();actions();paint()},multi?'선택 완료 · '+selection().length:extra.size?'다중 선택 해제':'여러 개 선택','box wide')
- if(multi||extra.size)P.insertAdjacentHTML('beforeend','<p class="muted">선택한 행의 손잡이나 ↑↓로 순서를 바꾸세요. 캔버스에서 선택한 요소를 끌면 함께 움직입니다.</p>')
- if(state.items.some(a=>a.locked))P.insertAdjacentHTML('beforeend','<p class="muted">잠긴 레이어를 넘으려면 자물쇠를 눌러 잠금을 풀어 주세요.</p>')
- if(!state.items.length)P.insertAdjacentHTML('beforeend','<p>아직 추가한 요소가 없어요.</p>')
+ if(!multi&&!extra.size&&state.items.length>1)P.insertAdjacentHTML('beforeend',th('<p class="muted">왼쪽 손잡이를 위아래로 끌어 순서를 바꾸세요. 위에 있는 레이어가 앞에 보입니다.</p>'))
+ btn(P,t('여러 개 선택'),()=>{if(!multi&&extra.size){extra.clear();actions();panel();paint();return}multi=!multi;if(multi)extra.clear();else if(mobile())side.classList.add('closed');panel();actions();paint()},multi?t('선택 완료 · ')+selection().length:extra.size?t('다중 선택 해제'):t('여러 개 선택'),'box wide')
+ if(multi||extra.size)P.insertAdjacentHTML('beforeend',th('<p class="muted">선택한 행의 손잡이나 ↑↓로 순서를 바꾸세요. 캔버스에서 선택한 요소를 끌면 함께 움직입니다.</p>'))
+ if(state.items.some(a=>a.locked))P.insertAdjacentHTML('beforeend',th('<p class="muted">잠긴 레이어를 넘으려면 자물쇠를 눌러 잠금을 풀어 주세요.</p>'))
+ if(!state.items.length)P.insertAdjacentHTML('beforeend',th('<p>아직 추가한 요소가 없어요.</p>'))
  state.items.slice().reverse().forEach((a,i)=>{
  let row=document.createElement('div');row.className='row layerRow';P.append(row)
- let label=a.type==='photo'?'사진':a.type==='art'?drawings[a.value].name:String(a.value)
+ let label=a.type==='photo'?t('사진'):a.type==='art'?t(drawings[a.value].name):String(a.value)
  let active=sel===a||extra.has(a)
- let handle=btn(row,label.slice(0,16)+' 순서 이동',()=>toggleLayer(a),'<svg viewBox="0 0 20 24" width="20" height="24" fill="currentColor" aria-hidden="true"><path d="M5 4h3v3H5zM12 4h3v3h-3zM5 10h3v3H5zM12 10h3v3h-3zM5 16h3v3H5zM12 16h3v3h-3z"/></svg>','handle125')
+ let handle=btn(row,t('{n} 순서 이동',{n:label.slice(0,16)}),()=>toggleLayer(a),'<svg viewBox="0 0 20 24" width="20" height="24" fill="currentColor" aria-hidden="true"><path d="M5 4h3v3H5zM12 4h3v3h-3zM5 10h3v3H5zM12 10h3v3h-3zM5 16h3v3H5zM12 16h3v3h-3z"/></svg>','handle125')
  handle.disabled=!!a.locked||((multi||extra.size)&&!active)||state.items.length<2
  let b=btn(row,label,()=>toggleLayer(a),'','layer '+(active?'on':''));b.disabled=!!a.locked
  if(!handle.disabled)bind125(handle,b,row,a,i)
- b.textContent=(active?'✓ ':'')+(state.items.length-i)+'　'+label.slice(0,16)
- btn(row,a.locked?'잠금 해제':'잠금',()=>lockLayers([a],!a.locked),icon(a.locked?'lock':'unlock'),a.locked?'locked':'')
+ b.textContent=(active?'✓ ':'')+(state.items.length-i)+'　'+label.slice(0,lang==='en'?28:16)
+ btn(row,a.locked?t('잠금 해제'):t('잠금'),()=>lockLayers([a],!a.locked),icon(a.locked?'lock':'unlock'),a.locked?'locked':'')
  })
 }
 function clearDrag(){
@@ -1048,7 +1649,7 @@ for(let a of state.items)drawLayer(c,a,edit)
 if(edit)drawUI(c,w,h)}
 const bounds=new WeakMap()
 function paint(){if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;draw(ctx,true);if(activeView.mode!=='off'&&!touches.size&&!stroke)updateView()})}
-function layout(){let [n,w,h]=state.device,t=el('stage'),f=Math.min(t.clientWidth/w,t.clientHeight/h)*z,ds=Math.min(2,devicePixelRatio,2200/(Math.max(w,h)*f));C.style.width=w*f+'px';C.style.height=h*f+'px';C.style.position='absolute';C.style.borderRadius=Math.min(28,w*f*.085,h*f*.085)+'px';let limit=(v,max)=>Math.sign(v)*Math.min(Math.abs(v),Math.max(0,max));panX=limit(panX,(w*f-t.clientWidth)/2);panY=limit(panY,(h*f-t.clientHeight)/2);C.style.transform='translate('+panX+'px,'+panY+'px)';let cw=Math.max(1,Math.round(w*f*ds)),ch=Math.max(1,Math.round(h*f*ds));if(C.width!==cw)C.width=cw;if(C.height!==ch)C.height=ch;el('zoom').textContent=Math.round(f*100)+'%';el('name').textContent=n;el('dims').textContent=w+' × '+h;if(activeView.mode!=='off'){let overlay=el('guide9');for(let k of ['width','height','transform','borderRadius'])overlay.style[k]=C.style[k]}paint()}
+function layout(){let [n,w,h]=state.device,t=el('stage'),f=Math.min(t.clientWidth/w,t.clientHeight/h)*z,ds=Math.min(2,devicePixelRatio,2200/(Math.max(w,h)*f));C.style.width=w*f+'px';C.style.height=h*f+'px';C.style.position='absolute';C.style.borderRadius=Math.min(28,w*f*.085,h*f*.085)+'px';let limit=(v,max)=>Math.sign(v)*Math.min(Math.abs(v),Math.max(0,max));panX=limit(panX,(w*f-t.clientWidth)/2);panY=limit(panY,(h*f-t.clientHeight)/2);C.style.transform='translate('+panX+'px,'+panY+'px)';let cw=Math.max(1,Math.round(w*f*ds)),ch=Math.max(1,Math.round(h*f*ds));if(C.width!==cw)C.width=cw;if(C.height!==ch)C.height=ch;el('zoom').textContent=Math.round(f*100)+'%';el('name').textContent=dn(n);el('dims').textContent=w+' × '+h;if(activeView.mode!=='off'){let overlay=el('guide9');for(let k of ['width','height','transform','borderRadius'])overlay.style[k]=C.style[k]}paint()}
 const previewDialog=el('preview9'),previewOut=el('sample9')
 let activeView={mode:'off',style:'auto',ink:'auto',alerts:false,dense:false},workingView={...activeView}
 const viewModes={off:'배경만',lock:'잠금화면',home:'홈 화면'}
@@ -1089,17 +1690,17 @@ function screenMarkup(view,device,now=new Date(),dark=false){
  let fg=(view.ink==='white'||view.ink==='auto'&&dark)?'#ffffff':'#171823'
  let back=fg==='#ffffff'?'#141624':'#ffffff'
  let time=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0')
- let date=(now.getMonth()+1)+'월 '+now.getDate()+'일 '+('일월화수목금토'[now.getDay()])+'요일'
+ let date=lang==='en'?now.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}):(now.getMonth()+1)+'월 '+now.getDate()+'일 '+('일월화수목금토'[now.getDay()])+'요일'
  let out='<g font-family="system-ui, sans-serif" fill="'+fg+'" stroke-linecap="round" stroke-linejoin="round">'
  function rect(x,y,b,d,r,f=fg,opacity=1){out+='<rect x="'+x+'" y="'+y+'" width="'+b+'" height="'+d+'" rx="'+r+'" fill="'+f+'" opacity="'+opacity+'"/>'}
- function text9(x,y,t,size,weight=500,anchor='middle',color=fg){out+='<text x="'+x+'" y="'+y+'" font-size="'+size+'" font-weight="'+weight+'" text-anchor="'+anchor+'" fill="'+color+'">'+t+'</text>'}
+ function text9(x,y,words,size,weight=500,anchor='middle',color=fg){out+='<text x="'+x+'" y="'+y+'" font-size="'+size+'" font-weight="'+weight+'" text-anchor="'+anchor+'" fill="'+color+'">'+words+'</text>'}
  function path9(d,f=fg,l=2){out+='<path d="'+d+'" fill="none" stroke="'+f+'" stroke-width="'+l+'"/>'}
  function icon9(index,x,y,r,label=false){
   let [bg,d,n]=simIcons[index%simIcons.length]
   out+='<g transform="translate('+x+' '+y+') scale('+(r/24)+')">'
   rect(-12,-11.5,24,24,galaxy?9:5.5,'#000',.12);rect(-12,-12,24,24,galaxy?9:5.5,bg)
   path9(d,'white',1.6);out+='</g>'
-  if(label)text9(x,y+r*.78,n,r*.215,500)
+  if(label)text9(x,y+r*.78,t(n),r*.215,500)
  }
  function status(){
   if(desktop)return
@@ -1124,8 +1725,8 @@ function screenMarkup(view,device,now=new Date(),dark=false){
    let b=Math.min(w*.91,desktop?246:368),x=(w-b)/2,y=desktop?h*.67:Math.min(h*.65,h-182)
    out+='<g transform="translate('+x+' '+y+') scale('+(b/360)+')">'
    rect(0,0,360,68,20,back,.86);icon9(18,34,34,39)
-   text9(65,27,'메시지',15,700,'start');text9(340,26,'지금',11,500,'end')
-   text9(65,48,'오늘도 좋은 하루 보내세요!',14,500,'start');out+='</g>'
+   text9(65,27,t('메시지'),15,700,'start');text9(340,26,t('지금'),11,500,'end')
+   text9(65,48,t('오늘도 좋은 하루 보내세요!'),14,500,'start');out+='</g>'
   }
   if(!tablet&&!desktop){
    let y=h-69
@@ -1137,7 +1738,7 @@ function screenMarkup(view,device,now=new Date(),dark=false){
  function home(){
   if(desktop){
    let mac=device[0].startsWith('MacBook')
-   if(mac){rect(0,0,w,17,0,back,.6);text9(14,12,'파일     편집     보기     이동',9,600,'start');text9(w-16,12,date+'   '+time,9,600,'end')}
+   if(mac){rect(0,0,w,17,0,back,.6);text9(14,12,t('파일     편집     보기     이동'),9,600,'start');text9(w-16,12,date+'   '+time,9,600,'end')}
    else{rect(0,h-30,w,30,0,back,.8);text9(w-16,h-11,time,10,600,'end')}
    let count=view.dense?10:5
    for(let i=0;i<count;i++){let dx=32+Math.floor(i/5)*58;icon9([9,2,7,10,12,17,0,6,13,1][i],mac?w-dx:dx,50+i%5*55,27,true)}
@@ -1182,7 +1783,7 @@ function updateView(){
  let active=activeView.mode!=='off',toggle=el('previewToggle')
  toggle.classList.toggle('live9',active)
  let kind=activeView.style==='auto'?deviceStyle(state.device):activeView.style
- el('viewLabel').textContent=active?(kind==='desktop'&&activeView.mode==='home'?'바탕화면':viewModes[activeView.mode]):'미리보기'
+ el('viewLabel').textContent=active?(kind==='desktop'&&activeView.mode==='home'?t('바탕화면'):t(viewModes[activeView.mode])):t('미리보기')
  el('endView').hidden=!active
  mountView(el('guide9'),activeView,C)
 }
@@ -1201,19 +1802,19 @@ function paintSample(){
 function viewControls(){
  let options=el('modes9');options.replaceChildren()
  for(let [id,name] of Object.entries(viewModes)){
-  let b=btn(options,name,()=>{workingView.mode=id;viewControls()},name,workingView.mode===id?'on':'')
+  let b=btn(options,t(name),()=>{workingView.mode=id;viewControls()},t(name),workingView.mode===id?'on':'')
   b.setAttribute('aria-pressed',String(workingView.mode===id))
   if(id==='home')b.id='homeText'
  }
  let kind=workingView.style==='auto'?deviceStyle(state.device):workingView.style
  el('style9').value=workingView.style;el('ink9').value=workingView.ink
- el('previewDevice').textContent=state.device[0]+' · '+state.device[1]+' × '+state.device[2]
- el('styleAuto').textContent='자동 · '+viewStyles[deviceStyle(state.device)]
- el('switchText').textContent=workingView.mode==='lock'?'알림 표시':'아이콘 많이'
+ el('previewDevice').textContent=dn(state.device[0])+' · '+state.device[1]+' × '+state.device[2]
+ el('styleAuto').textContent=t('자동 · ')+t(viewStyles[deviceStyle(state.device)])
+ el('switchText').textContent=workingView.mode==='lock'?t('알림 표시'):t('아이콘 많이')
  el('switch9').checked=workingView.mode==='lock'?workingView.alerts:workingView.dense
  el('settings9').hidden=workingView.mode==='off'
- el('pin9').textContent=workingView.mode==='off'?'배경만 편집하기':'편집하며 보기'
- el('homeText').textContent=kind==='desktop'?'바탕화면':'홈 화면'
+ el('pin9').textContent=workingView.mode==='off'?t('배경만 편집하기'):t('편집하며 보기')
+ el('homeText').textContent=kind==='desktop'?t('바탕화면'):t('홈 화면')
  paintSample()
 }
 function applyView(next){
@@ -1270,7 +1871,7 @@ async function readPhotos11(files){
  for(let f of files){try{
   let im=await previewPhoto(f),w=state.device[1],h=state.device[2],u=Math.min(w,h)
   tab='사진';add(item('photo',images.push(im)-1,.5,.5,Math.min(.85,.85*h*im.width/(u*im.height))))
- }catch{toast('사진을 열 수 없습니다')}}
+ }catch{toast(t('사진을 열 수 없습니다'))}}
 }
 async function exportPNG(event,scene=state,id=0){
  let out=document.createElement('canvas'),snapshot=JSON.parse(JSON.stringify(scene)),sources=images.slice()
@@ -1278,7 +1879,7 @@ async function exportPNG(event,scene=state,id=0){
  try{
   let webText=snapshot.items.filter(a=>a.type==='text'&&webNames.has(a.font))
   if(webText.length){let done=await Promise.all(webText.map(a=>requestFont(a,true)))
-  if(done.some(ok=>!ok)&&!confirm('웹폰트를 불러오지 못했습니다. 기본 글꼴로 저장할까요?'))return}
+  if(done.some(ok=>!ok)&&!confirm(t('웹폰트를 불러오지 못했습니다. 기본 글꼴로 저장할까요?')))return}
   out.width=snapshot.device[1];out.height=snapshot.device[2]
   let c=out.getContext('2d');c.imageSmoothingQuality='high';drawBase(c,snapshot)
   for(let a of snapshot.items){
@@ -1289,12 +1890,12 @@ async function exportPNG(event,scene=state,id=0){
   if(!blob)throw Error('png')
   let link=document.createElement('a');link.download='Wallkit-'+(id?'v'+id+'-':'')+out.width+'x'+out.height+'.png'
   link.href=URL.createObjectURL(blob);link.click();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
- }catch{toast('저장 실패 · 사진이나 해상도를 확인하세요')}
+ }catch{toast(t('저장 실패 · 사진이나 해상도를 확인하세요'))}
  finally{out.width=1;el('save').disabled=false}
 }
 el('save').onclick=exportPNG
 
-el('reset').onclick=()=>{state.items=[];deselect();state.bg='#FFFFFF';state.gradient=false;mode=0;tab='배경';z=1;refresh();commit();toast('새 배경을 만들었어요 · 실행 취소 가능')}
+el('reset').onclick=()=>{state.items=[];deselect();state.bg='#FFFFFF';state.gradient=false;mode=0;tab='배경';z=1;refresh();commit();toast(t('새 배경을 만들었어요 · 실행 취소 가능'))}
 function refresh(){layout();panel();actions()}
 function add(a){deselect();sel=a;state.items.push(a);if(mobile())side.classList.add('closed');refresh();commit()}
 function remove(){
@@ -1309,21 +1910,21 @@ function duplicate(){
 }
 function reorder(d){applyOrder128(order128(selection(),d))}
 function actions(){A.replaceChildren()
-if(tab==='그리기'){btn(A,'그리기 종료',endPen,pen+' · 그리기 종료','doneDraw');return}
+if(tab==='그리기'){btn(A,t('그리기 종료'),endPen,t(pen)+t(' · 그리기 종료'),'doneDraw');return}
 if(!sel||sel.locked)return
-if(extra.size)A.insertAdjacentHTML('beforeend','<span class="counter">'+selection().length+'개</span>')
+if(extra.size)A.insertAdjacentHTML('beforeend','<span class="counter">'+t('{n}개 선택',{n:selection().length})+'</span>')
 else{
-if(['art','photo','text'].includes(sel.type))btn(A,sel.type==='art'?'그림 색상':sel.type==='photo'?'사진 편집 · 배경 지우기':'글자 효과',openProperties,icon('edit8'))
+if(['art','photo','text'].includes(sel.type))btn(A,sel.type==='art'?t('그림 색상'):sel.type==='photo'?t('사진 편집 · 배경 지우기'):t('글자 효과'),openProperties,icon('edit8'))
 }
-btn(A,'앞으로',()=>reorder(1),icon('up')).disabled=!differs128(order128(selection(),1))
-btn(A,'뒤로',()=>reorder(-1),icon('down')).disabled=!differs128(order128(selection(),-1))
+btn(A,t('앞으로'),()=>reorder(1),icon('up')).disabled=!differs128(order128(selection(),1))
+btn(A,t('뒤로'),()=>reorder(-1),icon('down')).disabled=!differs128(order128(selection(),-1))
 if(!extra.size){
-btn(A,'15° 회전',()=>{sel.cover=false;sel.r+=Math.PI/12;commit()},icon('rotate'))
-btn(A,'좌우 반전',()=>flip('flipX'),icon('flipX'))
-btn(A,'상하 반전',()=>flip('flipY'),icon('flipY'))}
-btn(A,'복제',duplicate,icon('copy'))
-btn(A,'잠금',()=>lockLayers(selection(),true),icon('lock'))
-btn(A,'삭제',remove,icon('trash'))}
+btn(A,t('15° 회전'),()=>{sel.cover=false;sel.r+=Math.PI/12;commit()},icon('rotate'))
+btn(A,t('좌우 반전'),()=>flip('flipX'),icon('flipX'))
+btn(A,t('상하 반전'),()=>flip('flipY'),icon('flipY'))}
+btn(A,t('복제'),duplicate,icon('copy'))
+btn(A,t('잠금'),()=>lockLayers(selection(),true),icon('lock'))
+btn(A,t('삭제'),remove,icon('trash'))}
 function pick(a){if(a?.locked||a&&a===sel)return;deselect();if(a)side.scrollTop=0;sel=a;if(a?.type==='art'){marking=false;shelfMode='전체';faces=2;stickerQuery=''}else if(a?.type==='emoji'){faces=0;stickerQuery=''}if(a)tab=({photo:'사진',text:'텍스트',emoji:'스티커',art:'스티커',line:'레이어'})[a.type];actions();panel();paint()}
 let touches=new Map(),start
 function point(e){let r=C.getBoundingClientRect();return [(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.width]}
@@ -1396,7 +1997,7 @@ C.onpointerup=C.onpointercancel=C.onlostpointercapture=e=>{
  let deleting=dragBin&&binHot&&e.type==='pointerup'&&e.clientX>=binRect.left&&e.clientX<=binRect.right&&e.clientY>=binRect.top&&e.clientY<=binRect.bottom
  clearDrag()
  if(touches.size&&sel){start={...sel,p:touches.values().next().value,handle:false,members:selection().map(a=>({a,x:a.x,y:a.y}))};paint();return}
- start=null;if(deleting){remove();toast('삭제했어요 · 실행 취소 가능');return}
+ start=null;if(deleting){remove();toast(t('삭제했어요 · 실행 취소 가능'));return}
  commit();if(!touches.size&&sel&&el('size'))el('size').value=sel.size}
 C.ondblclick=()=>{if(sel){side.classList.remove('closed');panel();el('words')?.focus()}}
 
@@ -1407,15 +2008,15 @@ function fromColor(){let [r,g,b]=rgb(state[mode?'end':'bg']).map(n=>n/255),v=Mat
 function setHex(h,live=false){state[mode?'end':'bg']=h.toUpperCase();if(!live)fromColor();sync(live);if(live)paint();else commit()}
 function sync(live=false){if(!el('sv'))return;if(!live)colorShelf();let h=state[mode?'end':'bg'];el('sv').style.backgroundColor='hsl('+hue+' 100% 50%)';el('sv').firstChild.style.cssText='left:'+sat*100+'%;top:'+(1-val)*100+'%;background:'+h;el('hue').firstChild.style.cssText='left:'+hue/3.6+'%;top:50%;background:hsl('+hue+' 100% 50%)';el('hex').value=h;el('chip').style.background=h;rgb(h).forEach((v,i)=>el('rgb'+i).value=v);document.querySelectorAll('.palette button').forEach(b=>b.classList.toggle('chosen',b.title===h));if(el('start')){el('start').style.background=state.bg;el('end').style.background=state.end}}
 function background(){P.insertAdjacentHTML('beforeend','<div class="tabs" id="types"></div>')
-;['단색','그라데이션'].forEach((s,i)=>btn(el('types'),s,()=>{state.gradient=!!i;mode=0;panel();commit()},s,i===+state.gradient?'on':''))
-if(state.gradient){P.insertAdjacentHTML('beforeend','<div class="row" style="margin-bottom:16px" id="stops"></div>');['start','end'].forEach((k,i)=>btn(el('stops'),i?'끝 색상':'시작 색상',()=>{mode=i;panel()},'','wide '+(i===mode?'chosen':'')).id=k)}
-P.insertAdjacentHTML('beforeend','<div id="sv"><div class="dot"></div></div><div id="hue"><div class="dot"></div></div><div class="row"><div class="field"><span id="chip"></span><input id="hex" aria-label="HEX" maxlength="7"></div><button class="box" id="eye" title="스포이드">'+icon('drop')+'</button></div><div class="row rgb">'+['R','G','B'].map((v,i)=>'<label class="field">'+v+'<input type="number" min="0" max="255" id="rgb'+i+'"></label>').join('')+'</div><div id="myColors"></div><hr><h3>색상 팔레트</h3><div class="palette"></div>')
+;['단색','그라데이션'].forEach((s,i)=>btn(el('types'),t(s),()=>{state.gradient=!!i;mode=0;panel();commit()},t(s),i===+state.gradient?'on':''))
+if(state.gradient){P.insertAdjacentHTML('beforeend','<div class="row" style="margin-bottom:16px" id="stops"></div>');['start','end'].forEach((k,i)=>btn(el('stops'),i?t('끝 색상'):t('시작 색상'),()=>{mode=i;panel()},'','wide '+(i===mode?'chosen':'')).id=k)}
+P.insertAdjacentHTML('beforeend',th('<div id="sv"><div class="dot"></div></div><div id="hue"><div class="dot"></div></div><div class="row"><div class="field"><span id="chip"></span><input id="hex" aria-label="HEX" maxlength="7"></div><button class="box" id="eye" title="스포이드">')+icon('drop')+'</button></div><div class="row rgb">'+['R','G','B'].map((v,i)=>'<label class="field">'+v+'<input type="number" min="0" max="255" id="rgb'+i+'"></label>').join('')+th('</div><div id="myColors"></div><hr><h3>색상 팔레트</h3><div class="palette"></div>'))
 for(let v of 'FFFFFF D6D6DB A2A2AC 73737D 4B4B55 29292F 000000 FFA8B9 FFC39E FFE596 ABE8BA 98DDF2 B2BDFF D2B0FF FF5474 FF904A FFCD39 50CA89 48AEF6 6873FF A064F6 D62C59 E25B32 D79917 218B65 246FCE 4744CB 7C38D0'.split(' ')){let h='#'+v;btn($('.palette'),h,()=>setHex(h),'').style.background=h}
 for(let id of ['sv','hue']){let a=el(id);function update(e){let r=a.getBoundingClientRect(),x=clamp((e.clientX-r.left)/r.width);if(id==='sv'){sat=x;val=1-clamp((e.clientY-r.top)/r.height)}else hue=x*360;setHex(hsv(),true)}
 a.onpointerdown=e=>{a.setPointerCapture(e.pointerId);update(e)};a.onpointermove=e=>{if(a.hasPointerCapture(e.pointerId))update(e)};a.onlostpointercapture=()=>{colorShelf();commit()}}
 el('hex').onchange=e=>{let h=e.target.value.trim().replace('#','');if(/^[a-f0-9]{6}$/i.test(h))setHex('#'+h);else sync()}
 for(let i=0;i<3;i++)el('rgb'+i).onchange=()=>setHex(hex([0,1,2].map(j=>clamp(+el('rgb'+j).value,0,255))))
-el('eye').onclick=async()=>{if(window.EyeDropper){try{setHex((await new EyeDropper().open()).sRGBHex);return}catch(e){if(e.name==='AbortError')return}}eyedrop=true;C.style.cursor='crosshair';toast('배경화면에서 색을 선택하세요')}
+el('eye').onclick=async()=>{if(window.EyeDropper){try{setHex((await new EyeDropper().open()).sRGBHex);return}catch(e){if(e.name==='AbortError')return}}eyedrop=true;C.style.cursor='crosshair';toast(t('배경화면에서 색을 선택하세요'))}
 fromColor();sync()}
 const stickers=[
 '🌷 🌸 🌼 🌻 🌹 🪻 🪷 🍀 🌿 🌱 🌵 🍄 🌈 🌙 ⭐️ ☀️ ☁️ ❄️ 🌊 🌏 🪐 💫 ✨ ⚡️ 🔥 🫧 🎀 🩷 ❤️ 🧡 💛 💚 🩵 💜 🤍 🖤 💖 💌 🫶 🫰 😍 🥹 😊 🥰 😂 😎 🥳 🤩 😴 😇 🐰 🐻 🐱 🐶 🐼 🐹 🐨 🦊 🐯 🐸 🐥 🦋 🐝 🐳 🪼 🦕 🍓 🍒 🍑 🍎 🍋 🍊 🍉 🥑 🍞 🍰 🍩 🍦 🍭 🧋 ☕️ 🎧 🎨 📸 🎮 🎵 🧸 ⚽️ 🪩 👑 🏝️ 🚀 ✈️ 🎈'.split(' '),
@@ -1440,7 +2041,7 @@ const tone=/[🏻-🏿]/u
 const menus=[{'추천':stickers[0],...Object.fromEntries(Object.entries(emojiDB).filter(([k])=>k!=='피부색'))},faceDB]
 let stickerCategory=['추천','기본 · 인기'],stickerQuery='',stickerLimit=48,toneFilter='',expanded=false
 const shortcuts=[['✨','😀','💗','👋','🧑','🐱','🌷','🍓','✈️','🌙','🎉','🎧','✅','🏳️'],['♡','◡̈','♥','ฅ','ʕ','ㅠ','و','ಠ','!','ᴢ','ﾉ','☆']]
-const catAliases=['인기 추천','기쁨 미소 즐거움 행복 웃음 웃는 귀여운 smile happy','사랑 좋아해 하트 키스 러브 heart love','냥이 고양이 cat 야옹','토끼 곰 강아지 멍멍 동물 귀여운 rabbit dog bear','눈물 울음 우는 슬퍼 슬픈 sad cry','파이팅 화이팅 힘내 응원','분노 화난 짜증 angry','놀란 깜짝 당황 놀람','잠 졸림 수면 sleep','안녕 인사 포옹 hug','별 반짝 하트 꽃 리본 꾸미기 특수문자 star']
+const catAliases=['인기 추천 popular','기쁨 미소 즐거움 행복 웃음 웃는 귀여운 smile happy laugh cute','사랑 좋아해 하트 키스 러브 heart love kiss like','냥이 고양이 cat 야옹 kitty kitten meow','토끼 곰 강아지 멍멍 동물 귀여운 rabbit dog bear bunny puppy animal cute','눈물 울음 우는 슬퍼 슬픈 sad cry tears crying','파이팅 화이팅 힘내 응원 cheer fighting go strong','분노 화난 짜증 angry mad grumpy annoyed','놀란 깜짝 당황 놀람 surprised shocked wow','잠 졸림 수면 sleep sleepy tired night','안녕 인사 포옹 hug hello hi bye wave','별 반짝 하트 꽃 리본 꾸미기 특수문자 star sparkle heart flower ribbon bow decor symbol']
 const basic=s=>s.replace(/[🏻-🏿\uFE0F]/gu,'')
 const fold=s=>s.toLowerCase().normalize('NFKC').replace(/\uFE0F/g,'')
 const lookup=new Map()
@@ -1518,6 +2119,1687 @@ for(let line of `🐱🐈😺😸😹😻😼😽🙀😿😾 냥이 야옹 고�
 🇰🇷 태극기 대한민국 한국 korea
 🇺🇸 미국 성조기 usa
 🇯🇵 일본 일장기 japan`.split('\n')){let [chars,...words]=line.split(' ');if(/^\p{Regional_Indicator}/u.test(chars))tag(chars,words.join(' '));else for(let c of basic(chars))tag(c,words.join(' '))}
+// English search words (from Unicode CLDR via emojibase)
+for(let line of `😀 grinning face cheerful cheery grin happy laugh nice smile smiling teeth
+😃 grinning face big eyes awesome grin happy mouth open smile smiling teeth yay
+😄 grinning face smiling eyes eye grin happy laugh lol mouth open smile
+😁 beaming face smiling eyes eye grin grinning happy nice smile teeth
+😆 grinning squinting face closed eyes haha hahaha happy laugh lol mouth open rofl smile smiling
+😅 grinning face sweat cold dejected excited mouth nervous open smile smiling stress stressed
+🤣 rolling floor laughing crying face funny haha happy hehe hilarious joy laugh lmao lol rofl roflmao tear
+😂 face tears joy crying feels funny haha happy hehe hilarious laugh lmao lol rofl roflmao tear
+🙂 slightly smiling face happy smile
+🙃 upside down face hehe smile
+🫠 melting face disappear dissolve embarrassed haha heat hot liquid lol melt sarcasm sarcastic
+😉 winking face flirt heartbreaker sexy slide tease wink winks
+😊 smiling face eyes blush eye glad satisfied smile
+😇 smiling face halo angel angelic angels blessed fairy fairytale fantasy happy innocent peaceful smile spirit tale
+🥰 smiling face hearts 3 adore crush heart ily love romance smile you
+😍 smiling face heart eyes 143 bae eye feels hearts ily kisses love romance romantic smile xoxo
+🤩 star struck excited eyes face grinning smile starry eyed wow
+😘 face blowing kiss adorbs bae flirt heart ily love lover miss muah romantic smooch xoxo you
+😗 kissing face 143 date dating flirt ily kiss love smooch smooches xoxo you
+☺ smiling face happy outlined relaxed smile
+😚 kissing face closed eyes 143 bae blush date dating eye flirt ily kisses smooches xoxo
+😙 kissing face smiling eyes 143 closed date dating eye flirt ily kiss kisses love night smile
+🥲 smiling face tear glad grateful happy joy pain proud relieved smile smiley touched
+😋 face savoring food delicious eat full hungry savor smile smiling tasty um yum yummy
+😛 face tongue awesome cool nice party stuck out sweet
+😜 winking face tongue crazy epic eye funny joke loopy nutty party stuck out wacky weirdo wink yolo
+🤪 zany face crazy eye eyes goofy large small
+😝 squinting face tongue closed eye eyes gross horrible omg stuck out taste whatever yolo
+🤑 money mouth face paid
+🤗 smiling face open hands hug hugging
+🤭 face hand over mouth giggle giggling oops realization secret shock sudden surprise whoops
+🫢 face open eyes hand over mouth amazement awe disbelief embarrass gasp omg quiet scared shock surprise
+🫣 face peeking eye captivated embarrass hide hiding peek peep scared shy stare
+🤫 shushing face quiet shh shush
+🤔 thinking face chin consider hmm ponder pondering wondering
+🫡 saluting face ok good luck ma am respect salute sir troops yes
+🤐 zipper mouth face keep quiet secret shut zip
+🤨 face raised eyebrow disapproval disbelief distrust emoji hmm mild skeptic skeptical skepticism surprise what
+😐 neutral face awkward blank deadpan expressionless fine jealous meh oh shade straight unamused unhappy unimpressed whatever
+😑 expressionless face awkward dead fine inexpressive jealous meh not oh omg straight uh unhappy unimpressed whatever
+😶 face without mouth awkward blank expressionless mouthless mute quiet secret silence silent speechless
+🫥 dotted line face depressed disappear hidden hide introvert invisible meh whatever wtv
+😶‍🌫 face clouds absentminded fog head
+😏 smirking face boss dapper flirt homie kidding leer shade slick sly smirk smug snicker suave suspicious swag
+😒 unamused face bored fine jealous jel jelly pissed smh ugh uhh unhappy weird whatever
+🙄 face rolling eyes eyeroll shade ugh whatever
+😬 grimacing face awk awkward dentist grimace grinning smile smiling
+😮‍💨 face exhaling blow blowing exhale exhausted gasp groan relief sigh smiley smoke whisper whistle
+🤥 lying face liar lie pinocchio
+🫨 shaking face crazy daze earthquake omg panic shock surprise vibrate whoa wow
+🙂‍↔ head shaking horizontally no shake
+🙂‍↕ head shaking vertically nod yes
+😌 relieved face calm peace relief zen
+😔 pensive face awful bored dejected died disappointed losing lost sad sucks
+😪 sleepy face crying good night sad sleep sleeping tired
+🤤 drooling face
+😴 sleeping face bed bedtime good goodnight nap night sleep tired whatever yawn zzz
+🫩 face bags under eyes bored exhausted fatigued late sleepy tired weary
+😷 face medical mask cold dentist dermatologist doctor dr germs medicine sick
+🤒 face thermometer ill sick
+🤕 face head bandage hurt injury ouch
+🤢 nauseated face gross nasty sick vomit
+🤮 face vomiting barf ew gross puke sick spew throw up vomit
+🤧 sneezing face fever flu gesundheit sick sneeze
+🥵 hot face dying feverish heat panting red faced stroke sweating tongue
+🥶 cold face blue faced freezing frostbite icicles subzero teeth
+🥴 woozy face dizzy drunk eyes intoxicated mouth tipsy uneven wavy
+😵 face crossed out eyes dead dizzy feels knocked sick tired
+😵‍💫 face spiral eyes confused dizzy hypnotized omg smiley trouble whoa woah woozy
+🤯 exploding head blown explode mind mindblown no shocked way
+🤠 cowboy hat face cowgirl
+🥳 partying face bday birthday celebrate celebration excited happy hat hooray horn party
+🥸 disguised face disguise eyebrow glasses incognito moustache mustache nose person spy tache tash
+😎 smiling face sunglasses awesome beach bright bro chilling cool rad relaxed shades slay smile style swag win
+🤓 nerd face brainy clever expert geek gifted glasses intelligent smart
+🧐 face monocle classy fancy rich stuffy wealthy
+😕 confused face befuddled confusing dunno frown hm meh not sad sorry sure
+🫤 face diagonal mouth confused confusion disappointed doubt doubtful frustrated frustration meh skeptical unsure whatever wtv
+😟 worried face anxious butterflies nerves nervous sad stress stressed surprised worry
+🙁 slightly frowning face frown sad
+☹ frowning face frown sad
+😮 face open mouth believe forgot omg shocked surprised sympathy unbelievable unreal whoa wow you
+😯 hushed face epic omg stunned surprised whoa woah
+😲 astonished face cost no omg shocked totally way
+😳 flushed face amazed awkward crazy dazed dead disbelief embarrassed geez heat hot impressed jeez what wow
+🫪 distorted face anxiety bloated panic shocked surprised vulnerable
+🥺 pleading face begging big eyes mercy not please pretty puppy sad why
+🥹 face holding back tears admiration aww cry embarrassed feelings grateful gratitude joy please proud resist sad
+😦 frowning face open mouth caught frown guard scared scary surprise what wow
+😧 anguished face forgot scared scary stressed surprise unhappy what wow
+😨 fearful face afraid anxious blame fear scared worried
+😰 anxious face sweat blue cold eek mouth nervous open rushed scared yikes
+😥 sad but relieved face anxious call close complicated disappointed not sweat time whew
+😢 crying face awful cry feels miss sad tear triste unhappy
+😭 loudly crying face bawling cry sad sob tear tears unhappy
+😱 face screaming fear epic fearful munch scared scream screamer shocked surprised woah
+😖 confounded face annoyed confused cringe distraught feels frustrated mad sad
+😣 persevering face concentrate concentration focus headache persevere
+😞 disappointed face awful blame dejected fail losing sad unhappy
+😓 downcast face sweat close cold feels headache nervous sad scared yikes
+😩 weary face crying fail feels hungry mad nooo sad sleepy tired unhappy
+😫 tired face cost feels nap sad sneeze
+🥱 yawning face bedtime bored goodnight nap night sleep sleepy tired whatever yawn zzz
+😤 face steam from nose anger angry feels fume fuming furious fury mad triumph unhappy won
+😡 enraged face anger angry feels mad maddening pouting rage red shade unhappy upset
+😠 angry face anger blame feels frustrated mad maddening rage shade unhappy upset
+🤬 face symbols mouth censor cursing cussing mad pissed swearing
+😈 smiling face horns demon devil evil fairy fairytale fantasy purple shade smile tale
+👿 angry face horns demon devil evil fairy fairytale fantasy imp mischievous purple shade tale
+💀 skull body dead death face fairy fairytale i m lmao monster tale yolo
+☠ skull crossbones bone dead death face monster
+💩 pile poo bs comic doo dung face fml monster poop smelly smh stink stinks stinky turd
+🤡 clown face
+👹 ogre creature devil face fairy fairytale fantasy mask monster scary tale
+👺 goblin angry creature face fairy fairytale fantasy mask mean monster tale
+👻 ghost boo creature excited face fairy fairytale fantasy halloween haunting monster scary silly tale
+👽 alien creature extraterrestrial face fairy fairytale fantasy monster space tale ufo
+👾 alien monster creature extraterrestrial face fairy fairytale fantasy game gamer games pixelated space tale ufo
+🤖 robot face monster
+😺 grinning cat animal face mouth open smile smiling
+😸 grinning cat smiling eyes animal eye face grin smile
+😹 cat tears joy animal face laugh laughing lol tear
+😻 smiling cat heart eyes animal eye face love smile
+😼 cat wry smile animal face ironic
+😽 kissing cat animal closed eye eyes face kiss
+🙀 weary cat animal face oh surprised
+😿 crying cat animal cry face sad tear
+😾 pouting cat animal face
+🙈 see no evil monkey embarrassed face forbidden forgot gesture hide omg prohibited scared secret smh watch
+🙉 hear no evil monkey animal ears face forbidden gesture listen not prohibited secret shh tmi
+🙊 speak no evil monkey animal face forbidden gesture not oops prohibited quiet secret stealth
+🫫 cracking face breaking crumbling masking resilience reveal tension transformation
+💌 love letter heart mail romance valentine
+💘 heart arrow 143 adorbs cupid date emotion ily love romance valentine
+💝 heart ribbon 143 anniversary emotion ily kisses valentine xoxo
+💖 sparkling heart 143 emotion excited good ily kisses morning night sparkle xoxo
+💗 growing heart 143 emotion excited heartpulse ily kisses muah nervous pulse xoxo
+💓 beating heart 143 cardio emotion heartbeat ily love pulsating pulse
+💞 revolving hearts 143 adorbs anniversary emotion heart
+💕 two hearts 143 anniversary date dating emotion heart ily kisses love loving xoxo
+💟 heart decoration 143 emotion hearth purple white
+❣ heart exclamation bang heavy mark punctuation
+💔 broken heart break crushed emotion heartbroken lonely sad
+❤‍🔥 heart fire burn love lust sacred
+❤‍🩹 mending heart healthier improving recovering recuperating well
+❤ red heart emotion love
+🩷 pink heart 143 adorable cute emotion ily like love special sweet
+🧡 orange heart 143
+💛 yellow heart 143 cardiac emotion ily love
+💚 green heart 143 emotion ily love romantic
+💙 blue heart 143 emotion ily love romance
+🩵 light blue heart 143 cute cyan emotion ily like love sky special teal
+💜 purple heart 143 bestest emotion ily love
+🤎 brown heart 143
+🖤 black heart evil wicked
+🩶 grey heart 143 emotion gray ily love silver slate special
+🤍 white heart 143
+💋 kiss mark dating emotion heart kissing lips romance sexy
+💯 hundred points 100 true agree clearly definitely faithful fleek full keep perfect point score truth yup
+💢 anger symbol angry comic mad upset
+🫯 fight cloud argument brawl debate disagreement ruckus wrestle
+💥 collision bomb boom collide comic explode
+💫 dizzy comic shining shooting star stars
+💦 sweat droplets comic drip droplet drops splashing squirt water wet work workout
+💨 dashing away cloud comic dash fart fast go gone gotta running smoke
+🕳 hole
+💬 speech balloon bubble comic dialog message sms talk text typing
+👁‍🗨 eye speech bubble balloon witness
+🗨 left speech bubble balloon dialog
+🗯 right anger bubble angry balloon mad
+💭 thought balloon bubble cartoon cloud comic daydream decisions dream idea invent invention realize think thoughts wonder
+💤 zzz comic good goodnight night sleep sleeping sleepy tired
+👋 waving hand bye cya g2g greetings gtg hello hey hi later outtie ttfn ttyl wave yo you
+🤚 raised back hand backhand
+🖐 hand fingers splayed finger raised stop
+✋ raised hand 5 five high stop
+🖖 vulcan salute finger hand hands
+🫱 rightwards hand handshake hold reach right rightward shake
+🫱‍🫲 handshake agreement deal hand meeting shake
+🫲 leftwards hand handshake hold left leftward reach shake
+🫳 palm down hand dismiss drop dropped pick shoo up
+🫴 palm up hand beckon catch come hold know lift me offer tell
+🫷 leftwards pushing hand block five halt high hold leftward pause push refuse slap stop wait
+🫸 rightwards pushing hand block five halt high hold pause push refuse rightward slap stop wait
+👌 ok hand awesome bet dope fleek fosho got gotcha legit okay pinch rad sure sweet three
+🤌 pinched fingers gesture hand hold huh interrogation patience relax sarcastic ugh what zip
+🤏 pinching hand amount bit fingers little small sort
+✌ victory hand peace v
+🤞 crossed fingers cross finger hand luck
+🫰 hand index finger thumb crossed 3 expensive heart love money snap
+🤟 love you gesture ily fingers hand three
+🤘 sign horns finger hand rock
+🤙 call me hand shaka hang loose
+👈 backhand index pointing left finger hand point
+👉 backhand index pointing right finger hand point
+👆 backhand index pointing up finger hand point
+🖕 middle finger hand
+👇 backhand index pointing down finger hand point
+☝ index pointing up finger hand point this
+🫵 index pointing at viewer finger hand poke you
+👍 thumbs up 1 good hand like thumb yes
+👎 thumbs down 1 bad dislike good hand no nope thumb
+✊ raised fist clenched hand punch solidarity
+👊 oncoming fist absolutely agree boom bro bruh bump clenched correct hand knuckle pound punch rock ttyl
+🤛 left facing fist leftwards
+🤜 right facing fist rightwards
+👏 clapping hands applause approval awesome clap congrats congratulations excited good great hand homie job nice prayed well yay
+🙌 raising hands celebration gesture hand hooray praise raised
+🫶 heart hands 3 love you
+👐 open hands hand hug jazz swerve
+🤲 palms up together cupped dua hands pray prayer wish
+🤝 handshake agreement deal hand meeting shake
+🙏 folded hands appreciate ask beg blessed bow cmon five gesture hand high please pray thanks thx
+✍ writing hand write
+💅 nail polish bored care cosmetics done makeup manicure whatever
+🤳 selfie camera phone
+💪 flexed biceps arm beast bench bodybuilder bro curls flex gains gym jacked muscle press ripped strong weightlift
+🦾 mechanical arm accessibility prosthetic
+🦿 mechanical leg accessibility prosthetic
+🦵 leg bent foot kick knee limb
+🦶 foot ankle feet kick stomp
+👂 ear body ears hear hearing listen listening sound
+🦻 ear hearing aid accessibility hard
+👃 nose body noses nosey odor smell smells
+🧠 brain intelligent smart
+🫀 anatomical heart beat cardiology heartbeat organ pulse real red
+🫁 lungs breath breathe exhalation inhalation lung organ respiration
+🦷 tooth dentist pearly teeth white
+🦴 bone bones dog skeleton wishbone
+👀 eyes body eye face googly look looking omg peep see seeing
+👁 eye 1 body one
+👅 tongue body lick slurp
+👄 mouth beauty body kiss kissing lips lipstick
+🫦 biting lip anxious bite fear flirt flirting kiss lipstick nervous sexy uncomfortable worried worry
+🫹 leftwards thumb sign grip left neutral point that this
+🫺 rightwards thumb sign grip neutral point right that this
+👶 baby babies children goo infant newborn pregnant young
+🧒 child bright eyed grandchild kid young younger
+👦 boy bright eyed child grandson kid son young younger
+👧 girl virgo bright eyed child daughter granddaughter kid young younger zodiac
+🧑 person adult
+👱 person blond hair haired human
+🧑‍❤‍💋‍🧑 kiss anniversary babe bae couple date dating heart love mwah person romance together xoxo
+🧑‍❤‍🧑 couple heart anniversary babe bae dating kiss love person relationship romance together you
+🧑‍🫯‍🧑 people wrestling combat duel grapple ring tournament wrestle
+🧑‍🦰 person red hair adult
+🧑‍🦱 person curly hair adult
+🧑‍🦳 person white hair adult
+🧑‍🦲 person bald adult
+🧑‍🐰‍🧑 people bunny ears bestie bff counterpart dancer double ear identical pair party partying soulmate twin twinsies
+👨 man adult bro
+🧔 person beard bearded whiskers
+🧔‍♂ man beard bearded whiskers
+👱‍♂ man blond hair haired
+👨‍❤‍💋‍👨 kiss man anniversary babe bae couple date dating heart love mwah person romance together xoxo
+👨‍❤‍👨 couple heart man anniversary babe bae dating kiss love person relationship romance together you
+👨‍🫯‍👨 men wrestling combat duel grapple ring tournament wrestle
+👨‍🦰 man red hair adult bro
+👨‍🦱 man curly hair adult bro
+👨‍🦳 man white hair adult bro
+👨‍🦲 man bald adult bro
+👨‍🐰‍👨 men bunny ears bestie bff counterpart dancer double ear identical pair party partying people soulmate twin twinsies
+👩 woman adult lady
+🧔‍♀ woman beard bearded whiskers
+👱‍♀ woman blond hair haired blonde
+👩‍❤‍💋‍👨 kiss woman man anniversary babe bae couple date dating heart love mwah person romance together xoxo
+👩‍❤‍💋‍👩 kiss woman anniversary babe bae couple date dating heart love mwah person romance together xoxo
+👩‍❤‍👨 couple heart woman man anniversary babe bae dating kiss love person relationship romance together you
+👩‍❤‍👩 couple heart woman anniversary babe bae dating kiss love person relationship romance together you
+👩‍🫯‍👩 women wrestling combat duel grapple ring tournament wrestle
+👩‍🦰 woman red hair adult lady
+👩‍🦱 woman curly hair adult lady
+👩‍🦳 woman white hair adult lady
+👩‍🦲 woman bald adult lady
+👩‍🐰‍👩 women bunny ears bestie bff counterpart dancer double ear identical pair party partying people soulmate twin twinsies
+🧓 older person adult elderly grandparent old wise
+👴 old man adult bald elderly gramps grandfather grandpa wise
+👵 old woman adult elderly grandma grandmother granny lady wise
+🙍 person frowning annoyed disappointed disgruntled disturbed frown frustrated gesture irritated upset
+🙍‍♂ man frowning annoyed disappointed disgruntled disturbed frown frustrated gesture irritated upset
+🙍‍♀ woman frowning annoyed disappointed disgruntled disturbed frown frustrated gesture irritated upset
+🙎 person pouting disappointed downtrodden frown grimace scowl sulk upset whine
+🙎‍♂ man pouting disappointed downtrodden frown grimace scowl sulk upset whine
+🙎‍♀ woman pouting disappointed downtrodden frown grimace scowl sulk upset whine
+🙅 person gesturing no forbidden gesture hand not prohibit
+🙅‍♂ man gesturing no forbidden gesture hand not prohibit
+🙅‍♀ woman gesturing no forbidden gesture hand not prohibit
+🙆 person gesturing ok exercise gesture hand omg
+🙆‍♂ man gesturing ok exercise gesture hand omg
+🙆‍♀ woman gesturing ok exercise gesture hand omg
+💁 person tipping hand fetch flick flip gossip sarcasm sarcastic sassy seriously whatever
+💁‍♂ man tipping hand fetch flick flip gossip sarcasm sarcastic sassy seriously whatever
+💁‍♀ woman tipping hand fetch flick flip gossip sarcasm sarcastic sassy seriously whatever
+🙋 person raising hand gesture here know me pick question raise
+🙋‍♂ man raising hand gesture here know me pick question raise
+🙋‍♀ woman raising hand gesture here know me pick question raise
+🧏 deaf person accessibility ear gesture hear
+🧏‍♂ deaf man accessibility ear gesture hear
+🧏‍♀ deaf woman accessibility ear gesture hear
+🙇 person bowing apology ask beg bow favor forgive gesture meditate meditation pity regret sorry
+🙇‍♂ man bowing apology ask beg bow favor forgive gesture meditate meditation pity regret sorry
+🙇‍♀ woman bowing apology ask beg bow favor forgive gesture meditate meditation pity regret sorry
+🤦 person facepalming again bewilder disbelief exasperation facepalm no not oh omg shock smh
+🤦‍♂ man facepalming again bewilder disbelief exasperation facepalm no not oh omg shock smh
+🤦‍♀ woman facepalming again bewilder disbelief exasperation facepalm no not oh omg shock smh
+🤷 person shrugging doubt dunno guess idk ignorance indifference knows maybe shrug whatever who
+🤷‍♂ man shrugging doubt dunno guess idk ignorance indifference knows maybe shrug whatever who
+🤷‍♀ woman shrugging doubt dunno guess idk ignorance indifference knows maybe shrug whatever who
+🧑‍⚕ health worker doctor healthcare nurse therapist
+👨‍⚕ man health worker doctor healthcare nurse therapist
+👩‍⚕ woman health worker doctor healthcare nurse therapist
+🧑‍🎓 student graduate
+👨‍🎓 man student graduate
+👩‍🎓 woman student graduate
+🧑‍🏫 teacher instructor lecturer professor
+👨‍🏫 man teacher instructor lecturer professor
+👩‍🏫 woman teacher instructor lecturer professor
+🧑‍⚖ judge justice law scales
+👨‍⚖ man judge justice law scales
+👩‍⚖ woman judge justice law scales
+🧑‍🌾 farmer gardener rancher
+👨‍🌾 man farmer gardener rancher
+👩‍🌾 woman farmer gardener rancher
+🧑‍🍳 cook chef
+👨‍🍳 man cook chef
+👩‍🍳 woman cook chef
+🧑‍🔧 mechanic electrician plumber tradesperson
+👨‍🔧 man mechanic electrician plumber tradesperson
+👩‍🔧 woman mechanic electrician plumber tradesperson
+🧑‍🏭 factory worker assembly industrial
+👨‍🏭 man factory worker assembly industrial
+👩‍🏭 woman factory worker assembly industrial
+🧑‍💼 office worker architect business manager white collar
+👨‍💼 man office worker architect business manager white collar
+👩‍💼 woman office worker architect business manager white collar
+🧑‍🔬 scientist biologist chemist engineer mathematician physicist
+👨‍🔬 man scientist biologist chemist engineer mathematician physicist
+👩‍🔬 woman scientist biologist chemist engineer mathematician physicist
+🧑‍💻 technologist coder computer developer inventor software
+👨‍💻 man technologist coder computer developer inventor software
+👩‍💻 woman technologist coder computer developer inventor software
+🧑‍🎤 singer actor entertainer rock rockstar star
+👨‍🎤 man singer actor entertainer rock rockstar star
+👩‍🎤 woman singer actor entertainer rock rockstar star
+🧑‍🎨 artist palette
+👨‍🎨 man artist palette
+👩‍🎨 woman artist palette
+🧑‍✈ pilot plane
+👨‍✈ man pilot plane
+👩‍✈ woman pilot plane
+🧑‍🚀 astronaut rocket space
+👨‍🚀 man astronaut rocket space
+👩‍🚀 woman astronaut rocket space
+🧑‍🚒 firefighter fire firetruck
+👨‍🚒 man firefighter fire firetruck
+👩‍🚒 woman firefighter fire firetruck
+👮 police officer apprehend arrest citation cop law over pulled undercover
+👮‍♂ man police officer apprehend arrest citation cop law over pulled undercover
+👮‍♀ woman police officer apprehend arrest citation cop law over pulled undercover
+🕵 detective sleuth spy
+🕵‍♂ man detective sleuth spy
+🕵‍♀ woman detective sleuth spy
+💂 guard buckingham helmet london palace
+💂‍♂ man guard buckingham helmet london palace
+💂‍♀ woman guard buckingham helmet london palace
+🥷 ninja assassin fight fighter hidden person secret skills sly soldier stealth war
+👷 construction worker build fix hardhat hat man person rebuild remodel repair work
+👷‍♂ man construction worker build fix hardhat hat rebuild remodel repair work
+👷‍♀ woman construction worker build fix hardhat hat man rebuild remodel repair work
+🫅 person crown monarch noble regal royal royalty
+🤴 prince crown fairy fairytale fantasy king royal royalty tale
+👸 princess crown fairy fairytale fantasy queen royal royalty tale
+👳 person wearing turban
+👳‍♂ man wearing turban
+👳‍♀ woman wearing turban
+👲 person skullcap chinese cap gua guapi hat mao pi
+🧕 woman headscarf bandana head hijab kerchief mantilla tichel
+🤵 person tuxedo formal wedding
+🤵‍♂ man tuxedo formal groom wedding
+🤵‍♀ woman tuxedo formal wedding
+👰 person veil wedding
+👰‍♂ man veil wedding
+👰‍♀ woman veil bride wedding
+🤰 pregnant woman
+🫃 pregnant man belly bloated full overeat
+🫄 pregnant person belly bloated full overeat stuffed
+🤱 breast feeding baby mom mother nursing woman
+👩‍🍼 woman feeding baby feed mom mother nanny newborn nursing
+👨‍🍼 man feeding baby dad father feed nanny newborn nursing
+🧑‍🍼 person feeding baby feed nanny newborn nursing parent
+👼 baby angel church face fairy fairytale fantasy tale
+🎅 santa claus christmas celebration fairy fantasy father holiday merry tale xmas
+🤶 mrs claus christmas celebration fairy fantasy holiday merry mother santa tale xmas
+🧑‍🎄 mx claus christmas celebration fairy fantasy holiday merry santa tale xmas
+🦸 superhero good hero superpower
+🦸‍♂ man superhero good hero superpower
+🦸‍♀ woman superhero good hero heroine superpower
+🦹 supervillain bad criminal evil superpower villain
+🦹‍♂ man supervillain bad criminal evil superpower villain
+🦹‍♀ woman supervillain bad criminal evil superpower villain
+🧙 mage fantasy magic play sorcerer sorceress sorcery spell summon witch wizard
+🧙‍♂ man mage fantasy magic play sorcerer sorceress sorcery spell summon witch wizard
+🧙‍♀ woman mage fantasy magic play sorcerer sorceress sorcery spell summon witch wizard
+🧚 fairy fairytale fantasy myth person pixie tale wings
+🧚‍♂ man fairy oberon puck fairytale fantasy myth person pixie tale wings
+🧚‍♀ woman fairy titania fairytale fantasy myth person pixie tale wings
+🧛 vampire dracula blood fangs halloween scary supernatural teeth undead
+🧛‍♂ man vampire blood fangs halloween scary supernatural teeth undead
+🧛‍♀ woman vampire blood fangs halloween scary supernatural teeth undead
+🧜 merperson creature fairytale folklore ocean sea siren trident
+🧜‍♂ merman neptune poseidon triton creature fairytale folklore ocean sea siren trident
+🧜‍♀ mermaid creature fairytale folklore merwoman ocean sea siren trident
+🧝 elf elves enchantment fantasy folklore magic magical myth
+🧝‍♂ man elf elves enchantment fantasy folklore magic magical myth
+🧝‍♀ woman elf elves enchantment fantasy folklore magic magical myth
+🧞 genie djinn fantasy jinn lamp myth rub wishes
+🧞‍♂ man genie djinn fantasy jinn lamp myth rub wishes
+🧞‍♀ woman genie djinn fantasy jinn lamp myth rub wishes
+🧟 zombie apocalypse dead halloween horror scary undead walking
+🧟‍♂ man zombie apocalypse dead halloween horror scary undead walking
+🧟‍♀ woman zombie apocalypse dead halloween horror scary undead walking
+🧌 troll fairy fantasy monster tale trolling
+🫈 hairy creature bigfoot cryptid forest giant sasquatch woodwose yeti
+💆 person getting massage face headache relax relaxing salon soothe spa tension therapy treatment
+💆‍♂ man getting massage face headache relax relaxing salon soothe spa tension therapy treatment
+💆‍♀ woman getting massage face headache relax relaxing salon soothe spa tension therapy treatment
+💇 person getting haircut barber beauty chop cosmetology cut groom hair parlor shears style
+💇‍♂ man getting haircut barber beauty chop cosmetology cut groom hair parlor person shears style
+💇‍♀ woman getting haircut barber beauty chop cosmetology cut groom hair parlor person shears style
+🚶 person walking amble gait hike man pace pedestrian stride stroll walk
+🚶‍♂ man walking amble gait hike pace pedestrian stride stroll walk
+🚶‍♀ woman walking amble gait hike man pace pedestrian stride stroll walk
+🚶‍➡ person walking facing right amble gait hike man pace pedestrian stride stroll walk
+🚶‍♀‍➡ woman walking facing right amble gait hike man pace pedestrian stride stroll walk
+🚶‍♂‍➡ man walking facing right amble gait hike pace pedestrian stride stroll walk
+🧍 person standing stand
+🧍‍♂ man standing stand
+🧍‍♀ woman standing stand
+🧎 person kneeling kneel knees
+🧎‍♂ man kneeling kneel knees
+🧎‍♀ woman kneeling kneel knees
+🧎‍➡ person kneeling facing right kneel knees
+🧎‍♀‍➡ woman kneeling facing right kneel knees
+🧎‍♂‍➡ man kneeling facing right kneel knees
+🧑‍🦯 person white cane accessibility blind probing
+🧑‍🦯‍➡ person white cane facing right accessibility blind probing
+👨‍🦯 man white cane accessibility blind probing
+👨‍🦯‍➡ man white cane facing right accessibility blind probing
+👩‍🦯 woman white cane accessibility blind probing
+👩‍🦯‍➡ woman white cane facing right accessibility blind probing
+🧑‍🦼 person motorized wheelchair accessibility
+🧑‍🦼‍➡ person motorized wheelchair facing right accessibility
+👨‍🦼 man motorized wheelchair accessibility
+👨‍🦼‍➡ man motorized wheelchair facing right accessibility
+👩‍🦼 woman motorized wheelchair accessibility
+👩‍🦼‍➡ woman motorized wheelchair facing right accessibility
+🧑‍🦽 person manual wheelchair accessibility
+🧑‍🦽‍➡ person manual wheelchair facing right accessibility
+👨‍🦽 man manual wheelchair accessibility
+👨‍🦽‍➡ man manual wheelchair facing right accessibility
+👩‍🦽 woman manual wheelchair accessibility
+👩‍🦽‍➡ woman manual wheelchair facing right accessibility
+🏃 person running fast hurry marathon move quick race racing run rush speed
+🏃‍♂ man running fast hurry marathon move quick race racing run rush speed
+🏃‍♀ woman running fast hurry marathon move quick race racing run rush speed
+🏃‍➡ person running facing right fast hurry marathon move quick race racing run rush speed
+🏃‍♀‍➡ woman running facing right fast hurry marathon move quick race racing run rush speed
+🏃‍♂‍➡ man running facing right fast hurry marathon move quick race racing run rush speed
+🧑‍🩰 ballet dancer
+💃 woman dancing dance dancer elegant festive flair flamenco groove let s salsa tango
+🕺 man dancing dance dancer elegant festive flair flamenco groove let s salsa tango
+🕴 person suit levitating business
+👯 people bunny ears bestie bff counterpart dancer double ear identical pair party partying soulmate twin twinsies
+👯‍♂ men bunny ears bestie bff counterpart dancer double ear identical pair party partying people soulmate twin twinsies
+👯‍♀ women bunny ears bestie bff counterpart dancer double ear identical pair party partying people soulmate twin twinsies
+🧖 person steamy room day luxurious pamper relax sauna spa steam steambath unwind
+🧖‍♂ man steamy room day luxurious pamper relax sauna spa steam steambath unwind
+🧖‍♀ woman steamy room day luxurious pamper relax sauna spa steam steambath unwind
+🧗 person climbing climb climber mountain rock scale up
+🧗‍♂ man climbing climb climber mountain rock scale up
+🧗‍♀ woman climbing climb climber mountain rock scale up
+🤺 person fencing fencer sword
+🏇 horse racing jockey racehorse riding sport
+⛷ skier ski snow
+🏂 snowboarder ski snow snowboard sport
+🏌 person golfing ball birdie caddy driving golf green pga putt range tee
+🏌‍♂ man golfing ball birdie caddy driving golf green pga putt range tee
+🏌‍♀ woman golfing ball birdie caddy driving golf green pga putt range tee
+🏄 person surfing beach ocean sport surf surfer swell waves
+🏄‍♂ man surfing beach ocean sport surf surfer swell waves
+🏄‍♀ woman surfing beach ocean person sport surf surfer swell waves
+🚣 person rowing boat canoe cruise fishing lake oar paddle raft river row rowboat
+🚣‍♂ man rowing boat canoe cruise fishing lake oar paddle raft river row rowboat
+🚣‍♀ woman rowing boat canoe cruise fishing lake oar paddle raft river row rowboat
+🏊 person swimming freestyle sport swim swimmer triathlon
+🏊‍♂ man swimming freestyle sport swim swimmer triathlon
+🏊‍♀ woman swimming freestyle man sport swim swimmer triathlon
+⛹ person bouncing ball athletic basketball championship dribble net player throw
+⛹‍♂ man bouncing ball athletic basketball championship dribble net player throw
+⛹‍♀ woman bouncing ball athletic basketball championship dribble net player throw
+🏋 person lifting weights barbell bodybuilder deadlift lifter powerlifting weight weightlifter workout
+🏋‍♂ man lifting weights barbell bodybuilder deadlift lifter powerlifting weight weightlifter workout
+🏋‍♀ woman lifting weights barbell bodybuilder deadlift lifter powerlifting weight weightlifter workout
+🚴 person biking bicycle bicyclist bike cycle cyclist riding sport
+🚴‍♂ man biking bicycle bicyclist bike cycle cyclist riding sport
+🚴‍♀ woman biking bicycle bicyclist bike cycle cyclist riding sport
+🚵 person mountain biking bicycle bicyclist bike cycle cyclist riding sport
+🚵‍♂ man mountain biking bicycle bicyclist bike cycle cyclist riding sport
+🚵‍♀ woman mountain biking bicycle bicyclist bike cycle cyclist riding sport
+🤸 person cartwheeling active cartwheel excited flip gymnastics happy somersault
+🤸‍♂ man cartwheeling active cartwheel excited flip gymnastics happy somersault
+🤸‍♀ woman cartwheeling active cartwheel excited flip gymnastics happy somersault
+🤼 people wrestling combat duel grapple ring tournament wrestle
+🤼‍♂ men wrestling combat duel grapple ring tournament wrestle
+🤼‍♀ women wrestling combat duel grapple ring tournament wrestle
+🤽 person playing water polo sport swimming waterpolo
+🤽‍♂ man playing water polo sport swimming waterpolo
+🤽‍♀ woman playing water polo sport swimming waterpolo
+🤾 person playing handball athletics ball catch chuck hurl lob pitch sport throw toss
+🤾‍♂ man playing handball athletics ball catch chuck hurl lob pitch sport throw toss
+🤾‍♀ woman playing handball athletics ball catch chuck hurl lob pitch sport throw toss
+🤹 person juggling act balance balancing handle juggle manage multitask skill
+🤹‍♂ man juggling act balance balancing handle juggle manage multitask skill
+🤹‍♀ woman juggling act balance balancing handle juggle manage multitask skill
+🧘 person lotus position cross legged legs meditation peace relax serenity yoga yogi zen
+🧘‍♂ man lotus position cross legged legs meditation peace relax serenity yoga yogi zen
+🧘‍♀ woman lotus position cross legged legs meditation peace relax serenity yoga yogi zen
+🛀 person taking bath bathtub tub
+🛌 person bed bedtime good goodnight hotel nap night sleep tired zzz
+🧑‍🤝‍🧑 people holding hands bae bestie bff couple dating flirt friends hand hold twins
+👭 women holding hands bae bestie bff couple dating flirt friends girls hand hold sisters twins
+👩‍🤝‍👩 women holding hands bae bestie bff couple dating flirt friends girls hand hold sisters twins
+👫 woman man holding hands bae bestie bff couple dating flirt friends hand hold twins
+👩‍🤝‍👨 woman man holding hands bae bestie bff couple dating flirt friends hand hold twins
+👬 men holding hands bae bestie bff boys brothers couple dating flirt friends hand hold twins
+👨‍🤝‍👨 men holding hands bae bestie bff boys brothers couple dating flirt friends hand hold twins
+💏 kiss anniversary babe bae couple date dating heart love mwah person romance together xoxo
+💑 couple heart anniversary babe bae dating kiss love person relationship romance together you
+👨‍👩‍👦 family man woman boy child
+👨‍👩‍👧 family man woman girl child
+👨‍👩‍👧‍👦 family man woman girl boy child
+👨‍👩‍👦‍👦 family man woman boy child
+👨‍👩‍👧‍👧 family man woman girl child
+👨‍👨‍👦 family man boy child
+👨‍👨‍👧 family man girl child
+👨‍👨‍👧‍👦 family man girl boy child
+👨‍👨‍👦‍👦 family man boy child
+👨‍👨‍👧‍👧 family man girl child
+👩‍👩‍👦 family woman boy child
+👩‍👩‍👧 family woman girl child
+👩‍👩‍👧‍👦 family woman girl boy child
+👩‍👩‍👦‍👦 family woman boy child
+👩‍👩‍👧‍👧 family woman girl child
+👨‍👦 family man boy child
+👨‍👦‍👦 family man boy child
+👨‍👧 family man girl child
+👨‍👧‍👦 family man girl boy child
+👨‍👧‍👧 family man girl child
+👩‍👦 family woman boy child
+👩‍👦‍👦 family woman boy child
+👩‍👧 family woman girl child
+👩‍👧‍👦 family woman girl boy child
+👩‍👧‍👧 family woman girl child
+🗣 speaking head face silhouette speak
+👤 bust silhouette mysterious shadow
+👥 busts silhouette bff bust everyone friend friends people
+🫂 people hugging comfort embrace farewell friendship goodbye hello hug love thanks
+👪 family child
+🧑‍🧑‍🧒 family adult child
+🧑‍🧑‍🧒‍🧒 family adult child
+🧑‍🧒 family adult child
+🧑‍🧒‍🧒 family adult child
+👣 footprints barefoot clothing footprint omw print walk
+🫆 fingerprint clue crime detective forensics identity mystery print safety trace
+🦰 red hair ginger redhead
+🦱 curly hair afro ringlets
+🦳 white hair gray old
+🦲 bald chemotherapy hair hairless no shaven
+🐵 monkey face animal banana
+🐒 monkey animal banana
+🦍 gorilla animal
+🦧 orangutan animal ape monkey
+🐶 dog face adorbs animal pet puppies puppy
+🐕 dog animal animals dogs pet
+🦮 guide dog accessibility animal blind
+🐕‍🦺 service dog accessibility animal assistance
+🐩 poodle animal dog fluffy
+🐺 wolf animal face
+🦊 fox animal face
+🦝 raccoon animal curious sly
+🐱 cat face animal kitten kitty pet
+🐈 cat animal animals cats kitten pet
+🐈‍⬛ black cat animal feline halloween meow unlucky
+🦁 lion leo alpha animal face mane order rawr roar safari strong zodiac
+🐯 tiger face animal big cat predator
+🐅 tiger animal big cat predator zoo
+🐆 leopard animal big cat predator zoo
+🐴 horse face animal dressage equine farm horses
+🫎 moose alces animal antlers elk mammal
+🫏 donkey animal ass burro hinny mammal mule stubborn
+🐎 horse animal equestrian farm racehorse racing
+🦄 unicorn face
+🦓 zebra animal stripe
+🦌 deer animal
+🦬 bison animal buffalo herd wisent
+🐮 cow face animal farm milk moo
+🐂 ox taurus animal animals bull farm zodiac
+🐃 water buffalo animal zoo
+🐄 cow animal animals farm milk moo
+🐷 pig face animal bacon farm pork
+🐖 pig animal bacon farm pork sow
+🐗 boar animal pig
+🐽 pig nose animal face farm smell snout
+🐏 ram aries animal horns male sheep zodiac zoo
+🐑 ewe animal baa farm female fluffy lamb sheep wool
+🐐 goat capricorn animal farm milk zodiac
+🐪 camel animal desert dromedary hump one
+🐫 two hump camel animal bactrian desert
+🦙 llama alpaca animal guanaco vicu wool
+🦒 giraffe animal spots
+🐘 elephant animal
+🦣 mammoth animal extinction large tusk wooly
+🦏 rhinoceros animal
+🦛 hippopotamus animal hippo
+🐭 mouse face animal
+🐁 mouse animal animals
+🐀 rat animal
+🐹 hamster animal face pet
+🐰 rabbit face animal bunny pet
+🐇 rabbit animal bunny pet
+🐿 chipmunk animal squirrel
+🦫 beaver animal dam teeth
+🦔 hedgehog animal spiny
+🦇 bat animal vampire
+🐻 bear animal face grizzly growl honey
+🐻‍❄ polar bear animal arctic white
+🐨 koala animal australia bear down face marsupial under
+🐼 panda animal bamboo face
+🦥 sloth lazy slow
+🦦 otter animal fishing playful
+🦨 skunk animal stink
+🦘 kangaroo animal joey jump marsupial
+🦡 badger animal honey pester
+🐾 paw prints feet paws print
+🦃 turkey bird gobble thanksgiving
+🐔 chicken animal bird ornithology
+🐓 rooster animal bird ornithology
+🐣 hatching chick animal baby bird egg
+🐤 baby chick animal bird ornithology
+🐥 front facing baby chick animal bird newborn ornithology
+🐦 bird animal ornithology
+🐧 penguin animal antarctica bird ornithology
+🕊 dove bird fly ornithology peace
+🦅 eagle animal bird ornithology
+🦆 duck animal bird ornithology
+🦢 swan animal bird cygnet duckling ornithology ugly
+🦉 owl animal bird ornithology wise
+🦤 dodo animal bird extinction large ornithology
+🪶 feather bird flight light plumage
+🦩 flamingo animal bird flamboyant ornithology tropical
+🦚 peacock animal bird colorful ornithology ostentatious peahen pretty proud
+🦜 parrot animal bird ornithology pirate talk
+🪽 wing angelic ascend aviation bird fly flying heavenly mythology soar
+🐦‍⬛ black bird animal beak caw corvid crow ornithology raven rook
+🪿 goose animal bird duck flock fowl gaggle gander geese honk ornithology silly
+🐦‍🔥 phoenix ascend ascension emerge fantasy firebird glory immortal rebirth reincarnation reinvent renewal revival revive rise transform
+🐸 frog animal face
+🐊 crocodile animal zoo
+🐢 turtle animal terrapin tortoise
+🦎 lizard animal reptile
+🐍 snake ophiuchus animal bearer serpent zodiac
+🐲 dragon face animal fairy fairytale tale
+🐉 dragon animal fairy fairytale knights tale
+🦕 sauropod brachiosaurus brontosaurus dinosaur diplodocus
+🦖 t rex tyrannosaurus dinosaur
+🐳 spouting whale animal beach face ocean
+🐋 whale animal beach ocean
+🐬 dolphin animal beach flipper ocean
+🫍 orca marine ocean whale
+🦭 seal animal lion ocean sea
+🐟 fish pisces animal dinner fishes fishing zodiac
+🐠 tropical fish animal fishes
+🐡 blowfish animal fish
+🦈 shark animal fish
+🐙 octopus animal creature ocean
+🐚 spiral shell animal beach conch sea
+🪸 coral change climate ocean reef sea
+🪼 jellyfish animal aquarium burn invertebrate jelly life marine ocean ouch plankton sea sting stinger tentacles
+🦀 crab cancer zodiac
+🦞 lobster animal bisque claws seafood
+🦐 shrimp food shellfish small
+🦑 squid animal food mollusk
+🦪 oyster diving pearl
+🐌 snail animal escargot garden nature slug
+🦋 butterfly insect pretty
+🐛 bug animal garden insect
+🐜 ant animal garden insect
+🐝 honeybee animal bee bumblebee honey insect nature spring
+🪲 beetle animal bug insect
+🐞 lady beetle animal garden insect ladybird ladybug nature
+🦗 cricket orthoptera animal bug grasshopper insect
+🪳 cockroach animal insect pest roach
+🕷 spider animal insect
+🕸 spider web
+🦂 scorpion scorpio scorpius zodiac
+🦟 mosquito bite disease fever insect malaria pest virus
+🪰 fly animal disease insect maggot pest rotting
+🪱 worm animal annelid earthworm parasite
+🦠 microbe amoeba bacteria science virus
+🫌 monarch butterfly caterpillar change fragile hope insect metamorphosis migration transformation
+💐 bouquet anniversary birthday date flower love plant romance
+🌸 cherry blossom flower plant spring springtime
+💮 white flower
+🪷 lotus buddhism hinduism beauty calm flower peace purity serenity
+🏵 rosette plant
+🌹 rose beauty elegant flower love plant red valentine
+🥀 wilted flower dying
+🌺 hibiscus flower plant
+🌻 sunflower flower outdoors plant sun
+🌼 blossom buttercup dandelion flower plant
+🌷 tulip blossom flower growth plant
+🪻 hyacinth bloom bluebonnet flower indigo lavender lilac lupine plant purple shrub snapdragon spring violet
+🌱 seedling plant sapling sprout young
+🪴 potted plant decor grow house nurturing pot
+🌲 evergreen tree christmas forest pine
+🌳 deciduous tree forest green habitat shedding
+🌴 palm tree beach plant tropical
+🌵 cactus desert drought nature plant
+🌾 sheaf rice ear grain grains plant
+🌿 herb leaf plant
+☘ shamrock irish plant
+🍀 four leaf clover 4 irish lucky plant
+🍁 maple leaf falling
+🍂 fallen leaf autumn fall falling
+🍃 leaf fluttering wind blow flutter
+🪹 empty nest branch home nesting
+🪺 nest eggs bird branch egg nesting
+🍄 mushroom fungus toadstool
+🪾 leafless tree bare barren branches dead drought trunk winter wood
+🍇 grapes dionysus fruit grape
+🍈 melon cantaloupe fruit
+🍉 watermelon fruit
+🍊 tangerine c citrus fruit nectarine orange vitamin
+🍋 lemon citrus fruit sour
+🍋‍🟩 lime acidity citrus cocktail fruit garnish key margarita mojito refreshing salsa sour tangy tequila tropical zest
+🍌 banana fruit potassium
+🍍 pineapple colada fruit pina tropical
+🥭 mango food fruit tropical
+🍎 red apple diet food fruit health ripe
+🍏 green apple fruit
+🍐 pear fruit
+🍑 peach fruit
+🍒 cherries berries cherry fruit red
+🍓 strawberry berry fruit
+🫐 blueberries berries berry bilberry blue blueberry food fruit
+🥝 kiwi fruit food
+🍅 tomato food fruit vegetable
+🫒 olive food
+🥥 coconut colada palm pi
+🥑 avocado food fruit
+🍆 eggplant aubergine vegetable
+🥔 potato food vegetable
+🥕 carrot food vegetable
+🌽 ear corn crops farm maize maze
+🌶 hot pepper
+🫑 bell pepper capsicum food vegetable
+🥒 cucumber food pickle vegetable
+🥬 leafy green bok burgers cabbage choy kale lettuce salad
+🥦 broccoli cabbage wild
+🧄 garlic flavoring
+🧅 onion flavoring
+🥜 peanuts food nut peanut vegetable
+🫘 beans food kidney legume small
+🌰 chestnut almond plant
+🫚 ginger root beer health herb natural spice
+🫛 pea pod beans beanstalk edamame legume soybean vegetable veggie
+🍄‍🟫 brown mushroom food fungi fungus nature pizza portobello shiitake shroom spore sprout toppings truffle vegetable vegetarian veggie
+🫜 root vegetable beet food garden radish salad turnip vegetarian
+🍞 bread carbs food grain loaf restaurant toast wheat
+🥐 croissant bread breakfast crescent food french roll
+🥖 baguette bread food french
+🫓 flatbread arepa bread food gordita lavash naan pita
+🥨 pretzel convoluted twisted
+🥯 bagel bakery bread breakfast schmear
+🥞 pancakes breakfast cr pe food hotcake pancake
+🧇 waffle breakfast indecisive iron
+🧀 cheese wedge
+🍖 meat bone
+🍗 poultry leg bone chicken drumstick hungry turkey
+🥩 cut meat chop lambchop porkchop red steak
+🥓 bacon breakfast food meat
+🍔 hamburger burger eat fast food hungry
+🍟 french fries fast food
+🍕 pizza cheese food hungry pepperoni slice
+🌭 hot dog frankfurter hotdog sausage
+🥪 sandwich bread
+🌮 taco mexican
+🌯 burrito mexican wrap
+🫔 tamale food mexican pamonha wrapped
+🥙 stuffed flatbread falafel food gyro kebab
+🧆 falafel chickpea meatball
+🥚 egg breakfast food
+🍳 cooking breakfast easy egg fry frying over pan restaurant side sunny up
+🥘 shallow pan food casserole paella
+🍲 pot food soup stew
+🫕 fondue cheese chocolate food melted pot ski
+🥣 bowl spoon breakfast cereal congee oatmeal porridge
+🥗 green salad food
+🍿 popcorn corn movie pop
+🧈 butter dairy
+🧂 salt condiment flavor mad salty shaker taste upset
+🥫 canned food can
+🍱 bento box food
+🍘 rice cracker food
+🍙 rice ball japanese food
+🍚 cooked rice food
+🍛 curry rice food
+🍜 steaming bowl chopsticks food noodle pho ramen soup
+🍝 spaghetti food meatballs pasta restaurant
+🍠 roasted sweet potato food
+🍢 oden food kebab restaurant seafood skewer stick
+🍣 sushi food
+🍤 fried shrimp prawn tempura
+🍥 fish cake swirl food pastry restaurant
+🥮 moon cake autumn festival yu b ng
+🍡 dango japanese dessert skewer stick sweet
+🥟 dumpling empanada gy za jiaozi pierogi potsticker
+🥠 fortune cookie prophecy
+🥡 takeout box chopsticks delivery food oyster pail
+🍦 soft ice cream dessert food icecream restaurant serve sweet
+🍧 shaved ice dessert restaurant sweet
+🍨 ice cream dessert food restaurant sweet
+🍩 doughnut breakfast dessert donut food sweet
+🍪 cookie chip chocolate dessert sweet
+🎂 birthday cake bday celebration dessert happy pastry sweet
+🍰 shortcake cake dessert pastry slice sweet
+🧁 cupcake bakery dessert sprinkles sugar sweet treat
+🥧 pie apple filling fruit meat pastry pumpkin slice
+🍫 chocolate bar candy dessert halloween sweet tooth
+🍬 candy cavities dessert halloween restaurant sweet tooth wrapper
+🍭 lollipop candy dessert food restaurant sweet
+🍮 custard dessert pudding sweet
+🍯 honey pot barrel bear food honeypot jar sweet
+🍼 baby bottle babies birth born drink infant milk newborn
+🥛 glass milk drink
+☕ hot beverage cafe caffeine chai coffee drink morning steaming tea
+🫖 teapot brew drink food pot tea
+🍵 teacup without handle beverage cup drink oolong tea
+🍶 sake bar beverage bottle cup drink restaurant
+🍾 bottle popping cork bar drink
+🍷 wine glass alcohol bar beverage booze club drink drinking drinks restaurant
+🍸 cocktail glass alcohol bar booze club drink drinking drinks mad martini men
+🍹 tropical drink alcohol bar booze club cocktail drinking drinks drunk mai party tai tropics
+🍺 beer mug alcohol ale bar booze drink drinking drinks octoberfest oktoberfest pint stein summer
+🍻 clinking beer mugs alcohol bar booze bottoms cheers clink drinking drinks
+🥂 clinking glasses celebrate clink drink glass
+🥃 tumbler glass liquor scotch shot whiskey whisky
+🫗 pouring liquid accident drink empty glass oops pour spill water
+🥤 cup straw drink juice malt soda soft water
+🧋 bubble tea boba food milk pearl
+🧃 beverage box juice straw sweet
+🧉 mate drink
+🧊 ice cold cube iceberg
+🥢 chopsticks hashi jeotgarak kuaizi
+🍽 fork knife plate cooking dinner eat
+🍴 fork knife breakfast breaky cooking cutlery delicious dinner eat feed food hungry lunch restaurant yum yummy
+🥄 spoon eat tableware
+🔪 kitchen knife chef cooking hocho tool weapon
+🫙 jar condiment container empty nothing sauce store
+🏺 amphora aquarius cooking drink jug tool weapon zodiac
+🫝 pickle brine condiment cucumber ferment gherkin relish trouble
+🌍 globe showing europe africa earth world
+🌎 globe showing americas earth world
+🌏 globe showing asia australia earth world
+🌐 globe meridians earth internet web world worldwide
+🗺 world map
+🗾 map japan
+🧭 compass direction magnetic navigation orienteering
+🏔 snow capped mountain cold
+⛰ mountain
+🛘 landslide avalanche danger disaster earthquake mountain mudslide rocks
+🌋 volcano eruption mountain nature
+🗻 mount fuji mountain nature
+🏕 camping
+🏖 beach umbrella
+🏜 desert
+🏝 desert island
+🏞 national park
+🏟 stadium
+🏛 classical building
+🏗 building construction crane
+🧱 brick bricks clay mortar wall
+🪨 rock boulder heavy solid stone tough
+🪵 wood log lumber timber
+🛖 hut home house roundhouse shelter yurt
+🏘 houses house
+🏚 derelict house home
+🏠 house building country heart home ranch settle simple suburban suburbia where
+🏡 house garden building country heart home ranch settle simple suburban suburbia where
+🏢 office building city cubical job
+🏣 japanese post office building
+🏤 post office european building
+🏥 hospital building doctor medicine
+🏦 bank building
+🏨 hotel building
+🏩 love hotel building
+🏪 convenience store 24 building hours
+🏫 school building
+🏬 department store building
+🏭 factory building
+🏯 japanese castle building
+🏰 castle european building
+💒 wedding chapel hitched nuptials romance
+🗼 tokyo tower
+🗽 statue liberty new ny nyc york
+⛪ church christian bless chapel cross religion
+🕌 mosque muslim islam masjid religion
+🛕 hindu temple
+🕍 synagogue jew jewish judaism religion temple
+⛩ shinto shrine religion
+🕋 kaaba muslim hajj islam religion umrah
+⛲ fountain
+⛺ tent camping
+🌁 foggy fog
+🌃 night stars star
+🏙 cityscape city
+🌄 sunrise over mountains morning sun
+🌅 sunrise morning nature sun
+🌆 cityscape at dusk building city evening landscape sun sunset
+🌇 sunset building dusk sun
+🌉 bridge at night
+♨ hot springs hotsprings steaming
+🎠 carousel horse entertainment
+🛝 playground slide amusement park play playing sliding theme
+🎡 ferris wheel amusement park theme
+🎢 roller coaster amusement park theme
+💈 barber pole cut fresh haircut shave
+🎪 circus tent
+🚂 locomotive caboose engine railway steam train trains travel
+🚃 railway car electric train tram travel trolleybus
+🚄 high speed train railway shinkansen
+🚅 bullet train high speed nose railway shinkansen travel
+🚆 train arrived choo railway
+🚇 metro subway travel
+🚈 light rail arrived monorail railway
+🚉 station railway train
+🚊 tram trolleybus
+🚝 monorail vehicle
+🚞 mountain railway car trip
+🚋 tram car bus trolley trolleybus
+🚌 bus school vehicle
+🚍 oncoming bus cars
+🚎 trolleybus bus tram trolley
+🚐 minibus bus drive van vehicle
+🚑 ambulance emergency vehicle
+🚒 fire engine truck
+🚓 police car 5 0 cops patrol
+🚔 oncoming police car
+🚕 taxi cab cabbie car drive vehicle yellow
+🚖 oncoming taxi cab cabbie cars drove hail yellow
+🚗 automobile car driving vehicle
+🚘 oncoming automobile car cars drove vehicle
+🚙 sport utility vehicle car drive recreational sportutility
+🛻 pickup truck automobile car flatbed pick up transportation
+🚚 delivery truck car drive vehicle
+🚛 articulated lorry car drive move semi truck vehicle
+🚜 tractor vehicle
+🏎 racing car zoom
+🏍 motorcycle racing
+🛵 motor scooter
+🦽 manual wheelchair accessibility
+🦼 motorized wheelchair accessibility
+🛺 auto rickshaw tuk
+🚲 bicycle bike class cycle cycling cyclist gang ride spin spinning
+🛴 kick scooter
+🛹 skateboard board skate skater wheels
+🛼 roller skate blades skates sport
+🚏 bus stop busstop
+🛣 motorway highway road
+🛤 railway track train
+🛢 oil drum
+⛽ fuel pump diesel fuelpump gas gasoline station
+🛞 wheel car circle tire turn vehicle
+🚨 police car light alarm alert beacon emergency revolving siren
+🚥 horizontal traffic light intersection signal stop stoplight
+🚦 vertical traffic light drove intersection signal stop stoplight
+🛑 stop sign octagonal
+🚧 construction barrier
+⚓ anchor ship tool
+🛟 ring buoy float life lifesaver preserver rescue safety save saver swim
+⛵ sailboat boat resort sailing sea yacht
+🛶 canoe boat
+🚤 speedboat billionaire boat lake luxury millionaire summer travel
+🛳 passenger ship
+⛴ ferry boat passenger
+🛥 motor boat motorboat
+🚢 ship boat passenger travel
+✈ airplane aeroplane fly flying jet plane travel
+🛩 small airplane aeroplane plane
+🛫 airplane departure aeroplane check departures plane
+🛬 airplane arrival aeroplane arrivals arriving landing plane
+🪂 parachute hang glide parasail skydive
+💺 seat chair
+🚁 helicopter copter roflcopter travel vehicle
+🚟 suspension railway
+🚠 mountain cableway cable gondola lift ski
+🚡 aerial tramway cable car gondola ropeway
+🛰 satellite space
+🚀 rocket launch rockets space travel
+🛸 flying saucer ufo aliens extra terrestrial
+🛎 bellhop bell hotel
+🧳 luggage bag packing roller suitcase travel
+⌛ hourglass done sand time timer
+⏳ hourglass not done flowing hours sand timer waiting yolo
+⌚ watch clock time
+⏰ alarm clock hours hrs late time waiting
+⏱ stopwatch clock time
+⏲ timer clock
+🕰 mantelpiece clock time
+🕛 twelve o clock 12 00 time
+🕧 twelve thirty 12 30 clock time
+🕐 one o clock 1 00 time
+🕜 one thirty 1 30 clock time
+🕑 two o clock 2 00 time
+🕝 two thirty 2 30 clock time
+🕒 three o clock 3 00 time
+🕞 three thirty 3 30 clock time
+🕓 four o clock 4 00 time
+🕟 four thirty 30 4 clock time
+🕔 five o clock 5 00 time
+🕠 five thirty 30 5 clock time
+🕕 six o clock 6 00 time
+🕡 six thirty 30 6 clock
+🕖 seven o clock 0 7 00
+🕢 seven thirty 30 7 clock
+🕗 eight o clock 8 00 time
+🕣 eight thirty 30 8 clock time
+🕘 nine o clock 9 00 time
+🕤 nine thirty 30 9 clock time
+🕙 ten o clock 0 10 00
+🕥 ten thirty 10 30 clock time
+🕚 eleven o clock 11 00 time
+🕦 eleven thirty 11 30 clock time
+🛙 lighthouse beacon enlightenment guidance hope light maritime navigation sea signal
+🌑 new moon dark space
+🌒 waxing crescent moon dreams space
+🌓 first quarter moon space
+🌔 waxing gibbous moon space
+🌕 full moon space
+🌖 waning gibbous moon space
+🌗 last quarter moon space
+🌘 waning crescent moon space
+🌙 crescent moon ramadan space
+🌚 new moon face space
+🌛 first quarter moon face space
+🌜 last quarter moon face dreams
+🌡 thermometer weather
+☀ sun bright rays space sunny weather
+🌝 full moon face bright
+🌞 sun face beach bright day heat shine sunny sunshine weather
+🪐 ringed planet saturn saturnine
+⭐ star astronomy medium stars white
+🌟 glowing star glittery glow night shining sparkle win
+🌠 shooting star falling night space
+🌌 milky way space
+☁ cloud weather
+⛅ sun behind cloud cloudy weather
+⛈ cloud lightning rain thunder thunderstorm
+🌤 sun behind small cloud weather
+🌥 sun behind large cloud weather
+🌦 sun behind rain cloud weather
+🌧 cloud rain weather
+🌨 cloud snow cold weather
+🌩 cloud lightning weather
+🌪 tornado cloud weather whirlwind
+🌫 fog cloud weather
+🌬 wind face blow cloud
+🌀 cyclone dizzy hurricane twister typhoon weather
+🌈 rainbow gay genderqueer glbt glbtq lesbian lgbt lgbtq lgbtqia nature pride queer rain trans transgender weather
+🌂 closed umbrella clothing rain
+☂ umbrella clothing rain
+☔ umbrella rain drops clothing drop weather
+⛱ umbrella ground rain sun
+⚡ high voltage danger electric electricity lightning nature thunder thunderbolt zap
+❄ snowflake cold snow weather
+☃ snowman cold man snow
+⛄ snowman without snow cold man
+☄ comet space
+🔥 fire af burn flame hot lit litaf tool
+💧 droplet cold comic drop nature sad sweat tear water weather
+🌊 water wave nature ocean surf surfer surfing
+🪋 meteor apocalypse falling fireball gravity rock space star
+🎃 jack o lantern celebration halloween pumpkin
+🎄 christmas tree celebration
+🎆 fireworks boom celebration entertainment yolo
+🎇 sparkler boom celebration fireworks sparkle
+🧨 firecracker dynamite explosive fire fireworks light pop popping spark
+✨ sparkles magic sparkle star
+🎈 balloon birthday celebrate celebration
+🎉 party popper awesome birthday celebrate celebration excited hooray tada woohoo
+🎊 confetti ball celebrate celebration party woohoo
+🎋 tanabata tree japanese banner celebration
+🎍 pine decoration japanese bamboo celebration plant
+🎎 japanese dolls celebration doll festival
+🎏 carp streamer celebration
+🎐 wind chime bell celebration
+🎑 moon viewing ceremony celebration
+🧧 red envelope gift good h ngb o lai luck money see
+🎀 ribbon celebration
+🎁 wrapped gift birthday bow box celebration christmas present surprise
+🎗 reminder ribbon celebration
+🎟 admission tickets ticket
+🎫 ticket admission stub
+🎖 military medal award celebration
+🏆 trophy champion champs prize slay sport victory win winning
+🏅 sports medal award gold winner
+🥇 1st place medal first gold
+🥈 2nd place medal second silver
+🥉 3rd place medal bronze third
+⚽ soccer ball football futbol sport
+⚾ baseball ball sport
+🥎 softball ball glove sports underarm
+🏀 basketball ball hoop sport
+🏐 volleyball ball game
+🏈 american football ball bowl sport super
+🏉 rugby football ball sport
+🎾 tennis ball racquet sport
+🥏 flying disc ultimate
+🎳 bowling ball game sport strike
+🏏 cricket game ball bat
+🏑 field hockey ball game stick
+🏒 ice hockey game puck stick
+🥍 lacrosse ball goal sports stick
+🏓 ping pong ball bat game paddle pingpong table tennis
+🏸 badminton birdie game racquet shuttlecock
+🥊 boxing glove
+🥋 martial arts uniform judo karate taekwondo
+🥅 goal net
+⛳ flag hole golf sport
+⛸ ice skate skating
+🎣 fishing pole entertainment fish sport
+🤿 diving mask scuba snorkeling
+🎽 running shirt athletics sash
+🎿 skis ski snow sport
+🛷 sled luge sledge sleigh snow toboggan
+🥌 curling stone game rock
+🎯 bullseye bull dart direct entertainment game hit target
+🪀 yo fluctuate toy
+🪁 kite fly soar
+🔫 water pistol gun handgun revolver tool weapon
+🎱 pool 8 ball 8ball billiard eight game
+🔮 crystal ball fairy fairytale fantasy fortune future magic tale tool
+🪄 magic wand magician witch wizard
+🎮 video game controller entertainment
+🕹 joystick game video videogame
+🎰 slot machine casino gamble gambling game slots
+🎲 game die dice entertainment
+🧩 puzzle piece clue interlocking jigsaw
+🧸 teddy bear plaything plush stuffed toy
+🪅 pi ata candy celebrate celebration cinco de festive mayo party pinada pinata
+🪩 mirror ball dance disco glitter party
+🪆 nesting dolls babooshka baboushka babushka doll matryoshka russia
+♠ spade suit card game
+♥ heart suit card emotion game hearts
+♦ diamond suit card game
+♣ club suit card clubs game
+♟ chess pawn dupe expendable
+🃏 joker card game wildcard
+🀄 mahjong red dragon game
+🎴 flower playing cards japanese card game
+🎭 performing arts actor actress art entertainment mask theater theatre thespian
+🖼 framed picture art frame museum painting
+🎨 artist palette art artsy arty colorful creative entertainment museum painter painting
+🧵 thread needle sewing spool string
+🪡 sewing needle embroidery sew stitches sutures tailoring thread
+🧶 yarn ball crochet knit
+🪢 knot cord rope tangled tie twine twist
+👓 glasses clothing eye eyeglasses eyewear
+🕶 sunglasses dark eye eyewear glasses
+🥽 goggles dive eye protection scuba swimming welding
+🥼 lab coat clothes doctor dr experiment jacket scientist white
+🦺 safety vest emergency
+👔 necktie clothing employed serious shirt tie
+👕 t shirt blue casual clothes clothing collar dressed shopping tshirt weekend
+👖 jeans blue casual clothes clothing denim dressed pants shopping trousers weekend
+🧣 scarf bundle cold neck up
+🧤 gloves hand
+🧥 coat brr bundle cold jacket up
+🧦 socks stocking
+👗 dress clothes clothing dressed fancy shopping
+👘 kimono clothing comfortable
+🥻 sari clothing dress
+🩱 one piece swimsuit bathing suit
+🩲 briefs bathing one piece suit swimsuit underwear
+🩳 shorts bathing pants suit swimsuit underwear
+👙 bikini bathing beach clothing pool suit swim
+👚 woman s clothes blouse clothing collar dress dressed lady shirt shopping
+🪭 folding hand fan clack clap cool cooling dance flirt flutter hot shy
+👛 purse clothes clothing coin dress fancy handbag shopping
+👜 handbag bag clothes clothing dress lady purse shopping
+👝 clutch bag clothes clothing dress handbag pouch purse
+🛍 shopping bags bag hotel
+🎒 backpack backpacking bag bookbag education rucksack satchel school
+🩴 thong sandal beach flip flop sandals shoe thongs z ri
+👞 man s shoe brown clothes clothing feet foot kick shoes shopping
+👟 running shoe athletic clothes clothing fast kick shoes shopping sneaker tennis
+🥾 hiking boot backpacking brown camping outdoors shoe
+🥿 flat shoe ballet comfy flats slip slipper
+👠 high heeled shoe clothes clothing dress fashion heel heels shoes shopping stiletto woman
+👡 woman s sandal clothing shoe
+🩰 ballet shoes dance
+👢 woman s boot clothes clothing dress shoe shoes shopping
+🪮 hair pick afro comb groom
+👑 crown clothing family king medieval queen royal royalty win
+👒 woman s hat clothes clothing garden hats party
+🎩 top hat clothes clothing fancy formal magic tophat
+🎓 graduation cap celebration clothing education hat scholar
+🧢 billed cap baseball bent dad hat
+🪖 military helmet army soldier war warrior
+⛑ rescue worker s helmet aid cross face hat
+📿 prayer beads clothing necklace religion
+💄 lipstick cosmetics date makeup
+💍 ring diamond engaged engagement married romance shiny sparkling wedding
+💎 gem stone diamond engagement jewel money romance wedding
+🔇 muted speaker mute quiet silent sound
+🔈 speaker low volume soft sound
+🔉 speaker medium volume sound
+🔊 speaker high volume loud music sound
+📢 loudspeaker address communication loud public sound
+📣 megaphone cheering sound
+📯 postal horn post
+🔔 bell break church sound
+🔕 bell slash forbidden mute no not prohibited quiet silent sound
+🎼 musical score music note
+🎵 musical note music sound
+🎶 musical notes music note sound
+🎙 studio microphone mic music
+🎚 level slider music
+🎛 control knobs music
+🎤 microphone karaoke mic music sing sound
+🎧 headphone earbud sound
+📻 radio entertainment tbt video
+🎷 saxophone instrument music sax
+🎺 trumpet instrument music
+🪊 trombone brass instrument jazz music sad slide
+🪗 accordion box concertina instrument music squeeze squeezebox
+🎸 guitar instrument music strat
+🎹 musical keyboard instrument music piano
+🎻 violin instrument music
+🪕 banjo music stringed
+🥁 drum drumsticks music
+🪘 long drum beat conga instrument rhythm
+🪇 maracas cha dance instrument music party percussion rattle shake shaker
+🪈 flute band fife flautist instrument marching music orchestra piccolo pipe recorder woodwind
+🪉 harp cupid instrument love music orchestra
+📱 mobile phone cell communication telephone
+📲 mobile phone arrow build call cell communication receive telephone
+☎ telephone phone
+📞 telephone receiver communication phone voip
+📟 pager communication
+📠 fax machine communication
+🔋 battery
+🪫 low battery drained electronic energy power
+🔌 electric plug electricity
+💻 laptop computer office pc personal
+🖥 desktop computer monitor
+🖨 printer computer
+⌨ keyboard computer
+🖱 computer mouse
+🖲 trackball computer
+💽 computer disk minidisk optical
+💾 floppy disk computer
+💿 optical disk cd blu ray computer dvd
+📀 dvd blu ray cd computer disk optical
+🧮 abacus calculation calculator
+🎥 movie camera bollywood cinema film hollywood record
+🎞 film frames cinema movie
+📽 film projector cinema movie video
+🎬 clapper board action movie
+📺 television tv video
+📷 camera photo selfie snap tbt trip video
+📸 camera flash video
+📹 video camera camcorder tbt
+📼 videocassette old school tape vcr vhs video
+🔍 magnifying glass tilted left lab pointing science search tool
+🔎 magnifying glass tilted right contact lab pointing science search tool
+🕯 candle light
+💡 light bulb comic electric idea
+🔦 flashlight electric light tool torch
+🏮 red paper lantern bar light restaurant
+🪔 diya lamp light oil
+📔 notebook decorative cover book decorated education school writing
+📕 closed book education
+📖 open book education fantasy knowledge library novels reading
+📗 green book education fantasy library reading
+📘 blue book education fantasy library reading
+📙 orange book education fantasy library reading
+📚 books book education fantasy knowledge library novels reading school study
+📓 notebook
+📒 ledger notebook
+📃 page curl document paper
+📜 scroll paper
+📄 page facing up document paper
+📰 newspaper communication news paper
+🗞 rolled up newspaper news paper
+📑 bookmark tabs mark marker
+🔖 bookmark mark
+🏷 label tag
+🪙 coin dollar euro gold metal money rich silver treasure
+💰 money bag bank bet billion cash cost dollar gold million moneybag paid paying pot rich win
+🪎 treasure chest gem gold jewels loot money prize silver valuables wealth
+💴 yen banknote bank bill currency money note
+💵 dollar banknote bank bill currency money note
+💶 euro banknote 100 bank bill currency money note rich
+💷 pound banknote bank bill billion cash currency money note pounds
+💸 money wings bank banknote bill billion cash dollar fly million note pay
+💳 credit card bank cash charge money pay
+🧾 receipt accounting bookkeeping evidence invoice proof
+💹 chart increasing yen bank currency graph growth market money rise trend upward
+✉ envelope e mail email letter
+📧 e mail email letter
+📨 incoming envelope delivering e mail email letter receive sent
+📩 envelope arrow communication down e mail email letter outgoing send sent
+📤 outbox tray box email letter mail sent
+📥 inbox tray box email letter mail receive zero
+📦 package box communication delivery parcel shipping
+📫 closed mailbox raised flag communication mail postbox
+📪 closed mailbox lowered flag mail postbox
+📬 open mailbox raised flag mail postbox
+📭 open mailbox lowered flag mail postbox
+📮 postbox mail mailbox
+🗳 ballot box
+✏ pencil
+✒ black nib pen
+🖋 fountain pen
+🖊 pen ballpoint
+🖌 paintbrush painting
+🖍 crayon
+📝 memo communication media notes pencil
+💼 briefcase office
+📁 file folder
+📂 open file folder
+🗂 card index dividers
+📅 calendar date
+📆 tear off calendar
+🗒 spiral notepad note pad
+🗓 spiral calendar pad
+📇 card index old rolodex school
+📈 chart increasing data graph growth right trend up upward
+📉 chart decreasing data down downward graph negative trend
+📊 bar chart data graph
+📋 clipboard do list notes
+📌 pushpin collage pin
+📍 round pushpin location map pin
+📎 paperclip
+🖇 linked paperclips link paperclip
+📏 straight ruler angle edge math straightedge
+📐 triangular ruler angle math rule set slide triangle
+✂ scissors cut cutting paper tool
+🗃 card file box
+🗄 file cabinet filing paper
+🗑 wastebasket can garbage trash waste
+🔒 locked closed lock private
+🔓 unlocked cracked lock open unlock
+🔏 locked pen ink lock nib privacy
+🔐 locked key bike closed lock secure
+🔑 key keys lock major password unlock
+🗝 old key clue lock
+🔨 hammer home improvement repairs tool
+🪓 axe ax chop hatchet split wood
+⛏ pick hammer mining tool
+⚒ hammer pick tool
+🛠 hammer wrench spanner tool
+🗡 dagger knife weapon
+⚔ crossed swords weapon
+💣 bomb boom comic dangerous explosion hot
+🪃 boomerang rebound repercussion weapon
+🏹 bow arrow sagittarius archer archery tool weapon zodiac
+🛡 shield weapon
+🪚 carpentry saw carpenter cut lumber tool trim
+🔧 wrench home improvement spanner tool
+🪛 screwdriver flathead handy screw tool
+🔩 nut bolt home improvement tool
+⚙ gear cog cogwheel tool
+🗜 clamp compress tool vice
+⚖ balance scale libra justice scales tool weight zodiac
+🦯 white cane accessibility blind probing
+🔗 link links
+⛓‍💥 broken chain break breaking cuffs freedom
+⛓ chains chain
+🪝 hook catch crook curve ensnare point selling
+🧰 toolbox box chest mechanic red tool
+🧲 magnet attraction horseshoe magnetic negative positive shape u
+🪜 ladder climb rung step
+🪏 shovel bury dig garden hole plant scoop snow spade
+⚗ alembic chemistry tool
+🧪 test tube chemist chemistry experiment lab science
+🧫 petri dish bacteria biologist biology culture lab
+🧬 dna biologist evolution gene genetics life
+🔬 microscope experiment lab science tool
+🔭 telescope contact extraterrestrial science tool
+📡 satellite antenna aliens contact dish science
+💉 syringe doctor flu medicine needle shot sick tool vaccination
+🩸 drop blood bleed donation injury medicine menstruation
+💊 pill doctor drugs medicated medicine pills sick vitamin
+🩹 adhesive bandage
+🩼 crutch aid cane disability help hurt injured mobility stick
+🩺 stethoscope doctor heart medicine
+🩻 x ray bones doctor medical skeleton skull xray
+🚪 door back closet front
+🛗 elevator accessibility hoist lift
+🪞 mirror makeup reflection reflector speculum
+🪟 window air frame fresh opening transparent view
+🛏 bed hotel sleep
+🛋 couch lamp hotel
+🪑 chair seat sit
+🚽 toilet bathroom
+🪠 plunger cup force plumber poop suction toilet
+🚿 shower water
+🛁 bathtub bath
+🪤 mouse trap bait cheese lure mousetrap snare
+🪒 razor sharp shave
+🧴 lotion bottle moisturizer shampoo sunscreen
+🧷 safety pin diaper punk rock
+🧹 broom cleaning sweeping witch
+🧺 basket farming laundry picnic
+🧻 roll paper toilet towels
+🪣 bucket cask pail vat
+🧼 soap bar bathing clean cleaning lather soapdish
+🫧 bubbles bubble burp clean floating pearl soap underwater
+🪥 toothbrush bathroom brush clean dental hygiene teeth toiletry
+🧽 sponge absorbing cleaning porous soak
+🧯 fire extinguisher extinguish quench
+🛒 shopping cart trolley
+🚬 cigarette smoking
+⚰ coffin dead death vampire
+🪦 headstone cemetery dead grave graveyard memorial rip tomb tombstone
+⚱ funeral urn ashes death
+🧿 nazar amulet bead blue charm evil eye talisman
+🪬 hamsa fatima mary miriam amulet fortune guide hand palm protect protection
+🗿 moai face moyai statue stoneface travel
+🪧 placard card demonstration notice picket plaque protest sign
+🪪 identification card id credentials document license security
+🪌 eraser correction delete drawing erase error mistake remove rub undo writing
+🪍 net handle catch collect mesh trap
+🏧 atm sign automated bank cash money teller
+🚮 litter bin sign litterbin
+🚰 potable water drinking
+♿ wheelchair symbol access handicap
+🚹 men s room wc bathroom lavatory man restroom toilet
+🚺 women s room wc bathroom lavatory restroom toilet woman
+🚻 restroom wc bathroom lavatory toilet
+🚼 baby symbol changing
+🚾 water closet wc bathroom lavatory restroom toilet
+🛂 passport control
+🛃 customs packing
+🛄 baggage claim arrived bags case checked journey packing plane ready travel trip
+🛅 left luggage baggage case locker
+⚠ warning caution
+🚸 children crossing child pedestrian traffic
+⛔ no entry do fail forbidden not pass prohibited traffic
+🚫 prohibited entry forbidden no not smoke
+🚳 no bicycles bicycle bike forbidden not prohibited
+🚭 no smoking forbidden not prohibited smoke
+🚯 no littering forbidden litter not prohibited
+🚱 non potable water dry drinking prohibited
+🚷 no pedestrians forbidden not pedestrian prohibited
+📵 no mobile phones cell forbidden not phone prohibited telephone
+🔞 no one under eighteen 18 age forbidden not prohibited restriction underage
+☢ radioactive sign
+☣ biohazard sign
+⬆ up arrow cardinal direction north
+↗ up right arrow direction intercardinal northeast
+➡ right arrow cardinal direction east
+↘ down right arrow direction intercardinal southeast
+⬇ down arrow cardinal direction south
+↙ down left arrow direction intercardinal southwest
+⬅ left arrow cardinal direction west
+↖ up left arrow direction intercardinal northwest
+↕ up down arrow
+↔ left right arrow
+↩ right arrow curving left
+↪ left arrow curving right
+⤴ right arrow curving up
+⤵ right arrow curving down
+🔃 clockwise vertical arrows arrow refresh reload
+🔄 counterclockwise arrows button again anticlockwise arrow deja refresh rewindershins vu
+🔙 back arrow
+🔚 end arrow
+🔛 arrow mark
+🔜 soon arrow brb omw
+🔝 top arrow homie up
+🛐 place worship pray religion
+⚛ atom symbol atheist
+🕉 om hindu religion
+✡ star david jew jewish judaism religion
+☸ wheel dharma buddhist religion
+☯ yin yang difficult lives religion tao taoist total yinyang
+✝ latin cross christian christ religion
+☦ orthodox cross christian religion
+☪ star crescent muslim islam ramadan religion
+☮ peace symbol healing peaceful
+🕎 menorah candelabrum candlestick hanukkah jewish judaism religion
+🔯 dotted six pointed star fortune jewish judaism
+🪯 khanda deg fateh khalsa sikh sikhism tegh religion
+♈ aries horoscope ram zodiac
+♉ taurus bull horoscope ox zodiac
+♊ gemini horoscope twins zodiac
+♋ cancer crab horoscope zodiac
+♌ leo horoscope lion zodiac
+♍ virgo horoscope zodiac
+♎ libra balance horoscope justice scales zodiac
+♏ scorpio scorpius horoscope scorpion zodiac
+♐ sagittarius archer horoscope zodiac
+♑ capricorn goat horoscope zodiac
+♒ aquarius bearer horoscope water zodiac
+♓ pisces fish horoscope zodiac
+⛎ ophiuchus bearer serpent snake zodiac
+🔀 shuffle tracks button arrow crossed
+🔁 repeat button arrow clockwise
+🔂 repeat single button arrow clockwise once
+▶ play button arrow right triangle
+⏩ fast forward button arrow double
+⏭ next track button arrow scene triangle
+⏯ play or pause button arrow right triangle
+◀ reverse button arrow left triangle
+⏪ fast reverse button arrow double rewind
+⏮ last track button arrow previous scene triangle
+🔼 upwards button arrow red up
+⏫ fast up button arrow double
+🔽 downwards button arrow down red
+⏬ fast down button arrow double
+⏸ pause button bar double vertical
+⏹ stop button square
+⏺ record button circle
+⏏ eject button
+🎦 cinema camera film movie
+🔅 dim button brightness low
+🔆 bright button brightness light
+📶 antenna bars bar cell communication mobile phone signal telephone
+🛜 wireless broadband computer connectivity hotspot internet network router smartphone wi fi wifi wlan
+📳 vibration mode cell communication mobile phone telephone
+📴 mobile phone off cell telephone
+♀ female sign woman
+♂ male sign man
+⚧ transgender symbol
+✖ multiply cancel multiplication sign x
+➕ plus
+➖ minus heavy math sign
+➗ divide division heavy math sign
+🟰 heavy equals sign answer equal equality math
+♾ infinity forever unbounded universal
+‼ double exclamation mark bangbang punctuation
+⁉ exclamation question mark interrobang punctuation
+❓ red question mark punctuation
+❔ white question mark outlined punctuation
+❕ white exclamation mark bang outlined punctuation
+❗ red exclamation mark bang punctuation
+〰 wavy dash punctuation
+💱 currency exchange bank money
+💲 heavy dollar sign billion cash charge currency million money pay
+⚕ medical symbol aesculapius medicine staff
+♻ recycling symbol recycle
+⚜ fleur de lis knights
+🔱 trident emblem anchor poseidon ship tool
+📛 name badge
+🔰 japanese symbol for beginner chevron green leaf tool yellow
+⭕ hollow red circle heavy large o
+✅ check mark button checked checkmark complete completed done fixed tick
+☑ check box ballot checked done off tick
+✔ check mark checked checkmark done heavy tick
+❌ cross mark cancel multiplication multiply x
+❎ cross mark button multiplication multiply square x
+➰ curly loop curl
+➿ double curly loop curl
+〽 part alternation mark
+✳ eight spoked asterisk
+✴ eight pointed star
+❇ sparkle
+© copyright c
+® registered r
+™ trade mark tm trademark
+🫟 splatter drip holi ink liquid mess paint spill stain
+#⃣ keycap
+*⃣ keycap
+0⃣ keycap 0 zero
+1⃣ keycap 1 one
+2⃣ keycap 2 two
+3⃣ keycap 3 three
+4⃣ keycap 4 four
+5⃣ keycap 5 five
+6⃣ keycap 6 six
+7⃣ keycap 7 seven
+8⃣ keycap 8 eight
+9⃣ keycap 9 nine
+🔟 keycap 10
+🔠 input latin uppercase abcd letters
+🔡 input latin lowercase abcd letters
+🔢 input numbers 1234
+🔣 input symbols
+🔤 input latin letters abc alphabet
+🅰 button blood type
+🆎 ab button blood type
+🅱 b button blood type
+🆑 cl button
+🆒 cool button
+🆓 free button
+ℹ information i
+🆔 id button identity
+Ⓜ circled m circle
+🆕 new button
+🆖 ng button
+🅾 o button blood type
+🆗 ok button okay
+🅿 p button parking
+🆘 sos button help
+🆙 up button mark
+🆚 vs button versus
+🈁 japanese here button katakana
+🈂 japanese service charge button katakana
+🈷 japanese monthly amount button ideograph
+🈶 japanese not free charge button ideograph
+🈯 japanese reserved button ideograph
+🉐 japanese bargain button ideograph
+🈹 japanese discount button ideograph
+🈚 japanese free charge button ideograph
+🈲 japanese prohibited button ideograph
+🉑 japanese acceptable button ideograph
+🈸 japanese application button ideograph
+🈴 japanese passing grade button ideograph
+🈳 japanese vacancy button ideograph
+㊗ japanese congratulations button ideograph
+㊙ japanese secret button ideograph
+🈺 japanese open for business button ideograph
+🈵 japanese no vacancy button ideograph
+🔴 red circle geometric
+🟠 orange circle
+🟡 yellow circle
+🟢 green circle
+🔵 blue circle geometric
+🟣 purple circle
+🟤 brown circle
+⚫ black circle geometric
+⚪ white circle geometric
+🟥 red square card penalty
+🟧 orange square
+🟨 yellow square card penalty
+🟩 green square
+🟦 blue square
+🟪 purple square
+🟫 brown square
+⬛ black large square geometric
+⬜ white large square geometric
+◼ black medium square geometric
+◻ white medium square geometric
+◾ black medium small square geometric
+◽ white medium small square geometric
+▪ black small square geometric
+▫ white small square geometric
+🔶 large orange diamond geometric
+🔷 large blue diamond geometric
+🔸 small orange diamond geometric
+🔹 small blue diamond geometric
+🔺 red triangle pointed up geometric
+🔻 red triangle pointed down geometric
+💠 diamond dot comic geometric
+🔘 radio button geometric
+🔳 white square button geometric outlined
+🔲 black square button geometric
+🏁 chequered flag checkered chequered finish flag flags game race racing sport win
+🚩 triangular flag construction flag golf post triangular
+🎌 crossed flags Japanese celebration cross crossed flags
+🏴 black flag black flag waving
+🏳 white flag flag waving white
+🏳‍🌈 rainbow flag bisexual flag gay genderqueer glbt glbtq lesbian lgbt lgbtq lgbtqia pride queer rainbow trans transgender
+🏳‍⚧ transgender flag blue flag light pink transgender white
+🏴‍☠ pirate flag Jolly Roger flag pirate plunder treasure
+🏴󠁧󠁢󠁥󠁮󠁧󠁿 flag  england flag gbeng
+🏴󠁧󠁢󠁳󠁣󠁴󠁿 flag  scotland flag gbsct
+🏴󠁧󠁢󠁷󠁬󠁳󠁿 flag  wales flag gbwls`.split('\n')){let i=line.indexOf(' ');tag(line.slice(0,i),line.slice(i+1))}
 const flags=typeof Intl.DisplayNames==='function'?['ko','en'].map(l=>new Intl.DisplayNames(l,{type:'region'})):[]
 function describe(s,k){
  let b=basic(s),r=lookup.get(b)||''
@@ -1527,17 +3809,22 @@ function describe(s,k){
  if(/^[🟥🟧🟨🟩🟦🟪🟫⬛⬜]/u.test(b))r+=' 네모 사각형'
  return r.trim()
 }
+const wordHit=(text,q)=>{
+ if(!/^[a-z]+$/.test(q))return text.includes(q)
+ let hit=w=>new RegExp('(^|[^a-z])'+w).test(text)
+ return hit(q)||q.length>3&&q.endsWith('s')&&hit(q.slice(0,-1))
+}
 const searchDB=[[],[]]
 for(let i of [0,1])Object.entries(menus[i]).forEach(([k,v],j)=>{if(!i&&!j)return
- for(let s of v){let name=i?catAliases[j]:describe(s,k);searchDB[i].push({s,k,text:fold(s+' '+name+' '+k),name:fold(name)})}})
-const featured={고양이:'🐱🐈😺😻',냥이:'🐱🐈😺😻',cat:'🐱🐈😺😻',강아지:'🐶🐕🐩',하트:'❤🩷🧡💛💚💙💜🤍',heart:'❤🩷🧡💛💚💙💜🤍',사랑:'❤💕🥰😍',달:'🌙🌕🌛🌜',별:'⭐🌟🌠✨',리본:'🎀',엄지:'👍👎',웃음:'😀😄😆😂',눈:'❄⛄☃👀',불:'🔥',꽃:'🌸🌷🌻🌼💐🌹',한국:'🇰🇷',일본:'🇯🇵',태양:'☀🌞',태극기:'🇰🇷'}
+ for(let s of v){let name=i?catAliases[j]:describe(s,k);searchDB[i].push({s,k,text:fold(s+' '+name+' '+k+' '+(EN[k]||'')),name:fold(name)})}})
+const featured={고양이:'🐱🐈😺😻',냥이:'🐱🐈😺😻',cat:'🐱🐈😺😻',강아지:'🐶🐕🐩',하트:'❤🩷🧡💛💚💙💜🤍',heart:'❤🩷🧡💛💚💙💜🤍',사랑:'❤💕🥰😍',달:'🌙🌕🌛🌜',별:'⭐🌟🌠✨',리본:'🎀',엄지:'👍👎',웃음:'😀😄😆😂',눈:'❄⛄☃👀',불:'🔥',꽃:'🌸🌷🌻🌼💐🌹',한국:'🇰🇷',일본:'🇯🇵',태양:'☀🌞',태극기:'🇰🇷',dog:'🐶🐕🐩',love:'❤💕🥰😍',moon:'🌙🌕🌛🌜',star:'⭐🌟🌠✨',ribbon:'🎀',bow:'🎀',smile:'😀😄😆😂',happy:'😀😄😆😂',snow:'❄⛄☃',fire:'🔥',flower:'🌸🌷🌻🌼💐🌹',korea:'🇰🇷',japan:'🇯🇵',sun:'☀🌞',car:'🚗🚕🚙',pizza:'🍕'}
 function searchStickers(query){
  let q=fold(query.trim()),terms=q.split(/\s+/),top=Object.hasOwn(featured,q)?featured[q]:''
- return searchDB.map((data,i)=>{let found=data.filter(o=>(i||tone.test(q)||!tone.test(o.s))&&terms.every(t=>o.text.includes(t)))
- if(i&&/^(토끼|강아지|곰|dog|bear|rabbit)$/.test(q)){let pat=/토끼|rabbit/.test(q)?/ᐢ|ᕱ/:/곰|bear/.test(q)?/ʕ/:/૮|U|∪/;found=found.filter(x=>pat.test(x.s))}
- if(i&&/^(별|꽃|리본|하트|star)$/.test(q))found=found.filter(x=>!x.k.includes('장식')||({별:/☆|✩|✦|✧|⋆/,star:/☆|✩|✦|✧|⋆/,꽃:/✿|ꕤ|❀/,리본:/୨/,하트:/♡|♥|ෆ/})[q].test(x.s))
+ return searchDB.map((data,i)=>{let found=data.filter(o=>(i||tone.test(q)||!tone.test(o.s))&&terms.every(t=>wordHit(o.text,t)))
+ if(i&&/^(토끼|강아지|곰|dog|puppy|bear|rabbit|bunny)$/.test(q)){let pat=/토끼|rabbit|bunny/.test(q)?/ᐢ|ᕱ/:/곰|bear/.test(q)?/ʕ/:/૮|U|∪/;found=found.filter(x=>pat.test(x.s))}
+ if(i&&/^(별|꽃|리본|하트|star|flower|ribbon|bow|heart)$/.test(q))found=found.filter(x=>!x.k.includes('장식')||({별:/☆|✩|✦|✧|⋆/,star:/☆|✩|✦|✧|⋆/,꽃:/✿|ꕤ|❀/,flower:/✿|ꕤ|❀/,리본:/୨/,ribbon:/୨/,bow:/୨/,하트:/♡|♥|ෆ/,heart:/♡|♥|ෆ/})[q].test(x.s))
  if(!i)found.sort((a,b)=>score(b)-score(a))
- function score(o){let idx=top.indexOf(basic(o.s));return idx>=0?100-idx:fold(o.s)===q?5:o.name===q?4:o.name.startsWith(q)?3:o.name.includes(q)?2:0}
+ function score(o){let idx=top.indexOf(basic(o.s));return idx>=0?100-idx:fold(o.s)===q?5:o.name===q?4:o.name.startsWith(q)?3:(' '+o.name+' ').includes(' '+q+' ')?2.5:o.name.includes(q)?2:0}
  return found.map(o=>o.s)})
 }
 const artKeys=Object.keys(drawings)
@@ -1627,7 +3914,7 @@ const collection=readCollection()
 let storageWarned=false
 function persist10(){
  try{localStorage.setItem(memoryKey,JSON.stringify(collection))}
- catch{if(!storageWarned){storageWarned=true;toast('브라우저 저장 불가 · 이 탭에서만 유지됩니다')}}
+ catch{if(!storageWarned){storageWarned=true;toast(t('브라우저 저장 불가 · 이 탭에서만 유지됩니다'))}}
 }
 function toggle10(key,v){
  let i=collection[key].indexOf(v)
@@ -1638,7 +3925,7 @@ function colorShelf(){
  let shelf=el('myColors');if(!shelf)return
  shelf.replaceChildren()
  let target=state[mode?'end':'bg']
- btn(shelf,'현재 색상 즐겨찾기',()=>{toggle10('colors',target);colorShelf()},collection.colors.includes(target)?'★ 저장됨':'☆ 색상 저장','box')
+ btn(shelf,t('현재 색상 즐겨찾기'),()=>{toggle10('colors',target);colorShelf()},collection.colors.includes(target)?t('★ 저장됨'):t('☆ 색상 저장'),'box')
  for(let color of collection.colors){let b=btn(shelf,color,()=>setHex(color),'');b.style.background=color;b.className='dot10'}
 }
 let templateFilter='전체',pending10=null
@@ -1654,14 +3941,14 @@ function render10(canvas,scene,limit){
 }
 function templatePanel(){
  let top=document.createElement('div');top.className='tools10';P.append(top)
- btn(top,'랜덤 배경 만들기',()=>start10(),icon('shuffle10')+'랜덤 배경','primary')
- let filter=document.createElement('select');filter.setAttribute('aria-label','템플릿 분류')
- for(let n of ['전체',...new Set(styles10.map(t=>t[1]))])filter.add(new Option(n,n))
+ btn(top,t('랜덤 배경 만들기'),()=>start10(),icon('shuffle10')+t('랜덤 배경'),'primary')
+ let filter=document.createElement('select');filter.setAttribute('aria-label',t('템플릿 분류'))
+ for(let n of ['전체',...new Set(styles10.map(s=>s[1]))])filter.add(new Option(t(n),n))
  filter.value=templateFilter;filter.onchange=()=>{templateFilter=filter.value;panel()};top.append(filter)
  let list=list10()
  let grid=document.createElement('div');grid.className='tplGrid10';P.append(grid)
  for(let i of list){
-  let title=styles10[i][0],card=document.createElement('div');grid.append(card)
+  let title=t(styles10[i][0]),card=document.createElement('div');grid.append(card)
   let b=btn(card,title,()=>start10(i),'','card10')
   let cv=document.createElement('canvas');b.append(cv)
   render10(cv,compose10(styles10[i],state.device),306)
@@ -1679,8 +3966,8 @@ function start10(index){
  let style=styles10[index]
  pending10={index,scene:compose10(style,state.device,random)}
  el('shuffle10').hidden=!random
- el('title10').textContent=(random?'랜덤 · ':'')+style[0]
- el('dims10').textContent=state.device[0]+' · '+state.device[1]+' × '+state.device[2]
+ el('title10').textContent=(random?t('랜덤 · '):'')+t(style[0])
+ el('dims10').textContent=dn(state.device[0])+' · '+state.device[1]+' × '+state.device[2]
  if(!dialog10.open)dialog10.showModal()
  fit10()
 }
@@ -1695,7 +3982,7 @@ function use10(){
  if(!pending10)return
  state=pending10.scene;pending10=null;dialog10.close();deselect();mode=0;z=1;panX=panY=0
  if(mobile())side.classList.add('closed')
- refresh();commit();toast('적용했어요 · 실행 취소로 복원 가능')
+ refresh();commit();toast(t('적용했어요 · 실행 취소로 복원 가능'))
 }
 el('apply10').onclick=use10
 el('shuffle10').onclick=()=>start10()
@@ -1724,43 +4011,43 @@ function badge10(b,kind,value){
 function shelfButtons(){
  let line=el('shelf10');line.replaceChildren()
  for(let name of ['전체','즐겨찾기','최근 사용']){
-  btn(line,name,()=>{shelfMode=name;stickerQuery='';el('stickerSearch').value='';marking=false;showStickers()},name,shelfMode===name&&!stickerQuery?'active8':'')
+  btn(line,t(name),()=>{shelfMode=name;stickerQuery='';el('stickerSearch').value='';marking=false;showStickers()},t(name),shelfMode===name&&!stickerQuery?'active8':'')
  }
- btn(line,'즐겨찾기 편집',()=>{marking=!marking;showStickers()},marking?'완료':'☆ 편집',marking?'gold10':'')
+ btn(line,t('즐겨찾기 편집'),()=>{marking=!marking;showStickers()},marking?t('완료'):t('☆ 편집'),marking?'gold10':'')
  el('tip10').hidden=!marking
 }
 function renderShelf(browser,result){
  let list=shelfMode==='최근 사용'?collection.recent:collection.favorites
- if(!list.length){result.insertAdjacentHTML('beforeend','<p class="muted">'+(shelfMode==='최근 사용'?'스티커를 추가하면 최근 36개가 여기에 표시됩니다.':'전체에서 ☆ 편집을 누르고 원하는 스티커를 선택하세요.')+'</p>');return}
+ if(!list.length){result.insertAdjacentHTML('beforeend','<p class="muted">'+(shelfMode==='최근 사용'?t('스티커를 추가하면 최근 36개가 여기에 표시됩니다.'):t('전체에서 ☆ 편집을 누르고 원하는 스티커를 선택하세요.'))+'</p>');return}
  let grid=document.createElement('div');grid.className='shelfGrid10';result.append(grid)
  let n=0
  function next(){
   let end=Math.min(list.length,n+48)
   for(;n<end;n++){
-   let [k,v]=list[n],b=btn(grid,k===2?drawings[v].name:v,()=>stickerClick(k,v),'',k===1?'kao10':'')
+   let [k,v]=list[n],b=btn(grid,k===2?t(drawings[v].name):v,()=>stickerClick(k,v),'',k===1?'kao10':'')
    if(k===2){
     let cv=document.createElement('canvas');b.append(cv);cv.width=cv.height=112
     let c=cv.getContext('2d');c.translate(56,56);c.scale(108,108);art(c,v)
    }else b.textContent=v
    badge10(b,k,v)
   }
-  if(n<list.length){let more=btn(result,'더 보기',()=>{more.remove();next()},'더 보기','box wide')}
+  if(n<list.length){let more=btn(result,t('더 보기'),()=>{more.remove();next()},t('더 보기'),'box wide')}
  }
  next()
- if(shelfMode==='최근 사용'&&!marking)btn(result,'최근 기록 지우기',()=>{collection.recent=[];persist10();showStickers()},'최근 기록 지우기','muted wide')
+ if(shelfMode==='최근 사용'&&!marking)btn(result,t('최근 기록 지우기'),()=>{collection.recent=[];persist10();showStickers()},t('최근 기록 지우기'),'muted wide')
 }
 
 function artMatches(q){
  let terms=fold(q).split(/\s+/)
- return artKeys.filter(k=>{let d=drawings[k],t=fold(d.group+' '+d.name+' 그림 오리지널 스티커 '+(d.name.includes('고양이')?'냥이 야옹 ':'')+(d.name.includes('하트')?'사랑 러브 heart ':'')+(d.name.includes('핑크')?'분홍 ':'')+(d.name.includes('반짝')?'반짝이 빛 sparkle ':'')+(d.name.includes('토끼')?'rabbit ':'')+(d.group==='동물 친구들'?'귀여운 동물 ':''))
- return terms.every(v=>t.includes(v))}).sort((a,b)=>Number(drawings[b].name.includes(q))-Number(drawings[a].name.includes(q)))}
+ return artKeys.filter(k=>{let d=drawings[k],text=fold(t(d.group,0,'en')+' '+t(d.name,0,'en')+' art sticker '+d.group+' '+d.name+' 그림 오리지널 스티커 '+(d.name.includes('고양이')?'냥이 야옹 ':'')+(d.name.includes('하트')?'사랑 러브 heart ':'')+(d.name.includes('핑크')?'분홍 ':'')+(d.name.includes('반짝')?'반짝이 빛 sparkle ':'')+(d.name.includes('토끼')?'rabbit ':'')+(d.group==='동물 친구들'?'귀여운 동물 ':''))
+ return terms.every(v=>wordHit(text,v))}).sort((a,b)=>Number(drawings[b].name.includes(q))-Number(drawings[a].name.includes(q)))}
 const artButtons=new Map()
 function showArt(parent,keys){
  let grid=document.createElement('div');grid.className='artGrid'
  for(let k of keys){
   let b=artButtons.get(k)
   if(!b){
-   b=btn(grid,drawings[k].name,()=>stickerClick(2,k),'')
+   b=btn(grid,t(drawings[k].name),()=>stickerClick(2,k),'')
    let v=document.createElement('canvas');v.width=v.height=132;b.append(v)
    let c=v.getContext('2d');c.translate(66,66);c.scale(128,128);art(c,k)
    artButtons.set(k,b)
@@ -1770,7 +4057,7 @@ function showArt(parent,keys){
  parent.append(grid)
 }
 function stickerPanel(){
- P.insertAdjacentHTML('beforeend','<div id="finder"><input type="search" id="stickerSearch" autocomplete="off" aria-label="스티커 통합 검색" placeholder="고양이, 하트, 웃음 검색"><button id="clearSearch" title="검색 지우기">×</button></div><div id="shelf10"></div><div id="tip10" hidden>눌러서 별을 추가하거나 해제한 뒤 완료를 누르세요.</div><div id="browse"></div><div id="stickerResults"></div>')
+ P.insertAdjacentHTML('beforeend',th('<div id="finder"><input type="search" id="stickerSearch" autocomplete="off" aria-label="스티커 통합 검색" placeholder="고양이, 하트, 웃음 검색"><button id="clearSearch" title="검색 지우기">×</button></div><div id="shelf10"></div><div id="tip10" hidden>눌러서 별을 추가하거나 해제한 뒤 완료를 누르세요.</div><div id="browse"></div><div id="stickerResults"></div>'))
  let input=el('stickerSearch');input.value=stickerQuery
  input.oninput=()=>{stickerQuery=input.value;stickerLimit=48;side.scrollTop=0;showStickers()}
  el('clearSearch').onclick=()=>{input.value='';input.oninput();input.focus()}
@@ -1785,14 +4072,14 @@ function showStickers(){
  const groups=[...searchStickers(query),artMatches(query)]
  const labels=['기본 이모지','텍스트 이모티콘','그림']
  if(!groups.some(list=>list.length)){
-  result.innerHTML='<p class="muted">검색 결과가 없어요. 다른 단어나 이모지를 입력해 보세요.</p>'
+  result.innerHTML=th('<p class="muted">검색 결과가 없어요. 다른 단어나 이모지를 입력해 보세요.</p>')
   return
  }
  for(const kind of [faces,...[2,0,1].filter(k=>k!==faces)]){
   const list=groups[kind]
   if(!list.length)continue
   let heading=document.createElement('h4')
-  heading.textContent=labels[kind]+' · '+list.length
+  heading.textContent=t(labels[kind])+' · '+list.length
   result.append(heading)
   if(kind===2)showArt(result,list)
   else renderGrid(result,list,kind,true)
@@ -1800,17 +4087,17 @@ function showStickers(){
  return
  }
  browser.innerHTML='<div class="tabs" id="emojiTabs"></div>'+(faces===2?'':'<div id="quickCats"></div><div id="catName"></div>')
- ;['기본 이모지','텍스트 이모티콘','그림'].forEach((n,i)=>btn(el('emojiTabs'),n,()=>{faces=i;stickerLimit=48;expanded=false;showStickers()},n,faces===i?'on':''))
+ ;['기본 이모지','텍스트 이모티콘','그림'].forEach((n,i)=>btn(el('emojiTabs'),t(n),()=>{faces=i;stickerLimit=48;expanded=false;showStickers()},t(n),faces===i?'on':''))
  if(faces===2){if(sel?.type==='art')artEditor(sel,browser);return showArt(result,artKeys)}
  let keys=Object.keys(menus[faces]),key=stickerCategory[faces],icons=el('quickCats')
  icons.classList.toggle('open',expanded)
- keys.forEach((v,j)=>{let b=btn(icons,v,()=>{stickerCategory[faces]=v;expanded=false;stickerLimit=48;showStickers()},shortcuts[faces][j]+(expanded?'<small>'+v+'</small>':''),v===key?'current':'');if(v===key&&!expanded)icons.scrollLeft=Math.max(0,b.offsetLeft-75)})
- let name=el('catName');name.textContent=key
- btn(name,expanded?'접기':'전체 분류',()=>{expanded=!expanded;showStickers()},expanded?'접기 ⌃':'전체 분류 ⌄')
+ keys.forEach((v,j)=>{let b=btn(icons,t(v),()=>{stickerCategory[faces]=v;expanded=false;stickerLimit=48;showStickers()},shortcuts[faces][j]+(expanded?'<small>'+t(v)+'</small>':''),v===key?'current':'');if(v===key&&!expanded)icons.scrollLeft=Math.max(0,b.offsetLeft-75)})
+ let name=el('catName');name.textContent=t(key)
+ btn(name,expanded?t('접기'):t('전체 분류'),()=>{expanded=!expanded;showStickers()},expanded?t('접기 ⌃'):t('전체 분류 ⌄'))
  let list=menus[faces][key]
  if(!faces&&['손 · 신체','사람 · 직업'].includes(key)){
  let options=document.createElement('div');options.id='tones';browser.append(options)
- for(let v of ['','🏻','🏼','🏽','🏾','🏿'])btn(options,v?'손과 사람 색상 '+v:'기본 색상',()=>{toneFilter=v;stickerLimit=48;showStickers()},'👋'+v,toneFilter===v?'current':'')
+ for(let v of ['','🏻','🏼','🏽','🏾','🏿'])btn(options,v?t('손과 사람 색상 ')+v:t('기본 색상'),()=>{toneFilter=v;stickerLimit=48;showStickers()},'👋'+v,toneFilter===v?'current':'')
  list=list.filter(s=>toneFilter?s.includes(toneFilter):!tone.test(s))}
  renderGrid(result,list,faces,false)
 }
@@ -1818,26 +4105,26 @@ function renderGrid(parent,list,i,searching){
  let grid=document.createElement('div');grid.className='grid stickerGrid'+(i?' faces':'');parent.append(grid)
  let start=0,limit=searching?(i?6:8):stickerLimit
  function append(){for(;start<Math.min(limit,list.length);start++){let s=list[start],b=btn(grid,s,()=>stickerClick(i,s),'');badge10(b,i,s);b.textContent=s;if(i&&[...s].length>13)b.style.fontSize='12px'}
- if(start<list.length){let more=btn(parent,'더 보기',()=>{more.remove();limit+=48;if(!searching)stickerLimit=limit;append()},'더 보기 · '+start+' / '+list.length,'box wide moreStickers')}}
+ if(start<list.length){let more=btn(parent,t('더 보기'),()=>{more.remove();limit+=48;if(!searching)stickerLimit=limit;append()},t('더 보기 · ')+start+' / '+list.length,'box wide moreStickers')}}
  append()}
 
 
-function panel(){finish125(false);eyedrop=false;C.style.cursor='grab';document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.title===tab));P.innerHTML='<h2>'+tab+'</h2>'
+function panel(){finish125(false);eyedrop=false;C.style.cursor='grab';document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));P.innerHTML='<h2>'+t(tab)+'</h2>'
 if(tab==='그리기'){C.style.cursor='crosshair';return pens()}
 if(tab==='템플릿')return templatePanel()
 if(tab==='배경')return background()
-if(tab==='사진'){btn(P,'사진 불러오기',()=>el('file').click(),icon('사진')+'사진 불러오기','primary wide');P.insertAdjacentHTML('beforeend','<p class="muted">사진은 이 기기에서만 처리됩니다.</p>')
-if(sel?.type==='photo'){photoControls(sel);btn(P,'화면 채우기',()=>{let im=images[sel.value],w=state.device[1],h=state.device[2];fitCover(sel,w,h);commit();panel()},'화면 채우기','box wide')}}
+if(tab==='사진'){btn(P,t('사진 불러오기'),()=>el('file').click(),icon('사진')+t('사진 불러오기'),'primary wide');P.insertAdjacentHTML('beforeend',th('<p class="muted">사진은 이 기기에서만 처리됩니다.</p>'))
+if(sel?.type==='photo'){photoControls(sel);btn(P,t('화면 채우기'),()=>{let im=images[sel.value],w=state.device[1],h=state.device[2];fitCover(sel,w,h);commit();panel()},t('화면 채우기'),'box wide')}}
 if(tab==='텍스트'){let a=sel?.type==='text'?sel:null
-P.insertAdjacentHTML('beforeend','<textarea id="words" rows="3" aria-label="문구 입력" placeholder="입력하면 화면에 바로 나타나요"></textarea><h3>글꼴</h3><select id="font"></select><p id="fontDemo"></p><p id="webInfo">웹 표시 글꼴은 선택 시 Google Fonts에서 불러옵니다.</p><div class="row" style="margin:12px 0"><input aria-label="글자 색" id="ink" type="color"><button class="box" id="bold"><strong>B</strong></button><button class="box" id="italic"><em>I</em></button></div>')
+P.insertAdjacentHTML('beforeend',th('<textarea id="words" rows="3" aria-label="문구 입력" placeholder="입력하면 화면에 바로 나타나요"></textarea><h3>글꼴</h3><select id="font"></select><p id="fontDemo"></p><p id="webInfo">웹 표시 글꼴은 선택 시 Google Fonts에서 불러옵니다.</p><div class="row" style="margin:12px 0"><input aria-label="글자 색" id="ink" type="color"><button class="box" id="bold"><strong>B</strong></button><button class="box" id="italic"><em>I</em></button></div>'))
 let words=el('words'),f=el('font'),ink=el('ink'),props=a||item('text','',.5,.5,.09)
-for(let [n,v] of Object.entries({'기본 고딕':'sans-serif','명조':'"AppleMyungjo", "Batang", serif','클래식':'Georgia, serif','둥근 글씨':'"Arial Rounded MT Bold", "Trebuchet MS", sans-serif','손글씨':'"Bradley Hand", "Comic Sans MS", cursive','고정폭':'monospace','두꺼운 고딕':'Impact, "Arial Black", sans-serif',...fontOptions,...customFonts}))f.add(new Option(n,v))
+for(let [n,v] of Object.entries({'기본 고딕':'sans-serif','명조':'"AppleMyungjo", "Batang", serif','클래식':'Georgia, serif','둥근 글씨':'"Arial Rounded MT Bold", "Trebuchet MS", sans-serif','손글씨':'"Bradley Hand", "Comic Sans MS", cursive','고정폭':'monospace','두꺼운 고딕':'Impact, "Arial Black", sans-serif',...fontOptions,...customFonts}))f.add(new Option(t(n),v))
 let fontFile=document.createElement('input');fontFile.type='file';fontFile.accept='.ttf,.otf,.woff,.woff2'
-let importFont=btn(P,'내 폰트 불러오기',()=>fontFile.click(),'＋ 내 폰트 불러오기','muted wide');f.after(importFont)
-fontFile.onchange=async()=>{let file=fontFile.files[0];if(!file)return;try{let id='WallkitFont'+Date.now()+'x'+Math.floor(Math.random()*1000000),face=new FontFace(id,await file.arrayBuffer());await face.load();document.fonts.add(face);let label=file.name+' ('+(Object.keys(customFonts).length+1)+')';customFonts[label]=id;fontAssets[id]={blob:file,label};f.add(new Option(label,id));f.value=id;change()}catch{toast('글꼴 파일을 확인해 주세요')}}
+let importFont=btn(P,t('내 폰트 불러오기'),()=>fontFile.click(),t('＋ 내 폰트 불러오기'),'muted wide');f.after(importFont)
+fontFile.onchange=async()=>{let file=fontFile.files[0];if(!file)return;try{let id='WallkitFont'+Date.now()+'x'+Math.floor(Math.random()*1000000),face=new FontFace(id,await file.arrayBuffer());await face.load();document.fonts.add(face);let label=file.name+' ('+(Object.keys(customFonts).length+1)+')';customFonts[label]=id;fontAssets[id]={blob:file,label};f.add(new Option(label,id));f.value=id;change()}catch{toast(t('글꼴 파일을 확인해 주세요'))}}
 words.value=props.value;f.value=props.font;ink.value=props.color
 let demo=el('fontDemo')
-function previewType(){demo.style.fontFamily=props.font;demo.style.fontWeight=props.bold?'bold':'normal';demo.style.fontStyle=props.italic?'italic':'normal';demo.textContent=props.value||'오늘도 좋은 하루'
+function previewType(){demo.style.fontFamily=props.font;demo.style.fontWeight=props.bold?'bold':'normal';demo.style.fontStyle=props.italic?'italic':'normal';demo.textContent=props.value||t('오늘도 좋은 하루')
 demo.style.letterSpacing=((props.spacing||0)/100)+'em';demo.style.color=props.color
 demo.style.background=props.plate?(props.plateColor||'#ffffff')+Math.round((props.plateAlpha??.85)*255).toString(16).padStart(2,'0'):'#c7c6cf'
 demo.style.textAlign=props.align||'center'
@@ -1872,7 +4159,7 @@ words.oninput=f.onchange=ink.oninput=change
 words.oncompositionend=()=>change({target:words})
 words.onblur=ink.onchange=()=>{typing=null}
 for(let k of ['bold','italic']){let b=el(k);b.classList.toggle('chosen',props[k]);b.onclick=()=>{props[k]=!props[k];b.classList.toggle('chosen',props[k]);change()}}
-let addText=btn(P,'새 문구 입력',()=>{pick(null);side.scrollTop=0;el('words').focus()},'＋ 새 문구 입력','box wide')
+let addText=btn(P,t('새 문구 입력'),()=>{pick(null);side.scrollTop=0;el('words').focus()},t('＋ 새 문구 입력'),'box wide')
 addText.id='next121';addText.hidden=!a;addText.style.marginBottom='12px'
 textFX(props,input=>{previewType();if(a)commit(input||null)})
 adjust121(props,!!a)
@@ -1883,15 +4170,16 @@ if(tab==='스티커')stickerPanel()
 if(tab==='레이어'){layerPanel();if(extra.size)return}
 if(sel)adjust121(sel,true)}
 function adjust121(target,visible){
- P.insertAdjacentHTML('beforeend','<div id="adjust121"><hr><h3>크기</h3><input id="size" type="range" min=".025" max="'+Math.max(2,target.size)+'" step=".005"><h3>불투명도</h3><input id="alpha" type="range" min="0" max="1" step=".01"><p class="muted">모서리를 끌거나 두 손가락으로 크기와 각도를 조절하세요.</p></div>');el('adjust121').hidden=!visible;for(let k of ['size','alpha']){let s=el(k);s.value=target[k];s.oninput=()=>{if(k==='size')target.cover=false;target[k]=+s.value;paint()};s.onchange=commit}}
-for(let n of ['템플릿','배경','사진','텍스트','스티커','그리기','레이어'])btn($('nav'),n,()=>{if(stroke)return;if(n!=='스티커')marking=false;if(n==='배경'||(n!=='레이어'&&n!==tab))deselect();tab=n;side.classList.remove('closed');side.scrollTop=0;actions();panel();paint()},icon(n)+n)
+ P.insertAdjacentHTML('beforeend',th('<div id="adjust121"><hr><h3>크기</h3><input id="size" type="range" min=".025" max="')+Math.max(2,target.size)+th('" step=".005"><h3>불투명도</h3><input id="alpha" type="range" min="0" max="1" step=".01"><p class="muted">모서리를 끌거나 두 손가락으로 크기와 각도를 조절하세요.</p></div>'));el('adjust121').hidden=!visible;for(let k of ['size','alpha']){let s=el(k);s.value=target[k];s.oninput=()=>{if(k==='size')target.cover=false;target[k]=+s.value;paint()};s.onchange=commit}}
+for(let n of ['템플릿','배경','사진','텍스트','스티커','그리기','레이어'])btn($('nav'),n,()=>{if(stroke)return;if(n!=='스티커')marking=false;if(n==='배경'||(n!=='레이어'&&n!==tab))deselect();tab=n;side.classList.remove('closed');side.scrollTop=0;actions();panel();paint()},icon(n)+n).dataset.tab=n
 el('mobileClose').onclick=()=>side.classList.add('closed')
 
 el('file').onchange=async e=>{await upload([...e.target.files]);e.target.value=''}
 document.ondragover=e=>e.preventDefault();document.ondrop=e=>{e.preventDefault();upload([...e.dataTransfer.files])}
-document.onkeydown=e=>{if(drag125){if(e.key==='Escape')finish125(false);return}if(D.open||cut12.open||board11.open||dialog10.open||previewDialog.open||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(e.key==='Escape'){if(tab==='그리기')endPen();else pick(null)};if(e.key==='Delete'||e.key==='Backspace')remove();if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){e.preventDefault();restore(e.shiftKey?1:-1)}}
-const board11=el('board11'),works11=new Map([[1,{name:'시안 1'}]])
+document.onkeydown=e=>{if(drag125){if(e.key==='Escape')finish125(false);return}if(D.open||cut12.open||board11.open||dialog10.open||previewDialog.open||lang13.open||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(e.key==='Escape'){if(tab==='그리기')endPen();else pick(null)};if(e.key==='Delete'||e.key==='Backspace')remove();if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){e.preventDefault();restore(e.shiftKey?1:-1)}}
+const board11=el('board11'),works11=new Map([[1,{}]])
 let current11=1,serial11=1,chosen11=[],page11='list',loading11=0
+const name11=id=>t('시안 {n}',{n:id})
 function scene11(id){
  if(id===current11)return state
  let w=works11.get(id);return JSON.parse(w.history[w.pos])
@@ -1916,14 +4204,14 @@ function edit11(id,stay=false){
   warmFonts();refresh();commit()
  }
  if(!stay)board11.close()
- el('open11').title='작업 보관함 · '+works11.get(id).name
- if(!stay)toast(works11.get(id).name+' 편집 중')
+ el('open11').title=t('작업 보관함')+' · '+name11(id)
+ if(!stay)toast(t('{n} 편집 중',{n:name11(id)}))
 }
 function add11(blank=false,compare=false){
  if(loading11||compare&&chosen11.length>=3)return
  let scene=blank?{device:state.device,bg:'#FFFFFF',end:'#C0A4FF',gradient:false,items:[]}:state
  let id=++serial11
- works11.set(id,{name:'시안 '+id,history:[JSON.stringify(scene)],pos:0})
+ works11.set(id,{history:[JSON.stringify(scene)],pos:0})
  if(compare)chosen11.push(id)
  edit11(id)
 }
@@ -1936,8 +4224,8 @@ const askDelete=el('askDelete')
 function remove11(id){
  if(!works11.has(id)||loading11||askDelete.open)return
  let next=[...works11.keys()].find(n=>n!==id)
- el('deleteTitle').textContent=works11.get(id).name+' 삭제할까요?'
- el('deleteInfo').textContent='삭제한 시안은 복구할 수 없어요.'+(id!==current11?'':next?' '+works11.get(next).name+' 편집으로 전환됩니다.':' 마지막 시안을 삭제하면 같은 크기의 빈 화면으로 시작합니다.')
+ el('deleteTitle').textContent=t('{n} 삭제할까요?',{n:name11(id)})
+ el('deleteInfo').textContent=t('삭제한 시안은 복구할 수 없어요.')+(id!==current11?'':next?' '+t('{n} 편집으로 전환됩니다.',{n:name11(next)}):' '+t('마지막 시안을 삭제하면 같은 크기의 빈 화면으로 시작합니다.'))
  el('acceptDelete').onclick=()=>{
   if(!askDelete.open||!works11.has(id)||loading11)return
   askDelete.close()
@@ -1945,20 +4233,20 @@ function remove11(id){
    if(!next){
     next=++serial11
     let blank={device:state.device,bg:'#FFFFFF',end:'#C0A4FF',gradient:false,items:[]}
-    works11.set(next,{name:'시안 '+next,history:[JSON.stringify(blank)],pos:0})
+    works11.set(next,{history:[JSON.stringify(blank)],pos:0})
    }
    edit11(next,true)
    flushDraft()
   }
   works11.delete(id);chosen11=chosen11.filter(n=>n!==id)
   clean11();draw11('list')
-  el('hint11').textContent='시안 '+id+' 삭제 완료 · 현재 편집 중인 작업은 '+works11.get(current11).name+'입니다.'
+  el('hint11').textContent=t('{n} 삭제 완료 · 현재 편집 중인 작업은 {m}입니다.',{n:name11(id),m:name11(current11)})
  }
  askDelete.showModal()
 }
 el('cancelDelete').onclick=()=>askDelete.close()
 function open11(view){
- if(loading11)return toast('사진을 불러온 뒤 열어 주세요')
+ if(loading11)return toast(t('사진을 불러온 뒤 열어 주세요'))
  if(stroke||touches.size)return
  commit()
  if(!board11.open)board11.showModal()
@@ -1983,30 +4271,30 @@ function draw11(view){
  if(page11!==view)grid.scrollTop=0
  page11=view
  clear11();tools.replaceChildren()
- el('head11').textContent=compare?'시안 비교':picker?'보관함에서 가져오기':'작업 보관함'
- el('count11').textContent='비교 '+size+' / 3'
- el('hint11').textContent=compare?(size<2?'시안을 2개 이상 선택하면 나란히 볼 수 있어요.':'비교에서 빼도 보관함에는 그대로 남아요.'):size===3?'3개를 선택했어요. 다른 시안을 넣으려면 하나를 해제하세요.':'비교할 시안을 최대 3개까지 선택하세요.'
+ el('head11').textContent=compare?t('시안 비교'):picker?t('보관함에서 가져오기'):t('작업 보관함')
+ el('count11').textContent=t('비교 ')+size+' / 3'
+ el('hint11').textContent=compare?(size<2?t('시안을 2개 이상 선택하면 나란히 볼 수 있어요.'):t('비교에서 빼도 보관함에는 그대로 남아요.')):size===3?t('3개를 선택했어요. 다른 시안을 넣으려면 하나를 해제하세요.'):t('비교할 시안을 최대 3개까지 선택하세요.')
  if(compare){
-  btn(tools,'작업 보관함',()=>draw11('list'),'보관함','box')
+  btn(tools,t('작업 보관함'),()=>draw11('list'),t('보관함'),'box')
   if(size<3){
-   btn(tools,'보관함에서 가져오기',()=>draw11('pick'),'보관함에서 가져오기','box')
-   btn(tools,'시안 추가',()=>{el('new11').hidden=!el('new11').hidden},'＋ 시안 추가','primary')
+   btn(tools,t('보관함에서 가져오기'),()=>draw11('pick'),t('보관함에서 가져오기'),'box')
+   btn(tools,t('시안 추가'),()=>{el('new11').hidden=!el('new11').hidden},t('＋ 시안 추가'),'primary')
   }
  }else{
-  if(!picker)btn(tools,'시안 추가',()=>{el('new11').hidden=!el('new11').hidden},'＋ 시안 추가','box')
-  if(size)btn(tools,'선택 초기화',()=>{chosen11=[];draw11(view)},'선택 해제','box')
-  btn(tools,'비교하기',()=>draw11('compare'),picker?'비교 화면으로':'비교하기','primary')
+  if(!picker)btn(tools,t('시안 추가'),()=>{el('new11').hidden=!el('new11').hidden},t('＋ 시안 추가'),'box')
+  if(size)btn(tools,t('선택 초기화'),()=>{chosen11=[];draw11(view)},t('선택 해제'),'box')
+  btn(tools,t('비교하기'),()=>draw11('compare'),picker?t('비교 화면으로'):t('비교하기'),'primary')
  }
  el('new11').hidden=true
  let ids=compare?chosen11:[...works11.keys()]
  grid.className=compare?'split11':'list11'
  grid.style.setProperty('--cols',String(Math.max(1,ids.length)))
- if(!ids.length)grid.insertAdjacentHTML('beforeend','<p class="empty11">보관함에서 시안을 가져오거나 새 시안을 추가하세요.</p>')
+ if(!ids.length)grid.insertAdjacentHTML('beforeend',th('<p class="empty11">보관함에서 시안을 가져오거나 새 시안을 추가하세요.</p>'))
  for(let id of ids){
-  let scene=scene11(id),w=works11.get(id),selected=chosen11.includes(id),active=id===current11
+  let scene=scene11(id),selected=chosen11.includes(id),active=id===current11
   let card=document.createElement('article');grid.append(card)
   card.className=selected&&!compare?'picked11':''
-  let label=w.name+(active?' · 편집 중':'')
+  let label=name11(id)+(active?t(' · 편집 중'):'')
   let b=btn(card,label,()=>compare?edit11(id):select11(id),'','thumb11')
   if(!compare){b.disabled=!selected&&size===3;b.setAttribute('aria-pressed',String(selected))}
   let cv=document.createElement('canvas');b.append(cv)
@@ -2016,15 +4304,15 @@ function draw11(view){
   let dims=document.createElement('small');dims.textContent=scene.device[1]+' × '+scene.device[2];card.append(dims)
   let row=document.createElement('div');row.className='buttons11';card.append(row)
   if(compare){
-   btn(row,'편집',()=>edit11(id),'편집','primary')
-   btn(row,'PNG 다운로드',async()=>{if(el('save').disabled)return;await exportPNG(null,scene,id)},'PNG','box')
-   btn(row,'비교에서 빼기',()=>select11(id),'빼기','muted')
+   btn(row,t('편집'),()=>edit11(id),t('편집'),'primary')
+   btn(row,t('PNG 다운로드'),async()=>{if(el('save').disabled)return;await exportPNG(null,scene,id)},'PNG','box')
+   btn(row,t('비교에서 빼기'),()=>select11(id),t('빼기'),'muted')
   }else{
-   let pick=btn(row,'비교 선택',()=>select11(id),selected?'✓ 선택됨':'선택',selected?'primary':'box')
+   let pick=btn(row,t('비교 선택'),()=>select11(id),selected?t('✓ 선택됨'):t('선택'),selected?'primary':'box')
    pick.disabled=!selected&&size===3
    if(!picker){
-    btn(row,'편집',()=>edit11(id),'편집','box')
-    btn(row,w.name+' 삭제',()=>remove11(id),'삭제','deleteWork')
+    btn(row,t('편집'),()=>edit11(id),t('편집'),'box')
+    btn(row,t('{n} 삭제',{n:name11(id)}),()=>remove11(id),t('삭제'),'deleteWork')
    }
   }
  }
@@ -2114,7 +4402,7 @@ function mode12(tool){
  let j=job12;if(!j?.ready||j.points.size)return
  j.tool=tool
  for(let n of ['erase','restore','wand','pan'])el(n+'12').setAttribute('aria-pressed',String(n===tool))
- el('hint12').textContent=({erase:'드래그해서 지우세요. 두 손가락으로 확대하거나 이동할 수 있어요.',restore:'지운 부분을 문지르면 원래 사진이 돌아옵니다.',wand:'비슷한 색으로 이어진 영역을 누르세요. 허용치가 높을수록 더 많이 지워져요.',pan:'사진을 끌어 이동하세요. 배율을 누르면 처음 크기로 돌아갑니다.'})[tool]
+ el('hint12').textContent=t(({erase:'드래그해서 지우세요. 두 손가락으로 확대하거나 이동할 수 있어요.',restore:'지운 부분을 문지르면 원래 사진이 돌아옵니다.',wand:'비슷한 색으로 이어진 영역을 누르세요. 허용치가 높을수록 더 많이 지워져요.',pan:'사진을 끌어 이동하세요. 배율을 누르면 처음 크기로 돌아갑니다.'})[tool])
  for(let key of ['size','soft','tol'])el(key+'12').parentElement.hidden=key==='tol'?tool!=='wand':tool==='wand'||tool==='pan'
  area12.style.cursor=tool==='pan'?'grab':'crosshair';ring12.hidden=true
 }
@@ -2141,11 +4429,11 @@ function close12(){
 }
 async function begin12(a){
  if(job12||touches.size)return
- if(loading11)return toast('사진을 모두 불러온 뒤 다시 눌러 주세요')
- if(a.locked)return toast('잠금을 풀고 편집하세요')
+ if(loading11)return toast(t('사진을 모두 불러온 뒤 다시 눌러 주세요'))
+ if(a.locked)return toast(t('잠금을 풀고 편집하세요'))
  let im=images[a.value],k=Math.min(1,2048/Math.max(im.width,im.height))
  let j=job12={a,w:Math.max(1,Math.round(im.width*k)),h:Math.max(1,Math.round(im.height*k)),x:0,y:0,zoom:1,points:new Map(),steps:[],pos:-1}
- cut12.showModal();el('hint12').textContent='사진을 준비하고 있어요…';el('apply12').disabled=true;el('cancel12').disabled=false
+ cut12.showModal();el('hint12').textContent=t('사진을 준비하고 있어요…');el('apply12').disabled=true;el('cancel12').disabled=false
  try{
   let tmp=document.createElement('canvas');tmp.width=j.w;tmp.height=j.h
   let c=tmp.getContext('2d',{willReadFrequently:true})
@@ -2162,13 +4450,13 @@ async function begin12(a){
   }
   tmp.width=1;photo12.width=j.w;photo12.height=j.h;j.ctx=photo12.getContext('2d')
   j.initial=j.mask.slice();j.ready=true;place12(j);paint12(j);history12(j,true);mode12('erase');el('apply12').disabled=false
- }catch{if(job12===j){close12();toast('사진을 열 수 없어요. 작은 사진으로 다시 시도해 주세요.')}}
+ }catch{if(job12===j){close12();toast(t('사진을 열 수 없어요. 작은 사진으로 다시 시도해 주세요.'))}}
 }
 async function apply12(){
  let j=job12;if(!j?.ready||j.points.size)return
  if(j.mask.every((v,i)=>v===j.initial[i])){close12();return}
  j.ready=false;el('apply12').disabled=el('cancel12').disabled=true
- el('hint12').textContent='적용 중…'
+ el('hint12').textContent=t('적용 중…')
  try{
   if(j.mask.every(v=>v===255))delete j.a.mask12
   else{
@@ -2182,8 +4470,8 @@ async function apply12(){
    if(job12!==j)return
    j.a.mask12=images.push(mask)-1
   }
- }catch{j.ready=true;el('apply12').disabled=el('cancel12').disabled=false;el('hint12').textContent='적용할 수 없어요. 여유 메모리를 확인하세요.';return}
- close12();commit();refresh();toast('사진에 적용했어요 · 실행 취소 가능')
+ }catch{j.ready=true;el('apply12').disabled=el('cancel12').disabled=false;el('hint12').textContent=t('적용할 수 없어요. 여유 메모리를 확인하세요.');return}
+ close12();commit();refresh();toast(t('사진에 적용했어요 · 실행 취소 가능'))
 }
 function point12(e){
  let b=area12.getBoundingClientRect();return [e.clientX-b.left,e.clientY-b.top]
@@ -2243,6 +4531,39 @@ el('cancel12').onclick=close12;el('apply12').onclick=apply12
 cut12.oncancel=e=>{e.preventDefault();if(!el('cancel12').disabled)close12()}
 cut12.onkeydown=e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){e.preventDefault();back12(e.shiftKey?1:-1)}}
 
-boot()
+// Language: chosen on the first visit, changeable any time in Settings. Switching never reloads, so designs stay put.
+const lang13=el('lang13'),static13=[]
+for(let walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),node;node=walker.nextNode();){
+ let key=node.data.trim();if(key&&Object.hasOwn(EN,key)&&node.parentNode!==document.currentScript)static13.push([v=>node.data=v,key])
+}
+for(let node of document.body.querySelectorAll('[title],[aria-label],[placeholder]'))for(let name of ['title','aria-label','placeholder']){
+ let key=node.getAttribute(name);if(key&&Object.hasOwn(EN,key))static13.push([v=>node.setAttribute(name,v),key])
+}
+function static13Apply(){
+ document.documentElement.lang=lang;document.title=lang==='en'?'Wallkit 12.8 · Wallpaper Maker':'Wallkit 12.8 · 배경화면 만들기'
+ for(let [set,key] of static13)set(t(key))
+}
+function setLang(next){
+ try{localStorage.setItem(langKey,next)}catch{}
+ if(next!==lang){
+  lang=next;static13Apply();artButtons.clear();el('toast').textContent=''
+  statusText(statusKey);el('open11').title=t('작업 보관함')+' · '+name11(current11);refresh();updateView()
+ }
+ marks13()
+}
+function marks13(){for(let b of lang13.querySelectorAll('[data-lang]'))b.setAttribute('aria-pressed',String(b.dataset.lang===lang))}
+function openLang(first=false){
+ if(stroke||touches.size)return
+ lang13.classList.toggle('first13',first)
+ el('title13').hidden=first;el('welcome13').hidden=!first;el('exit13').hidden=first;el('label13').hidden=first
+ lang13.setAttribute('aria-labelledby',first?'welcome13':'title13')
+ marks13();lang13.showModal();lang13.querySelector('[data-lang="'+lang+'"]').focus()
+}
+for(let b of lang13.querySelectorAll('[data-lang]'))b.onclick=()=>{setLang(b.dataset.lang);if(lang13.classList.contains('first13'))lang13.close()}
+lang13.onclose=()=>setLang(lang)
+el('exit13').onclick=()=>lang13.close()
+el('open13').onclick=()=>openLang()
+static13Apply()
+boot().then(()=>{if(!langSaved)openLang(true)})
 tickView()
 </script></html>
