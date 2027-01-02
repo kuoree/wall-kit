@@ -10,8 +10,8 @@ Wallkit은 사진, 글자, 스티커를 자유롭게 배치해 휴대폰·태블
 
 ## 두 가지 사용 방법
 
-1. **[웹에서 바로 시작하기](https://kuoree.github.io/wall-kit/)** — 휴대폰이나 컴퓨터에서 링크를 열고 배경화면을 만들어 보세요.
-2. **[컴퓨터에 저장해서 사용하기](https://github.com/kuoree/wall-kit/blob/main/index.html)** — 링크를 열고 오른쪽 위의 **Download raw file** 버튼으로 `index.html`을 저장하세요. 저장한 파일을 브라우저에서 열면 인터넷 없이도 기본 편집 기능을 사용할 수 있어요.
+1. **[웹에서 바로 시작하기(Get started on the web)](https://kuoree.github.io/wall-kit/)** — 휴대폰이나 컴퓨터에서 링크를 열고 배경화면을 만들어 보세요.
+2. **[컴퓨터에 저장해서 사용하기(Save to your computer and use)](https://github.com/kuoree/wall-kit/blob/main/index.html)** — 링크를 열고 오른쪽 위의 **Download raw file** 버튼으로 `index.html`을 저장하세요. 저장한 파일을 브라우저에서 열면 인터넷 없이도 기본 편집 기능을 사용할 수 있어요.
 
 웹 글꼴을 불러오려면 인터넷 연결이 필요합니다. 웹사이트와 내려받은 파일 사이에는 작업이 자동으로 동기화되지 않아요.
 
